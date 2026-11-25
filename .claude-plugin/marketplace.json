@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "shelly",
+  "description": "Shelly: kontrola jakości materiałów marketingowych przed publikacją i drukiem (PL/UE).",
+  "owner": { "name": "Fabian" },
+  "plugins": [
+    {
+      "name": "shelly",
+      "source": "./plugins/shelly",
+      "description": "Agent QA: korekta, fact-check, analiza prawna PL/UE, marka, technika social i DTP, strony www, maile, dokumenty prawne, wideo. Komendy /shelly, /shelly-fix, /shelly-wyjatek, /shelly-init.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}
