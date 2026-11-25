@@ -4,10 +4,10 @@ Plugin do Claude Code: niezależna kontrola jakości materiałów marketingowych
 
 ## Instalacja
 
-Potrzebujesz dostępu do tego repozytorium (zaproszenie na GitHubie) i Claude Code.
+Potrzebujesz Claude Code i dostępu do prywatnego repozytorium github.com/urbadnab/shelly (zaproszenie od właściciela; przyjmij je w mailu z GitHuba). Twój Claude Code musi mieć dostęp do GitHuba: najprościej `brew install gh && gh auth login && gh auth setup-git`.
 
 ```
-/plugin marketplace add <właściciel>/shelly
+/plugin marketplace add urbadnab/shelly
 /plugin install shelly@shelly
 ```
 
