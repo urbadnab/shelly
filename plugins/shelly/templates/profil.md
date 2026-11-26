@@ -41,3 +41,12 @@ Pliki, z którymi Shelly porównuje twierdzenia (cenniki, listy osób, dane firm
 ## 11. Wyjątki i decyzje właściciela
 | Data | Uwaga | Decyzja | Zakres |
 |---|---|---|---|
+
+## 12. Medycyna (wypełnij, jeśli projekt dotyczy zdrowia; używa tego ShellyMed)
+- Status nadawcy: podmiot wykonujący działalność leczniczą (nr księgi rejestrowej RPWDL) / praktyka lekarska / apteka / producent / gabinet niemedyczny:
+- Przedmiot materiałów: świadczenia zdrowotne, leki (Rx/OTC), wyroby medyczne (jakie urządzenia i preparaty), suplementy, kosmetyki:
+- Typy dla skanera fraz (lecz, lekarz, lek, supl, kosm, wyrob, apteka, niemed, meta):
+- Lekarze i personel: imię i nazwisko, tytuł zawodowy, stopień naukowy, specjalizacja, nr PWZ (do sprawdzenia w Centralnym Rejestrze Lekarzy):
+- Zgody: na wizerunek personelu, zdjęcia pacjentów („przed i po”), opinie (gdzie są przechowywane):
+- Programy NFZ i umowy (co jest finansowane publicznie, a co płatne):
+- Lekarz zatwierdzający treści medyczne (kto akceptuje wartości kliniczne):

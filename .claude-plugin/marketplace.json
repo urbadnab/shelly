@@ -7,8 +7,8 @@
     {
       "name": "shelly",
       "source": "./plugins/shelly",
-      "description": "Agent QA: korekta, fact-check, analiza prawna PL/UE, marka, technika social i DTP, strony www, maile, dokumenty prawne, wideo. Komendy /shelly, /shelly-fix, /shelly-wyjatek, /shelly-init.",
-      "version": "1.0.0",
+      "description": "Agent QA: korekta, fact-check, analiza prawna PL/UE, marka, technika social i DTP, strony www, maile, dokumenty prawne, wideo. Komendy /shelly, /shelly-med (ShellyMed: materiały medyczne), /shelly-fix, /shelly-wyjatek, /shelly-init.",
+      "version": "1.1.0",
       "category": "productivity"
     }
   ]

@@ -28,6 +28,7 @@ Bez nich Shelly działa, ale w raporcie wypisze, czego nie mogła sprawdzić. Do
 | `/shelly-init` | Tworzy profil marki `.shelly/profil.md` w projekcie: czyta repozytorium i dopytuje o resztę. Zrób to raz na projekt. |
 | `/shelly <pliki albo URL> [typ, kanał, data]` | Kontrola. W czacie werdykt i lista poprawek, pełny raport w `.shelly/raporty/`. |
 | `/shelly-fix [numery]` | Wprowadza poprawki z ostatniego raportu (domyślnie wszystkie krytyczne i ważne). |
+| `/shelly-med <pliki albo URL> [typ, kanał, data]` | ShellyMed: kontrola materiałów medycznych (merytoryka, prawo reklamy w ochronie zdrowia, frazy zakazane, Meta i Google). |
 | `/shelly-wyjatek <numer> [decyzja]` | Zapisuje odrzuconą uwagę w profilu, żeby nie wracała. |
 
 Przykłady:
@@ -39,6 +40,23 @@ Przykłady:
 /shelly-fix 1 2 4
 /shelly-wyjatek 3 zostaje, tylko ta kampania
 ```
+
+## ShellyMed (materiały medyczne)
+
+`/shelly-med` to wersja Shelly dla ochrony zdrowia: przychodnie, kliniki, lekarze, dentyści, medycyna estetyczna, fizjoterapia, apteki, leki, wyroby medyczne, suplementy, kosmetyki. Oprócz zwykłej kontroli:
+
+- klasyfikuje nadawcę i przedmiot (podmiot leczniczy, lekarz, lek Rx/OTC, wyrób, suplement, kosmetyk) i dobiera właściwe przepisy;
+- skanuje tekst słownikiem 68 fraz zakazanych i ryzykownych („wyleczymy”, „gwarancja”, „na pewno”, „najlepsi”, „-30%”, „botoks”, „Czy masz cukrzycę?”…) z podstawą prawną i zamiennikiem;
+- weryfikuje treść medyczną na aktualnych wytycznych i źródłach urzędowych;
+- sprawdza zasady reklam Meta i Google dla zdrowia.
+
+Baza wiedzy: `plugins/shelly/reference/medycyna/` (stan prawny z datą, aktualizuj przy zmianach przepisów). Słownik fraz edytujesz w `plugins/shelly/scripts/generuj_frazy.py` i generujesz poleceniem `python3 generuj_frazy.py`. Skaner działa też samodzielnie:
+
+```
+python3 plugins/shelly/scripts/frazy.py --typ lecz,meta tekst.txt
+```
+
+W profilu projektu wypełnij sekcję 12 „Medycyna”.
 
 ## Co sprawdza
 
