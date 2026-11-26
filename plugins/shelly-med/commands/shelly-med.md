@@ -17,7 +17,7 @@ Katalog referencji pluginu: `${CLAUDE_PLUGIN_ROOT}/reference`
 
 ## 2. Wywołanie Shelly
 
-Uruchom agenta ShellyMed z tego pluginu (subagent_type `shelly:shelly-med`; jeśli nie istnieje, `shelly-med`). Prompt:
+Uruchom agenta ShellyMed z tego pluginu (subagent_type `shelly-med:shelly-med`; jeśli nie istnieje, `shelly-med`). Prompt:
 
 ```
 Projekt: <nazwa katalogu projektu> (<absolutna ścieżka>)
@@ -39,5 +39,5 @@ Nie skracaj, nie poprawiaj i nie komentuj raportu ShellyMed przed zapisem.
 1. Zapisz pełny raport do `<projekt>/.shelly/raporty/<RRRR-MM-DD>-med-<slug>.md` (utwórz katalog; jeśli plik istnieje, dodaj `-2`, `-3`).
 2. Jeśli raport ma sekcję „ŹRÓDŁA DO ZAPAMIĘTANIA”, dopisz jej wiersze do `<projekt>/.shelly/zrodla.md` (utwórz z nagłówkiem `# Pamięć źródeł Shelly` i linią `Data | Przepis lub fakt | URL | Co potwierdza`). Wpis o tym samym przepisie i URL-u zastąp nowszym.
 3. Pokaż użytkownikowi **tylko część raportu nad linią `--- SZCZEGÓŁY ---`** dosłownie, a pod nią link do pliku z pełnym raportem.
-4. Jeśli profil to „brak”, dodaj jedną linię: „Brak profilu marki. Uruchom /shelly-init (uzupełnij sekcję 12 „Medycyna”), żeby kontrole znały status podmiotu, lekarzy i zgody.”
-5. Niczego nie poprawiaj w materiale. Poprawki robi `/shelly-fix` na prośbę użytkownika.
+4. Jeśli profil to „brak”, dodaj jedną linię: „Brak profilu marki. Jeśli masz plugin Shelly, uruchom /shelly-init i uzupełnij sekcję 12 „Medycyna” (status podmiotu, lekarze, zgody).”
+5. Niczego nie poprawiaj w materiale. Poprawki robi `/shelly-fix` (plugin Shelly) na prośbę użytkownika albo główna sesja na polecenie użytkownika.

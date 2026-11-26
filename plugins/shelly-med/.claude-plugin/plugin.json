@@ -1,0 +1,7 @@
+{
+  "name": "shelly-med",
+  "version": "1.0.0",
+  "description": "ShellyMed: kontrola materiałów medycznych (przychodnie, lekarze, medycyna estetyczna, apteki, leki, wyroby, suplementy, kosmetyki). Merytoryka medyczna, prawo reklamy w ochronie zdrowia PL/UE, skaner fraz zakazanych, zasady Meta i Google.",
+  "author": { "name": "Fabian" },
+  "keywords": ["medycyna", "reklama medyczna", "qa", "prawo medyczne", "suplementy", "medycyna estetyczna"]
+}

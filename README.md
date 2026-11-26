@@ -9,6 +9,7 @@ Potrzebujesz Claude Code i dostępu do prywatnego repozytorium github.com/urbadn
 ```
 /plugin marketplace add urbadnab/shelly
 /plugin install shelly@shelly
+/plugin install shelly-med@shelly     # opcjonalnie: ShellyMed dla materiałów medycznych
 ```
 
 Aktualizacja: `/plugin marketplace update shelly`.
@@ -28,7 +29,7 @@ Bez nich Shelly działa, ale w raporcie wypisze, czego nie mogła sprawdzić. Do
 | `/shelly-init` | Tworzy profil marki `.shelly/profil.md` w projekcie: czyta repozytorium i dopytuje o resztę. Zrób to raz na projekt. |
 | `/shelly <pliki albo URL> [typ, kanał, data]` | Kontrola. W czacie werdykt i lista poprawek, pełny raport w `.shelly/raporty/`. |
 | `/shelly-fix [numery]` | Wprowadza poprawki z ostatniego raportu (domyślnie wszystkie krytyczne i ważne). |
-| `/shelly-med <pliki albo URL> [typ, kanał, data]` | ShellyMed: kontrola materiałów medycznych (merytoryka, prawo reklamy w ochronie zdrowia, frazy zakazane, Meta i Google). |
+| `/shelly-med <pliki albo URL> [typ, kanał, data]` | ShellyMed (osobny plugin `shelly-med`): kontrola materiałów medycznych. |
 | `/shelly-wyjatek <numer> [decyzja]` | Zapisuje odrzuconą uwagę w profilu, żeby nie wracała. |
 
 Przykłady:
@@ -43,20 +44,20 @@ Przykłady:
 
 ## ShellyMed (materiały medyczne)
 
-`/shelly-med` to wersja Shelly dla ochrony zdrowia: przychodnie, kliniki, lekarze, dentyści, medycyna estetyczna, fizjoterapia, apteki, leki, wyroby medyczne, suplementy, kosmetyki. Oprócz zwykłej kontroli:
+Osobny agent i osobny plugin: `/plugin install shelly-med@shelly`. Działa samodzielnie, a z pluginem Shelly zyskuje `/shelly-init`, `/shelly-fix` i `/shelly-wyjatek` (te same pliki `.shelly/` w projekcie). Komenda `/shelly-med` to kontrola dla ochrony zdrowia: przychodnie, kliniki, lekarze, dentyści, medycyna estetyczna, fizjoterapia, apteki, leki, wyroby medyczne, suplementy, kosmetyki. Oprócz zwykłej kontroli:
 
 - klasyfikuje nadawcę i przedmiot (podmiot leczniczy, lekarz, lek Rx/OTC, wyrób, suplement, kosmetyk) i dobiera właściwe przepisy;
 - skanuje tekst słownikiem 68 fraz zakazanych i ryzykownych („wyleczymy”, „gwarancja”, „na pewno”, „najlepsi”, „-30%”, „botoks”, „Czy masz cukrzycę?”…) z podstawą prawną i zamiennikiem;
 - weryfikuje treść medyczną na aktualnych wytycznych i źródłach urzędowych;
 - sprawdza zasady reklam Meta i Google dla zdrowia.
 
-Baza wiedzy: `plugins/shelly/reference/medycyna/` (stan prawny z datą, aktualizuj przy zmianach przepisów). Słownik fraz edytujesz w `plugins/shelly/scripts/generuj_frazy.py` i generujesz poleceniem `python3 generuj_frazy.py`. Skaner działa też samodzielnie:
+Baza wiedzy: `plugins/shelly-med/reference/medycyna/` (stan prawny z datą, aktualizuj przy zmianach przepisów). Słownik fraz edytujesz w `plugins/shelly-med/scripts/generuj_frazy.py` i generujesz poleceniem `python3 generuj_frazy.py`. Skaner działa też samodzielnie:
 
 ```
-python3 plugins/shelly/scripts/frazy.py --typ lecz,meta tekst.txt
+python3 plugins/shelly-med/scripts/frazy.py --typ lecz,meta tekst.txt
 ```
 
-W profilu projektu wypełnij sekcję 12 „Medycyna”.
+W profilu projektu wypełnij sekcję 12 „Medycyna”. Instrukcja bazowa Shelly jest skopiowana do `plugins/shelly-med/reference/shelly-baza.md`: po zmianach w Shelly skopiuj ją ponownie.
 
 ## Co sprawdza
 
