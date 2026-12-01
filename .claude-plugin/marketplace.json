@@ -9,15 +9,15 @@
     {
       "name": "shelly",
       "source": "./plugins/shelly",
-      "description": "Agent QA: korekta, fact-check, analiza prawna PL/UE, marka, technika social i DTP, strony www, maile, dokumenty prawne, wideo. Komendy /shelly, /shelly-fix, /shelly-wyjatek, /shelly-init.",
-      "version": "1.1.0",
+      "description": "Agent QA: korekta, fact-check, analiza prawna PL/UE/świat z lukami i legalnymi możliwościami, zgodność treści AI (AI Act, ustawa o systemach SI, FTC, platformy), marka, technika social i DTP, strony www, maile, dokumenty prawne, wideo. Komendy /shelly, /shelly-fix, /shelly-wyjatek, /shelly-init.",
+      "version": "1.2.0",
       "category": "productivity"
     },
     {
       "name": "shelly-med",
       "source": "./plugins/shelly-med",
       "description": "ShellyMed: osobny agent kontroli materiałów medycznych. Merytoryka, prawo reklamy w ochronie zdrowia (art. 14 UDL, KEL 2025, Prawo farmaceutyczne, wyroby medyczne, suplementy, kosmetyki), 68 fraz zakazanych z zamiennikami, Meta i Google. Komenda /shelly-med.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "category": "productivity"
     }
   ]

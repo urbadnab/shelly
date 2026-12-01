@@ -92,3 +92,18 @@ Regulamin, polityka prywatności, polityka cookies, umowa, klauzula, zgoda.
 - Napisy: wypalone albo plik napisów, zgodność ze scenariuszem, jeśli jest.
 - Dźwięk: transkrypcja tylko, jeśli jest `whisper`; w przeciwnym razie mowa i licencja muzyki trafiają do „Czego nie mogłam sprawdzić” albo do ręcznego sprawdzenia.
 - Pierwsze 2 sekundy jako hak (H).
+
+## I. AI i treści syntetyczne (każdy materiał)
+Baza: `prawo-ai.md` (drzewo decyzji w sekcji 6, luki w sekcji 7).
+- **Pochodzenie:** czy tekst, obraz, wideo, dźwięk lub głos są wygenerowane lub zmienione przez AI; metadane C2PA i IPTC, znaki wodne, cechy wizualne (dłonie, napisy, tekstury, nienaturalne odbicia), deklaracja autora, profil.
+- **Kwalifikacja (AI Act art. 50):** deepfake (realistyczny, przypomina istniejące osoby, przedmioty, miejsca, podmioty lub zdarzenia); tekst informujący o sprawach interesu publicznego; utwór artystyczny lub satyryczny; ilustracja nierealistyczna; standardowa edycja; chatbot.
+- **Etykieta:** czy wymagana; czy jest; czy jest jasna, wyraźna, widoczna przy pierwszym kontakcie, dostępna (kontrast, czytelność, także w wideo i audio); czy ma właściwe brzmienie (zalecane ikony UE z kodeksu praktyk).
+- **Prawda mimo etykiety:** czy obraz AI nie udaje prawdziwego zespołu, wnętrza, sprzętu, klienta, efektu, produktu (UPNPR, motyw 137 AI Act); czy opinie i rekomendacje nie są wygenerowane.
+- **Prawa osób:** wizerunek i głos istniejącej osoby (zgoda obejmująca AI), podobieństwo do osób publicznych, materiały intymne (zakaz art. 5 ust. 1 lit. ba od 2.12.2026), dzieci.
+- **Dane:** czy do narzędzia AI wprowadzono dane osobowe lub zdrowotne (RODO, umowa powierzenia, transfer poza EOG).
+- **Licencja narzędzia:** użycie komercyjne, znak wodny, atrybucja.
+- **Rynek i platformy:** Meta, TikTok, YouTube, Google; USA (FTC, Nowy Jork: syntetyczni wykonawcy w reklamie), Chiny, UK — gdy kampania tam trafia.
+- **Zakazane praktyki AI:** manipulacja lub wykorzystywanie słabości (wiek, choroba, sytuacja ekonomiczna) przez personalizację AI (art. 5 ust. 1 lit. a i b).
+- **Luki i możliwości:** dla każdego obowiązku sprawdź, czy istnieje legalny wyjątek lub tańsza droga do celu (sekcja 7 bazy); opisz warunki i ryzyko.
+
+Progi: deepfake bez etykiety, obraz AI udający rzeczywistość firmy, wizerunek realnej osoby bez zgody, wygenerowane opinie → K. Brak etykiety tam, gdzie wymaga jej tylko platforma, etykieta nieczytelna lub ukryta tylko w opisie przy deepfake'u, brak dokumentacji weryfikacji tekstu w interesie publicznym → W. Brak dobrowolnej etykiety przy ilustracji AI → S.

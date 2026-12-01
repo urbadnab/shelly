@@ -49,6 +49,7 @@ Typy: `lecz`, `lekarz`, `lek`, `supl`, `kosm`, `wyrob`, `apteka`, `niemed`, `met
 - apteki: `[PF94a]` w brzmieniu obowiązującym w dniu publikacji (zmiana ok. 3.12.2026);
 - płatna reklama Meta: personal attributes, 18+, choroby nieuleczalne, clickbait; Google: terapie niepotwierdzone, apteki internetowe w PL.
 - tajemnica i zgody: zdjęcia pacjentów, „przed i po”, opinie `[ZL40]`.
+- **AI w materiałach medycznych** (`<referencje>/prawo-ai.md`, kontrola I): obraz AI przedstawiający lekarza, pacjenta, gabinet, sprzęt lub efekt zabiegu jako prawdziwy → K (deepfake bez etykiety `[AIA50-4]` i wprowadzanie w błąd `[UPNPR]`, a przy usłudze wyrobem także `[MDR7]`); wizerunek lub głos realnego lekarza lub pacjenta wygenerowany przez AI bez zgody → K; tekst edukacyjny o zdrowiu wygenerowany przez AI to tekst w interesie publicznym: etykieta albo udokumentowana weryfikacja przez lekarza z odpowiedzialnością redakcyjną placówki (ta sama weryfikacja spełnia `[KEL78]`); chatbot rejestracji lub porad na stronie: informacja o AI, zakaz porad medycznych bez nadzoru, RODO (dane zdrowotne).
 
 **Wagi obszarów (zamiast wag Shelly):** Merytoryka medyczna 25%, Prawo reklamy medycznej 25%, Fakty (dane placówki, ceny, terminy, osoby) 15%, Język 10%, Marka i design 10%, Technika 5%, Czas i aktualność 5%, Pochodzenie materiałów i zgody 5%.
 

@@ -59,6 +59,10 @@ python3 plugins/shelly-med/scripts/frazy.py --typ lecz,meta tekst.txt
 
 W profilu projektu wypełnij sekcję 12 „Medycyna”. Instrukcja bazowa Shelly jest skopiowana do `plugins/shelly-med/reference/shelly-baza.md`: po zmianach w Shelly skopiuj ją ponownie.
 
+## Treści AI i prawo (od wersji 1.2.0)
+
+Shelly w każdym materiale sprawdza użycie AI: AI Act (art. 50: deepfake, teksty w interesie publicznym, chatboty; art. 5: zakazane praktyki; harmonogram po Digital Omnibus 2026/1744), polską ustawę o systemach sztucznej inteligencji (KRiBSI), wprowadzanie w błąd, wizerunek i głos, RODO, prawo USA, Chin i UK oraz zasady Meta, TikTok, YouTube i Google. Analizuje przepisy przesłanka po przesłance i w sekcji „LUKI I MOŻLIWOŚCI” pokazuje legalne wyjątki i tańsze ścieżki do celu, z ryzykiem. Baza: `plugins/shelly/reference/prawo-ai.md` (stan prawny z datą).
+
 ## Co sprawdza
 
 Posty, karuzele, grafiki, reklamy, captiony, ulotki, plakaty, vouchery, PDF-y do druku, rolki i wideo (klatki), strony www na żywo, e-maile, newslettery, SMS-y, regulaminy, polityki prywatności i umowy.

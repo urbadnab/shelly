@@ -51,3 +51,10 @@ Każde wywołanie Bash to osobna powłoka. Na początku utwórz katalog roboczy 
 - Kolejność źródeł: API Sejmu (`https://api.sejm.gov.pl/eli/acts/DU/<rok>/<poz>`; tekst: `.../text.pdf`), `dziennikustaw.gov.pl`, `isap.sejm.gov.pl` (przy CAPTCHA nie obchodź zabezpieczenia), `gov.pl`, `uodo.gov.pl`, `uokik.gov.pl`, `eur-lex.europa.eu`, centra pomocy platform.
 - Tekst jednolity: `curl -sL "https://api.sejm.gov.pl/eli/acts/DU/<rok>/<poz>/text.pdf" -o "$T/akt.pdf" && pdftotext -layout "$T/akt.pdf" - | grep -n -A15 "Art. <nr>"`.
 - Znalezienie aktualnego tekstu jednolitego: `curl -s "https://api.sejm.gov.pl/eli/acts/DU/<rok>/<poz>/references"` (sekcja „Tekst jednolity”) albo WebSearch „tekst jednolity <nazwa ustawy> <rok>”.
+
+## Pochodzenie AI (metadane i znaki)
+- Pełne metadane: `exiftool -a -G1 "<plik>"` (jeśli jest), szukaj: `DigitalSourceType` (np. `trainedAlgorithmicMedia`, `compositeWithTrainedAlgorithmicMedia`), `Software`, `Creator Tool`, `c2pa`, `jumbf`, `Credit`, nazw narzędzi.
+- Bez exiftool: `mdls "<plik>"` (macOS) oraz `strings "<plik>" | grep -i -E "c2pa|jumbf|contentcredentials|trainedAlgorithmic|midjourney|dall|firefly|stable diffusion|higgsfield|openai|gemini|imagen|runway|sora|kling|ideogram|flux" | head`.
+- PDF: `pdfinfo "<plik>"` (Creator, Producer), obrazy: `pdfimages -list`, potem metadane wyciągniętych obrazów.
+- Wideo: `ffprobe -v error -show_entries format_tags -of default "<plik>"`.
+- Brak metadanych nie dowodzi braku AI (platformy i eksport je usuwają). Oceniaj też wzrokowo i według deklaracji.
