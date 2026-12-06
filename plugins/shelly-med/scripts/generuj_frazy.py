@@ -94,6 +94,21 @@ r("N01", r"\bNFZ\b|\bbezpłatn\w* w ramach|\bna fundusz\b|\brefundowan\w*", "D",
 r("N02", r"\bszczepi\w*", "D", "all", "szczepienia", "PF57 ust. 2 (wyjątek dla szczepień z komunikatu GIS)", "sprawdź, czy szczepionka jest w komunikacie GIS; podaj zalecenia zgodnie z PSO")
 
 
+# 10. Reguły z researchu 6.12.2026 (wiedza/01, 02, 04, 05, 08)
+r("R06", r"\bvistabel\w*|\bnuceiva\w*|\balluzience\w*|\bizotretyno\w*", "K", "all", "nazwa leku Rx", "PF art. 57; GOOGLE", "usuń nazwę; „konsultacja lekarska” bez nazwy leku")
+r("R07", r"\bjuvederm\w*|\brestylane\w*|\bradiesse\w*|\bsculptra\w*|\bstraumann\w*|\bnobel biocare|\bmorpheus ?8|\bultherap\w*|\bfotona\w*", "W", "all", "marka wyrobu medycznego", "UWM art. 55 i 58; rozp. o reklamie wyrobów", "nazwa metody bez marki; reklama wyrobu tylko z ostrzeżeniem i za zgodą podmiotu gospodarczego")
+r("E01", r"(kosmetolog|kosmetyczk|linergist)\w*.{0,80}(botoks|toksyn|wypełniacz|hialuron|nici|lipoliz|osocz|mezoterapi\w+ igł)|(botoks|toksyn\w+ botulin|wypełniacz|nici lift|lipoliz)\w*.{0,80}(kosmetolog|kosmetyczk|linergist)", "K", "all", "zabieg lekarski oferowany przez nie-lekarza", "Komunikat MZ 23.01.2026; UZL art. 58", "usuń; zabieg wykonuje lekarz lub lekarz dentysta")
+r("E02", r"(specjalist|ekspert)\w*\s+(od |ds\.? |w zakresie |w dziedzinie )?medycyny estetycznej", "K", "all", "nieistniejący tytuł specjalisty", "KEL art. 70 i 73", "„lek. … (specjalizacja), certyfikat umiejętności z medycyny estetyczno-naprawczej” (jeśli posiada)")
+r("E03", r"\bPRP\b|osocz\w+ bogatopłytkow\w*|komór\w* macierzyst\w*|terapi\w* komórkow\w*|egzosom\w*", "W", "all", "terapia, której Google nie pozwala promować", "GOOGLE healthcare (terapie komórkowe i niepotwierdzone)", "nie używać w Google Ads ani na stronie docelowej; treść merytoryczna do weryfikacji lekarza")
+r("E04", r"wlew\w* witamin\w*|ozonoterapi\w*|kroplówk\w* (na |odmładz|detoks|witamin)\w*", "W", "all", "metoda o wątpliwych dowodach", "KEL art. 6 ust. 2; UPNPR art. 7 pkt 17", "ocena lekarska i źródła; bez obietnic zdrowotnych")
+r("Z09", r"\bkonkurs\w*|\brozdanie\b|\bgiveaway\b|\bwygraj\w*", "W", "lecz,lekarz,wyrob,apteka", "konkurs lub rozdanie", "UDL14; regulamin konkursu", "treść edukacyjna zamiast konkursu")
+r("Z10", r"(rabat|zniżk\w*|gratis|prezent|voucher|nagrod\w*).{0,50}opini\w*|opini\w*.{0,50}(rabat|zniżk\w*|gratis|prezent|w zamian)", "K", "all", "korzyść za opinię", "UPNPR art. 7 pkt 26; zasady Google i ZnanyLekarz", "„Będziemy wdzięczni za szczerą opinię.” bez korzyści")
+r("D01", r"(podczas|na) (pani|pana|twoj\w+) wizy\w+|nie (stawił\w*|przyszł\w*|opłacił\w*) się|nasz\w* pacjent\w* [A-ZŁŚŻŹĆ]\w+", "K", "all", "ujawnienie, że ktoś jest pacjentem", "prawa pacjenta art. 13 i 14; UZL art. 40; RODO art. 9", "neutralna odpowiedź bez potwierdzania wizyty i kontakt prywatny")
+r("D02", r"(wypełniając|wysyłając) formularz.{0,80}(zgadzasz|wyrażasz zgodę).{0,80}(marketing|handlow|ofert)|korzystając (z|ze) (strony|serwisu).{0,50}(zgadzasz|akceptujesz)|dalsze (korzystanie|przeglądanie).{0,50}zgod", "K", "all", "zgoda domniemana", "PKE art. 398 do 400; RODO art. 7", "osobna, niezaznaczona zgoda; baner z aktywnym wyborem")
+r("D03", r"(wyślij|prześlij|podeślij)\w*.{0,40}(zdjęci|wynik)\w*.{0,40}(whatsapp|messenger|wiadomości prywatnej|\bdm\b|priv)", "W", "all", "dane o zdrowiu przez komunikator", "RODO art. 9 i 32", "bezpieczny kanał placówki")
+r("P01", r"e-?recept\w* (online|przez internet)|recept\w* (online|przez internet)", "K", "meta,lecz,lekarz", "recepta online jako przekaz", "GOOGLE; UDL14", "„konsultacja lekarska” bez obietnicy recepty")
+r("P02", r"dla nastolat\w*|studniówk\w*|\b13\+|\bdla uczennic", "W", "wyrob,meta,lek", "kierowanie do małoletnich", "UWM art. 55 ust. 2 pkt 2; META 18+", "targetowanie 18+, bez przekazu do małoletnich")
+
 if __name__ == "__main__":
     import os, re
     out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "reference", "medycyna", "frazy.tsv")

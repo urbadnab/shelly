@@ -1,0 +1,274 @@
+# Prawo AI dla agencji marketingu medycznego
+
+Stan na: 2026-12-06
+
+## Najważniejsze w 10 punktach
+
+1. Wytyczne Komisji do art. 50 są opublikowane po polsku (C/2026/6005, Dz.Urz. UE 12.11.2026; przyjęte 20.07.2026 wg opracowań). Nie są wiążące. [PIERWOTNE]
+2. Realistyczna postać wygenerowana przez AI (fikcyjna „pacjentka”, „lekarz”, awatar) mieści się w pojęciu „osoby” w definicji deepfake. Fikcyjność nie zwalnia z etykiety. [PIERWOTNE]
+3. Tekst reklamowy jest poza obowiązkiem dla tekstów tylko wtedy, gdy nie zawiera oświadczeń np. o zdrowiu. W marketingu medycznym trzeba więc albo oznaczać tekst AI, albo udokumentować merytoryczną weryfikację i odpowiedzialność redakcyjną. [PIERWOTNE]
+4. Agencja używająca AI jest podmiotem stosującym. Klient, który tylko zleca i nie decyduje o użyciu AI, nim nie jest. [PIERWOTNE]
+5. Kodeks praktyk (10.06.2026) uznany za odpowiedni: opinia Komisji 8.07.2026 i Rady ds. AI dzień później. Ikony UE są dobrowolne; sama ikona nie daje zgodności. [PIERWOTNE]
+6. Od 2.12.2026 stosuje się już zakaz z art. 5 ust. 1 lit. ba i bb, a okres przejściowy dla znakowania maszynowego (art. 50 ust. 2) upłynął. [PIERWOTNE]
+7. Dla MŚP maksymalna kara to niższa z dwóch wartości (kwota albo procent obrotu), art. 99 ust. 6. [PIERWOTNE]
+8. KRiBSI: ustawa obowiązuje od 11.08.2026, kontrole, postępowania, kary i opinie indywidualne od 28.10.2026. Opinia indywidualna kosztuje 150 zł i wiąże organy. [PIERWOTNE]
+9. O tym, czy bot jest wyrobem medycznym, decyduje przewidziane zastosowanie, także wynikające z materiałów i oświadczeń promocyjnych (art. 2 pkt 12 MDR). Hasło agencji może zrobić z bota wyrób. [PIERWOTNE]
+10. Art. 12 KEL pozwala lekarzowi używać AI w diagnostyce, leczeniu i profilaktyce tylko z informacją, zgodą, algorytmem dopuszczonym i certyfikowanym oraz decyzją lekarza. [PIERWOTNE]
+
+## Szczegóły
+
+Skróty źródeł (odczyt 6.12.2026):
+- **AIA**: rozp. 2024/1689, http://publications.europa.eu/resource/celex/32024R1689 (tekst pierwotny, czytać razem z Omnibusem).
+- **OMN**: rozp. 2026/1744 z 8.07.2026, Dz.Urz. UE L 24.07.2026, http://publications.europa.eu/resource/celex/32026R1744
+- **WYT**: wytyczne C/2026/6005, http://data.europa.eu/eli/C/2026/6005/oj
+- **KOD**: https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content (PDF: https://ec.europa.eu/newsroom/dae/redirection/document/129555)
+- **USI**: Dz.U. 2026 poz. 1003, https://api.sejm.gov.pl/eli/acts/DU/2026/1003/text.pdf
+
+Uwaga techniczna: EUR-Lex bywa pusty dla `curl`, ale `curl -H "Accept: application/xhtml+xml" -H "Accept-Language: pol" http://publications.europa.eu/resource/celex/<CELEX>` oddaje pełny tekst.
+
+### 1. AI Act po 2026/1744
+
+**Art. 4 (kompetencje)** [PIERWOTNE: OMN]
+- Dostawcy i podmioty stosujące „podejmują środki, które wspierają rozwój kompetencji w zakresie AI” u personelu i osób działających w ich imieniu (też freelancerów).
+- Nie trzeba zapewniać określonego poziomu u każdej osoby.
+
+**Art. 5 (zakazy)** [PIERWOTNE: AIA, OMN]
+- lit. a: techniki podprogowe, celowo manipulacyjne lub wprowadzające w błąd, znacząco zmieniające zachowanie i mogące wyrządzić poważną szkodę.
+- lit. b: wykorzystywanie słabości ze względu na wiek, niepełnosprawność, sytuację społeczną lub ekonomiczną, z takim samym progiem szkody.
+- lit. ba (od 2.12.2026): realistyczne materiały z intymnymi częściami ciała lub czynnościami seksualnymi identyfikowalnej osoby bez dobrowolnej, konkretnej, świadomej, jednoznacznej i wyraźnej zgody. Ust. 1b: manipulacja, która nie zwiększa ekspozycji ani nie zmienia charakteru czynności, nie jest manipulacją w tym sensie. Istotne dla ginekologii estetycznej, chirurgii piersi i zdjęć „przed i po”.
+- lit. bb (od 2.12.2026): materiały przedstawiające seksualne wykorzystywanie dzieci.
+
+**Art. 50 (przejrzystość, od 2.08.2026)** [PIERWOTNE: AIA, OMN, WYT]
+- ust. 1 (dostawca): informacja o rozmowie z AI, chyba że to oczywiste.
+- ust. 2 (dostawca): maszynowe oznaczenie wyników. Systemy sprzed 2.08.2026 miały czas do 2.12.2026 (art. 111 ust. 4).
+- ust. 3: informowanie przy rozpoznawaniu emocji i kategoryzacji biometrycznej.
+- ust. 4 akapit 1 (stosujący): ujawnienie deepfake. Łagodniej przy dziełach wyraźnie artystycznych, satyrycznych, fikcyjnych.
+- ust. 4 akapit 2: ujawnienie tekstu publikowanego, by informować o sprawach interesu publicznego, chyba że była weryfikacja człowieka lub kontrola redakcyjna i ktoś ponosi odpowiedzialność redakcyjną.
+- ust. 5: jasno i wyraźnie, najpóźniej przy pierwszej interakcji lub styczności, z wymogami dostępności.
+- ust. 7 po Omnibusie: Komisja ocenia kodeksy praktyk; zniesiono zatwierdzanie ich aktem wykonawczym.
+- Treści wytworzonych (obraz, audio, wideo) przed 2.08.2026 nie trzeba oznaczać wstecz. Tekst sprzed tej daty opublikowany po niej trzeba (WYT pkt 154).
+
+**Art. 99 (kary)** [PIERWOTNE: AIA, OMN]
+- art. 5: do 35 mln EUR lub 7% obrotu (wyższa).
+- art. 50 (ust. 4 lit. g): do 15 mln EUR lub 3%.
+- nieprawdziwe informacje dla organów: do 7,5 mln EUR lub 1%.
+- ust. 6: MŚP płaci najwyżej niższą z tych dwóch wartości.
+- ust. 6a (nowy): dla małych spółek o średniej kapitalizacji to samo przy karach z ust. 4 i 5.
+- ust. 7: przy wymiarze liczą się m.in. waga, wielkość firmy, współpraca, wdrożone środki, umyślność.
+
+**Art. 113 (terminy)** [PIERWOTNE: OMN]
+- 2.02.2025: rozdziały I i II (poza lit. ba, bb i ust. 1a, 1b).
+- 2.08.2026: stosowanie ogólne, w tym art. 50.
+- 2.12.2026: art. 5 lit. ba i bb.
+- 2.12.2027: wysokie ryzyko z załącznika III. 2.08.2028: wysokie ryzyko z załącznika I (obejmuje wyroby medyczne).
+
+### 2. Wytyczne do art. 50: co zmienia praktykę agencji [PIERWOTNE: WYT]
+
+**Role (pkt 10–17)**
+- Pracownicy i freelancerzy agencji nie są osobnymi podmiotami stosującymi.
+- Podmiot stosujący w łańcuchu powinien umownie dbać, by etykieta była widoczna u odbiorcy końcowego.
+- Firma spoza UE publikująca deepfake w reklamie w UE też podlega.
+- Dostawcą chatbota jest ten, kto udostępnia go pod własną nazwą, także po modyfikacji cudzego systemu. Agencja sprzedająca bota „pod swoją marką” bierze obowiązki z ust. 1 i 2.
+
+**Deepfake (pkt 114–116)**
+- „Osoby” to także realistyczne awatary i osoby wygenerowane przez AI; „przedmioty” i „miejsca” to też budynki, sprzęt, towary, lokalizacje.
+- Ocena jest obiektywna, zamiar wprowadzenia w błąd nie ma znaczenia. Jeśli odbiorcami mogą być seniorzy lub dzieci, wystarczy, że oni mogą się pomylić.
+- Zwykle nie deepfake: światło, kolor, szum, usunięcie przechodniów, tło czysto estetyczne, prawdziwy produkt na tle AI (jeśli nie myli co do produktu), rysunek, scena wyraźnie fantastyczna.
+- Deepfake wg przykładów: awatar prezesa, AI-wizerunek influencera w reklamie, obraz produktu pokazujący go jako lepszy niż jest.
+- Wyjątek artystyczny interpretuje się wąsko. Nie obejmuje filmu w stylu telezakupów z syntetycznymi osobami ani syntetycznego influencera testującego produkt.
+
+**Tekst (pkt 130–138)**
+- „Opublikowany”: dostępny dla nieokreślonej liczby osób. Korespondencja i intranet nie.
+- Interes publiczny obejmuje m.in. zdrowie publiczne i bezpieczeństwo konsumentów. Przykład objęty: artykuł lifestylowy o wpływie diet na chorobę.
+- Poza zakresem: reklama lub opis produktu bez oświadczeń np. o zdrowiu, bezpieczeństwie, zrównoważonym rozwoju; krótkie teksty bez wiedzy, opinii i faktów.
+- Weryfikacja: osoba z właściwą wiedzą, co najmniej sprawdzenie prawdziwości. Korekta językowa, sama polityka redakcyjna lub pobieżna akceptacja nie wystarczą.
+- Istotna zmiana przez AI po akceptacji kasuje wyjątek.
+- Dane i kontakt odpowiedzialnego redakcyjnie powinny być publicznie dostępne.
+- Tłumaczenie AI zweryfikowane przez człowieka mieści się w wyjątku.
+
+**Chatbot (pkt 36–45)**
+- Chatbot na stronie lub w pomocy nie korzysta z wyjątku „to oczywiste”.
+- Nie wystarczy: sam regulamin lub link, samo słowo „asystent”, ogólne „strona korzysta z AI”, same metadane, „używamy LLM”.
+- Zwykle wystarcza jedno wyraźne powiadomienie przed rozmową; przy seniorach, dzieciach i wyższym ryzyku przypomnienia i stały znacznik. Voicebot: komunikat głosowy na początku.
+
+### 3. Kodeks praktyk i ikony UE
+
+- Sekcja 1: dostawcy (znakowanie, wykrywanie). Sekcja 2: podmioty stosujące (etykiety). [PIERWOTNE: KOD]
+- Status: uznany za odpowiedni; ok. 190 sygnatariuszy do końca lipca 2026. [PIERWOTNE: KOD; opinia: https://digital-strategy.ec.europa.eu/en/library/commission-opinion-assessment-code-practice-transparency-ai-generated-content]
+- Projekt etykiety (sygnatariusze, środek 1.1): główny element to skrót „AI” (w języku narodowym, jeśli wymaga tego prawo językowe). Czy polskie przepisy o języku wymagają „SI” lub dopisku: [DO POTWIERDZENIA]; bezpiecznie dodać polski podpis.
+- Umiejscowienie (1.2): widoczne bez klikania, wtopione w treść lub równoważna nakładka, np. prawy górny róg; wideo: na początku, w miarę możliwości powtarzane i po przerwach; audio: komunikat słowny na początku; tekst: nad tekstem lub przy nagłówku. [PIERWOTNE]
+- Kontekst medyczny jest wymieniony jako wrażliwy przy projektowaniu etykiety. [PIERWOTNE]
+- Procesy (zobowiązanie 2 i 4): proporcjonalna dokumentacja, szkolenie, poprawianie braków; dla wyjątku redakcyjnego: imię, rola i kontakt odpowiedzialnego oraz opis procesu (nie trzeba rejestrować każdego tekstu). [PIERWOTNE]
+- Ikony: „AI” podstawowa, „w pełni wygenerowane”, „częściowo zmodyfikowane”; darmowe także dla niesygnatariuszy; nie dowodzą same zgodności. https://digital-strategy.ec.europa.eu/en/policies/eu-icons-labelling-ai-generated-content (SVG: https://ec.europa.eu/newsroom/dae/redirection/document/129546, PNG: .../129547) [PIERWOTNE]
+
+### 4. Polska: ustawa i KRiBSI
+
+- Wejście w życie 11.08.2026; art. 8–18 i rozdziały 3–5, 8, 9 od 28.10.2026. [PIERWOTNE: USI art. 127 i metadane API Sejmu]
+- Kary nakłada Komisja według AI Act (art. 104); obniżka 10–50% po wykonaniu działań z ostrzeżenia (art. 107); odwołanie do SO w Warszawie (art. 109). Utrudnianie kontroli: ograniczenie wolności albo grzywna (art. 112). [PIERWOTNE]
+- Opinie indywidualne (art. 8–13): wniosek także o zdarzenie przyszłe, 150 zł, 30 dni (60 przy skomplikowanych), milczenie oznacza zgodę ze stanowiskiem wnioskodawcy; opinia wiąże Komisję i organy, których opinii zasięgnięto (art. 13 w związku z art. 12 ust. 2). [PIERWOTNE]
+- Przewodnicząca Pamela Krzypkowska (Sejm 18.09.2026, Senat 24.09.2026); pierwsze posiedzenie 28.10.2026; w listopadzie nabory do biura. [WTÓRNE: https://www.prawo.pl/biznes/pamela-krzypkowska-przewodniczaca-kribsi,1553478.html, https://www.bankier.pl/wiadomosc/Polska-ma-polskiego-szeryfa-od-AI-Senat-zatwierdzil-szefowa-nowego-urzedu-9202005.html]
+- Decyzji o karach za art. 50 nie znaleziono. [DO POTWIERDZENIA]
+
+### 5. UODO
+
+- Wizerunek to dane osobowe; UODO uważa, że obecne prawo nie daje skutecznej ochrony przed deepfake (styczeń 2026). [WTÓRNE z wyników wyszukiwania; strona UODO: https://uodo.gov.pl/pl/644/4111]
+- Prezes UODO nakazał Meta czasowe wstrzymanie w Polsce fałszywych reklam z danymi R. Brzoski i O. Mensah. [WTÓRNE (streszczenie wyszukiwarki): https://uodo.gov.pl/pl/138/3268, https://uodo.gov.pl/pl/138/3266]
+- Odrębnego stanowiska UODO o AI w marketingu medycznym lub o danych pacjentów w narzędziach AI nie znaleziono. [DO POTWIERDZENIA]
+- Deepfake z żyjącą, identyfikowalną osobą wymaga też podstawy z RODO i informacji (WYT pkt 127). [PIERWOTNE] Dane o zdrowiu w bocie lub w promptach to art. 9 RODO (wniosek; tekstu RODO w tej sesji nie odczytywano).
+
+### 6. UOKiK i nieuczciwe praktyki
+
+- Nie znaleziono decyzji ani zarzutów Prezesa UOKiK dotyczących wprost reklamy tworzonej przez AI. [DO POTWIERDZENIA] Teza z blogów, że brak etykiety AI to kryptoreklama z karą do 10% obrotu, nie ma potwierdzenia: nie powtarzać.
+- Etykieta AI nie czyni treści zgodną z prawem (motyw 137, WYT pkt 129). [PIERWOTNE]
+- Ustawa o przeciwdziałaniu nieuczciwym praktykom rynkowym (Dz.U. 2023 poz. 845): kryptoreklama, fałszywe opinie i nieprawdziwe twierdzenia o leczeniu są praktykami zakazanymi. [PIERWOTNE: https://api.sejm.gov.pl/eli/acts/DU/2023/845/text.pdf]
+- Nowelizacja Dz.U. 2026 poz. 1353 wchodzi w życie 27.09.2027. [PIERWOTNE: https://api.sejm.gov.pl/eli/acts/DU/2026/1353/text.pdf]
+- Reklama przez influencera lub wirtualną postać wymaga osobnego oznaczenia reklamy, niezależnie od etykiety AI. [WTÓRNE: https://lexvera.pl/oznaczanie-reklam-influencer-uokik/]
+- Prawo reklamy działalności leczniczej i KEL obowiązują niezależnie od AI (poza zakresem tego pliku).
+
+### 7. MDR: kiedy bot lub program staje się wyrobem
+
+Źródła: MDR, http://publications.europa.eu/resource/celex/32017R0745; MDCG 2019-11 rev. 1 (czerwiec 2025), https://health.ec.europa.eu/document/download/b45335c5-1679-4c71-a91c-fc7a4d37f12b_en?filename=md_mdcg_2019_11_guidance_qualification_classification_software_en.pdf
+
+- Wyrób to też oprogramowanie przewidziane przez producenta m.in. do diagnozowania, profilaktyki, monitorowania, przewidywania, prognozowania, leczenia lub łagodzenia choroby (art. 2 pkt 1). [PIERWOTNE]
+- Przewidziane zastosowanie wynika z etykiety, instrukcji, materiałów i oświadczeń promocyjnych lub sprzedażowych oraz oceny klinicznej (art. 2 pkt 12). [PIERWOTNE]
+- Oprogramowanie ogólne i związane ze stylem życia nie jest wyrobem (motyw 19). [PIERWOTNE]
+- MDCG: fakturowanie, planowanie personelu, e-mail, komunikatory, aplikacje wellness nie są oprogramowaniem medycznym; systemy z rejestracją terminów same nim nie są; narzędzia łączące wiedzę medyczną z danymi pacjenta w celu zaleceń diagnostycznych lub terapeutycznych są wyrobami. „Proste wyszukiwanie” przestaje być proste, gdy np. wyszukiwanie NLP służy celowi medycznemu. Moduły ocenia się osobno. [PIERWOTNE]
+- Reguła 11: informacje do decyzji diagnostycznych lub terapeutycznych to co najmniej klasa IIa (IIb lub III przy poważniejszych skutkach); pozostałe oprogramowanie klasa I. [PIERWOTNE]
+- Art. 7: zakaz przypisywania wyrobowi w reklamie funkcji, których nie ma. [PIERWOTNE]
+
+Praktyczny podział (wniosek z powyższego, nie cytat; MDCG nie rozstrzyga wprost o „chatbotach przychodni”):
+
+| Funkcja bota | Ocena |
+|---|---|
+| godziny, cennik, dojazd, rejestracja, przypomnienia | raczej nie wyrób |
+| ogólna informacja o zabiegu z zatwierdzonych treści | raczej nie wyrób, o ile bez porad dla konkretnej osoby |
+| pytanie o objawy i wskazanie pilności, specjalisty lub rozpoznania | prawdopodobnie wyrób (min. IIa) |
+| dobór zabiegu lub preparatu na podstawie danych albo zdjęcia pacjenta | wysokie ryzyko kwalifikacji, wymaga analizy |
+
+Wyrób z AI wymagający oceny jednostki notyfikowanej będzie systemem wysokiego ryzyka (art. 6 ust. 1 AIA) od 2.08.2028. [PIERWOTNE dla daty]
+
+### 8. KEL i AI
+
+- Art. 12: warunki (informacja, świadoma zgoda, algorytm dopuszczony i certyfikowany, decyzja lekarza). [PIERWOTNE: https://nil.org.pl/uploaded_images/1723037323_kel-2305.pdf]
+- Komentarz Komisji Etyki Lekarskiej: zgoda wymagana, gdy AI ma kluczowe znaczenie (np. samodzielnie daje wynik diagnostyczny); przy funkcjach wspomagających nie, choć zaleca się informować. Zgoda może być ustna lub dorozumiana. [PIERWOTNE: https://nil.org.pl/aktualnosci/8700-komentarz-do-znowelizowanego-kel-art-12]
+- Art. 12 dotyczy postępowania diagnostycznego, leczniczego i zapobiegawczego, nie tworzenia treści marketingowych. [PIERWOTNE dla brzmienia; wniosek]
+
+### 9. Prawo autorskie do treści AI
+
+- PL: utwór to „przejaw działalności twórczej o indywidualnym charakterze” (art. 1), prawo przysługuje twórcy (art. 8). Wymóg człowieka to utrwalona wykładnia; polskiego wyroku o AI nie znaleziono. [PIERWOTNE dla przepisów: Dz.U. 2025 poz. 24; wykładnia DO POTWIERDZENIA]
+- Nowelizacje z 2026 r.: m.in. Dz.U. 2026 poz. 1477 dotyczy wynagrodzenia za użyczenia, nie AI. [PIERWOTNE]
+- Niemcy, AG München 142 C 9786/25 z 13.02.2026: brak ochrony logo wygenerowanych z ogólnych promptów; ochrona możliwa tylko przy rozpoznawalnym twórczym wkładzie człowieka (I instancja). [WTÓRNE: https://www.taylorwessing.com/en/insights-and-events/insights/2026/02/once-again-no-copyright-proetection-for-ai-generated-output]
+- Czechy, sąd miejski w Pradze 2023: obraz z ogólnego promptu bez ochrony. [WTÓRNE: https://www.morganlewis.com/pubs/2026/06/ai-and-copyright-judicial-landscape-in-germany]
+- TSUE C-580/23 (Mio, 4.12.2025): standard oryginalności (nie dotyczy AI). [WTÓRNE]
+- TSUE C-250/25 Like Company: opinia rzecznika generalnego 3.11.2026 (chatbot a prawa wydawców prasy), wyroku brak. [WTÓRNE: https://ceadigilaw.org/en/blog/like-company-advocate-general-ai-chatbots-press/]
+- Art. 81 pr. aut.: rozpowszechnianie wizerunku wymaga zezwolenia (z wyjątkami ustawowymi). [PIERWOTNE]
+- Etykieta lub ikona AI nie przesądza o ochronie autorskoprawnej (WYT pkt 128). [PIERWOTNE]
+
+### 10. USA i UK (skrót)
+
+- Nowy Jork, GBL § 396-b: od 9.06.2026 ujawnienie „syntetycznego wykonawcy” w reklamie, przy rzeczywistej wiedzy; 1 000 USD, potem 5 000 USD; wyjątki m.in. dla reklam wyłącznie audio i tłumaczeń. [WTÓRNE: https://www.cooley.com/news/insight/2026/2026-01-29-new-york-enacts-synthetic-performer-disclosure-law-for-advertisements-including-those-using-generative-ai]
+- USA federalnie: brak ogólnego obowiązku etykiety AI; twierdzenia zdrowotne wymagają dowodów (sekcja 5 FTC Act); w lipcu 2026 projekt stanowiska FTC o AI. [WTÓRNE: https://www.coblentzlaw.com/news/genai-in-advertising-and-influencer-marketing-the-legal-framework-2026-update/]
+- UK: ASA stosuje te same zasady do twierdzeń wygenerowanych przez AI; zaleca nie sugerować, że chatbot zastępuje terapeutę. [WTÓRNE: https://www.intercepta.ai/blog/ai-generated-advertising-asa-ftc/] Wytycznych MHRA o chatbotach nie sprawdzono.
+
+### 11. Platformy
+
+- Google: od lipca 2026 ustawienie etykiety AI lub własna etykieta na kreacji; wskazane UE, Indie, Nowy Jork; ustawienie nie gwarantuje zgodności. [PIERWOTNE: https://support.google.com/adspolicy/answer/17257106?hl=en]
+- Meta: etykieta „AI info”, także automatyczna przy narzędziach Meta. [WTÓRNE: https://commonthreadco.com/blogs/coachs-corner/meta-ai-ad-labels-mandatory-disclosure-ecommerce-2026] TikTok i YouTube nie były weryfikowane w tej sesji.
+
+## Zmiany w toku i terminy
+
+| Termin | Co | Gdzie monitorować |
+|---|---|---|
+| po 2.02.2027 | Rada ds. AI ma badać interoperacyjność wykrywania znaków wodnych [WTÓRNE] | KOD |
+| 27.09.2027 | nowelizacja ustawy o nieuczciwych praktykach (poz. 1353) | api.sejm.gov.pl |
+| 2.12.2027 | wysokie ryzyko, załącznik III | EUR-Lex |
+| 2.08.2028 | wysokie ryzyko, załącznik I (wyroby medyczne) | EUR-Lex |
+| 2027 (prognoza) | wyrok C-250/25 | https://curia.europa.eu |
+| bieżąco | prace grup sygnatariuszy, aktualizacja ikon i wytycznych | https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations |
+| bieżąco | decyzje, wyjaśnienia i opinie KRiBSI; komunikaty UODO i UOKiK | https://uodo.gov.pl/pl/p/aktualnosci, https://uokik.gov.pl, strony MC (adres BIP KRiBSI do ustalenia) |
+| w przygotowaniu | wspólne wytyczne KE i EROD o AI Act i RODO (WYT przypis 37) | https://edpb.europa.eu |
+
+## Reguły dla kontroli i tworzenia treści
+
+**Wolno**
+- Retusz techniczny (światło, kolor, szum, kadr), jeśli nie zmienia wyglądu efektu, ciała, produktu ani gabinetu w sposób istotny.
+- Ilustracje wyraźnie nierealistyczne bez etykiety z art. 50.
+- Teksty AI o zdrowiu bez etykiety, po merytorycznej weryfikacji przez kompetentną osobę i przy wskazanej odpowiedzialności redakcyjnej.
+- Bot administracyjny z jasną informacją o AI.
+
+**Warunkowo**
+- Realistyczny obraz, głos, wideo (także fikcyjnej osoby, gabinetu, sprzętu): tylko z widoczną etykietą i bez sugestii, że to prawdziwy zespół, pacjent, miejsce lub wynik.
+- Awatar lekarza lub pracownika: pisemna zgoda obejmująca AI, zakres i czas, plus etykieta.
+
+**Nie wolno**
+- Zdjęć „przed i po” wygenerowanych lub poprawionych przez AI (etykieta tego nie naprawia).
+- Syntetycznych pacjentów z opiniami, syntetycznych „lekarzy” polecających zabiegi.
+- Klonowania wizerunku lub głosu bez zgody.
+- Obiecywać, że bot „diagnozuje”, „dobiera leczenie”, „ocenia objawy”, jeśli nie jest certyfikowanym wyrobem.
+- Usuwać oznaczeń i metadanych AI w celu ukrycia pochodzenia.
+
+**Procedura agencji (minimum)**
+1. Rejestr: materiał, narzędzie, co zrobiło AI, etykieta, kto zweryfikował, data.
+2. Publicznie podany odpowiedzialny redakcyjnie po stronie wydawcy treści.
+3. Po akceptacji lekarza żadnych istotnych zmian przez AI bez ponownej akceptacji.
+4. Umowa z klientem: kto jest podmiotem stosującym, zachowanie etykiet, zgody wizerunkowe, powierzenie danych.
+5. Krótkie szkolenie i zasady AI (art. 4).
+
+**Bezpieczne brzmienia**
+- „Obraz wygenerowany przez AI. Nie przedstawia pacjenta ani naszego gabinetu.”
+- „Wideo zmodyfikowane przy użyciu AI.”
+- „Głos wygenerowany przez AI.”
+- „Rozmawiasz z asystentem AI, nie z człowiekiem.”
+- „Asystent pomaga w rejestracji i informacjach organizacyjnych. Nie ocenia objawów i nie udziela porad medycznych. W nagłym przypadku zadzwoń pod 112.”
+- „Tekst przygotowany z pomocą AI, zweryfikowany merytorycznie przez [imię, nazwisko, tytuł].” (dobrowolne)
+
+## Frazy do słownika
+
+K = krytyczne, W = ważne, D = do sprawdzenia. Poziomy to propozycja redakcyjna.
+
+| Fraza / regex | Poziom | Podstawa | Zamiennik |
+|---|---|---|---|
+| `(AI\|sztuczna inteligencja\|bot\|asystent)[^.]{0,40}(diagnozuje\|rozpozna\|zdiagnozuje)` | K | MDR art. 2 pkt 1 i 12, art. 7; KEL art. 12 | „pomaga umówić wizytę u specjalisty” |
+| `(sprawdź\|oceń) (swoje )?objawy` przy bocie | K | MDR art. 2, reguła 11 | „zapytaj o terminy i zakres wizyt” |
+| `(AI\|bot)[^.]{0,30}(dobierze\|zaleci)[^.]{0,20}(zabieg\|lek\|leczenie\|preparat)` | K | jw. | „lekarz dobiera postępowanie po konsultacji” |
+| `zastępuje (lekarza\|wizytę\|konsultację\|terapeutę)` | K | MDR art. 7, praktyki wprowadzające w błąd | „nie zastępuje konsultacji” |
+| `(przed i po\|efekt zabiegu\|metamorfoza)` + obraz AI | K | UPNPR, WYT pkt 129 | prawdziwy materiał tylko, jeśli dopuszcza go prawo branżowe, albo schemat |
+| `(wirtualn\w+\|AI) (lekarz\|doktor\|dentyst\w+\|pacjent\w*)` | W | art. 50 ust. 4, UPNPR | prawdziwy specjalista za zgodą |
+| `(symulacja\|wizualizacja) (efektu\|uśmiechu\|twarzy)` | W | art. 50 ust. 4, MDR (możliwa kwalifikacja) | „poglądowy schemat, nie prognoza efektu” |
+| `nasz (inteligentny )?asystent` bez „AI” | W | WYT pkt 38 | „asystent AI” |
+| `AI[^.]{0,20}(certyfikowan\|medyczn\|klinicznie potwierdz)` | D | wymaga dowodu | nazwa wyrobu i potwierdzone zastosowanie |
+
+## Luki i legalne możliwości
+
+Żadna nie wyłącza prawa reklamy w ochronie zdrowia, RODO, praw do wizerunku ani zasad platform.
+
+1. **Wyjątek redakcyjny dla tekstu.** Warunki: realna weryfikacja faktów, odpowiedzialny redakcyjnie, brak późniejszych zmian AI. Ryzyko niskie. Obejmuje tylko tekst, nie obraz ani wideo.
+2. **Tekst czysto ofertowy bez oświadczeń o zdrowiu** (adres, godziny, nowa lokalizacja). Ryzyko niskie; każde zdanie o działaniu zabiegu przenosi go do wyjątku z pkt 1.
+3. **Stylizowana ilustracja zamiast fotorealizmu.** Ryzyko niskie.
+4. **Prawdziwe zdjęcie na estetycznym tle AI.** Warunek: nie myli co do miejsca, sprzętu, efektu (WYT pkt 116). Ryzyko średnie.
+5. **Opinia indywidualna KRiBSI** przy powtarzalnym, spornym formacie. 150 zł, nie rozstrzyga o prawie branżowym.
+6. **Przystąpienie do kodeksu i ikony UE.** Przewidywalny standard wykazania zgodności; koszt: dokumentacja.
+7. **Bot ściśle organizacyjny** (bez objawów i porad). Warunek: spójne przeznaczenie w produkcie, instrukcjach i reklamie, techniczne blokady. Ryzyko niskie do średniego.
+8. **Zwiększenie szans na ochronę autorską:** udokumentowany twórczy wkład człowieka (wybór, kompozycja, istotna obróbka) i klauzule w umowie. Ochrona czystego outputu niepewna.
+
+## Czego nie udało się ustalić
+
+- Stanowiska UODO o AI w marketingu medycznym i o danych pacjentów w narzędziach AI.
+- Działań UOKiK dotyczących reklam tworzonych przez AI.
+- Decyzji i wyjaśnień KRiBSI, obsady zastępców i adresu BIP.
+- Polskiego orzecznictwa o prawie autorskim do treści AI.
+- Czy polskie przepisy językowe wymagają polskiego skrótu lub podpisu w etykiecie.
+- Dokładnej daty przyjęcia wytycznych (20.07.2026 tylko ze źródeł wtórnych: https://www.twobirds.com/en/insights/2026/european-commission-adopts-final-guidelines-on-ai-act-article-50-transparency-obligations-first-impr).
+- Aktualnych zasad TikTok i YouTube, wytycznych MHRA.
+- Wytycznych Komisji do art. 5 (C(2025) 5052) i przykładów art. 4 nie czytano.
+
+## Źródła i pobrane pliki
+
+| Plik w `../pdf-urzedowe/` | URL | Data | Zawartość |
+|---|---|---|---|
+| ustawa-systemy-ai-DzU-2026-1003.pdf | https://api.sejm.gov.pl/eli/acts/DU/2026/1003/text.pdf | 6.12.2026 | ustawa o systemach AI |
+| ue-kodeks-praktyk-oznaczanie-tresci-ai-2026-06-10.pdf | https://ec.europa.eu/newsroom/dae/redirection/document/129555 | 6.12.2026 | kodeks praktyk |
+| mdcg-2019-11-rev1-oprogramowanie.pdf | https://health.ec.europa.eu/document/download/b45335c5-1679-4c71-a91c-fc7a4d37f12b_en?filename=md_mdcg_2019_11_guidance_qualification_classification_software_en.pdf | 6.12.2026 | kwalifikacja oprogramowania |
+| nil-kodeks-etyki-lekarskiej.pdf | https://nil.org.pl/uploaded_images/1723037323_kel-2305.pdf | 6.12.2026 | KEL (uchwała z 18.05.2024) |
+
+Pozostałe źródła podane przy punktach. Instrukcji skierowanych do agenta w odczytanych materiałach nie stwierdzono.

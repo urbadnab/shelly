@@ -81,3 +81,7 @@ Ocena 0 do 10 w siedmiu obszarach (Fakty 25%, Prawo 25%, Język 15%, Marka 15%, 
 ## Ważne
 
 Shelly nie jest radcą prawnym. Analiza opiera się na źródłach, które podaje z datą odczytu, ale w sprawach spornych i umowach indywidualnych skonsultuj się z prawnikiem. Sama Shelly niczego nie zmienia w plikach, zmiany robi tylko `/shelly-fix` na Twoje polecenie.
+
+## Medical Ads (agencja marketingu medycznego)
+
+`/plugin install medical-ads@shelly` — zespół 20 agentów i komendy `/ma-*`. Opis: `plugins/medical-ads/README.md`.

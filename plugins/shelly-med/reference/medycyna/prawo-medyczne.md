@@ -89,17 +89,17 @@ Prawo farmaceutyczne, t.j. Dz.U. 2026 poz. 612, rozdział 4 (art. 52 do 64). htt
 - **[PF60] Art. 60:** reklamę prowadzi wyłącznie podmiot odpowiedzialny lub na jego zlecenie. Gabinet ani influencer nie reklamują leku na własną rękę.
 - **Nadzór i sankcje:** Główny Inspektor Farmaceutyczny (art. 62: nakaz zaprzestania, publikacja decyzji i sprostowania, rygor natychmiastowej wykonalności); art. 129: grzywna za reklamę przez nieuprawnionego, leków niedopuszczonych i niezgodną z ChPL.
 
-**Praktyka dla gabinetów:** wolno informować o **metodzie** zabiegu nazwą rodzajową (np. „zabieg z użyciem toksyny botulinowej” w cenniku lub opisie świadczenia), bez nazw handlowych, bez obietnic efektu, bez zachęt. „Botoks”/„Botox” to nazwa handlowa leku Rx. Źródło praktyki: komentarze branżowe, ryzyko oceniaj jako średnie do wysokiego.
+**Praktyka dla gabinetów** (ostrożnie: § 5 uchwały NRL 29/11/VI zakazuje praktykom lekarskim informacji o metodach; status uchwały po KEL 2025 niejasny): dopuszcza się informowanie o **metodzie** zabiegu nazwą rodzajową (np. „zabieg z użyciem toksyny botulinowej” w cenniku lub opisie świadczenia), bez nazw handlowych, bez obietnic efektu, bez zachęt. „Botoks”/„Botox” to nazwa handlowa leku Rx. Źródło praktyki: komentarze branżowe, ryzyko oceniaj jako średnie do wysokiego.
 
 ---
 
 ## 4. Apteki
 
-### [PF94a] Prawo farmaceutyczne, art. 94a — **ZMIANA od ok. 3.12.2026**
+### [PF94a] Prawo farmaceutyczne, art. 94a — nowe brzmienie od 3.12.2026 (zniesiono też zakaz dla placówek pozaaptecznych w części o wyrobach medycznych)
 Ustawa z 22.10.2026 o zmianie ustawy Prawo farmaceutyczne, Dz.U. 2026 poz. 1518, ogłoszona 18.11.2026, wchodzi w życie po 14 dniach od ogłoszenia (sprawdź dokładną datę). https://api.sejm.gov.pl/eli/acts/DU/2026/1518/text.pdf (odczyt 26.11.2026).
 
-- **Do wejścia w życie:** „Zabroniona jest reklama aptek i punktów aptecznych oraz ich działalności. Nie stanowi reklamy informacja o lokalizacji i godzinach pracy apteki lub punktu aptecznego.”
-- **Po wejściu w życie:** reklama apteki jest dozwolona, ale **nie może** (art. 94a ust. 1b): (1) oferować korzyści za zakup lub skorzystanie z usług; (2) być reklamą porównawczą; (3) być kierowana do osób poniżej 18 lat ani używać ich wizerunku lub głosu; (4) wykorzystywać wizerunku lub głosu osób znanych publicznie, osób z wykształceniem medycznym lub sugerujących takie wykształcenie ani ich zaleceń; (5) wykorzystywać farmaceutów w sposób naruszający zasady zawodu; (6) sugerować, że brak skorzystania z oferty pogorszy stan zdrowia; (7) naruszać art. 16 ust. 1 pkt 1 do 3 UZNK; (8) łączyć się z informacjami niezwiązanymi z działalnością apteki. Wizerunek i głos obejmują także **wygenerowane cyfrowo** (AI).
+- **Stan poprzedni (do 2.12.2026):** „Zabroniona jest reklama aptek i punktów aptecznych oraz ich działalności. Nie stanowi reklamy informacja o lokalizacji i godzinach pracy apteki lub punktu aptecznego.”
+- **Od 3.12.2026 (obowiązuje):** reklama apteki jest dozwolona, ale **nie może** (art. 94a ust. 1b): (1) oferować korzyści za zakup lub skorzystanie z usług; (2) być reklamą porównawczą; (3) być kierowana do osób poniżej 18 lat ani używać ich wizerunku lub głosu; (4) wykorzystywać wizerunku lub głosu osób znanych publicznie, osób z wykształceniem medycznym lub sugerujących takie wykształcenie ani ich zaleceń; (5) wykorzystywać farmaceutów w sposób naruszający zasady zawodu; (6) sugerować, że brak skorzystania z oferty pogorszy stan zdrowia; (7) naruszać art. 16 ust. 1 pkt 1 do 3 UZNK; (8) łączyć się z informacjami niezwiązanymi z działalnością apteki. Wizerunek i głos obejmują także **wygenerowane cyfrowo** (AI).
 - **Kara:** do 1 000 000 zł, osobno za każdą aptekę (art. 129b w nowym brzmieniu), nakłada WIF.
 - Zakaz reklamy placówek obrotu pozaaptecznego odnoszącej się do leków zostaje (ust. 1a).
 
@@ -162,7 +162,7 @@ https://api.sejm.gov.pl/eli/acts/DU/2024/1620/text.pdf (odczyt 26.11.2026).
 
 ## 9. Medycyna estetyczna i kosmetologia
 
-- **Komunikat Ministra Zdrowia ze stycznia 2026** (data w źródłach: 23 lub 30.01.2026, do potwierdzenia na gov.pl): zabiegi medycyny estetyczno-naprawczej (lista 13 zabiegów przygotowana przez KRAUM, m.in. iniekcje toksyny botulinowej i wypełniaczy) to **świadczenia zdrowotne wykonywane wyłącznie przez lekarzy i lekarzy dentystów**. Komunikat nie jest przepisem prawa, ale jest wykładnią organu. Wyłączone m.in. mezoterapia mikroigłowa i zabiegi na urządzeniach dopuszczonych dla nie-lekarzy.
+- **Komunikat Ministra Zdrowia z 23.01.2026:** zabiegi medycyny estetyczno-naprawczej (lista procedur a do l, 12 pozycji przygotowana przez KRAUM, m.in. iniekcje toksyny botulinowej i wypełniaczy) to **świadczenia zdrowotne wykonywane wyłącznie przez lekarzy i lekarzy dentystów**. Komunikat nie jest przepisem prawa, ale jest wykładnią organu. Wyłączone m.in. mezoterapia mikroigłowa i zabiegi na urządzeniach dopuszczonych dla nie-lekarzy.
 - Skutki dla materiałów: gabinet kosmetologiczny reklamujący „botoks”, „wypełnianie ust kwasem” itp. to (a) reklama leku Rx `[PF57]`, (b) reklama wyrobu dla profesjonalistów `[UWM55]`, (c) ryzyko `[ZL58]` (udzielanie świadczeń bez uprawnień) i wprowadzenia w błąd `[UPNPR]`.
 - Gabinet lekarski: informacja o zabiegu nazwą rodzajową, bez marek leków i wyrobów, bez obietnic efektu, zdjęcia „przed i po” tylko ze zgodą, bez retuszu, z realnym opisem (czas, liczba zabiegów, że efekt zależy od osoby).
 

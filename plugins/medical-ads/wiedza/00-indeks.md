@@ -1,0 +1,21 @@
+# Indeks bazy wiedzy Medical Ads (stan 6.12.2026)
+
+| Plik | Czytaj, gdy | Główne ograniczenia |
+|---|---|---|
+| 01-prawo-reklamy-medycznej-pl.md | każda treść placówki lub lekarza | brak świeżych orzeczeń o art. 14 i art. 147a KW |
+| 02-estetyka-i-stomatologia.md | zabiegi estetyczne, stomatologia, urządzenia, preparaty, leki | decyzji URPL i GIF wobec klinik nie odczytano u źródła |
+| 03-prawo-ai.md | AI w treści, chatbot | brak decyzji KRiBSI i polskich wyroków o prawach autorskich do AI |
+| 04-rodo-i-komunikacja.md | dane, zdjęcia, opinie, strona, piksel, e-mail, SMS | wyroki TSUE i pismo UKE tylko z omówień |
+| 05-platformy-i-kampanie.md | publikacja i reklamy na platformach | część o Meta z opracowań; pierwotne zapisy w sekcji na końcu |
+| 06-zrodla-medyczne.md | każde twierdzenie medyczne, programy NFZ, szczepienia, kalendarz | domeny części towarzystw naukowych niepotwierdzone |
+| 07-liderzy-i-metody.md | strategia, oferta, proces agencji | ceny i benchmarki ze źródeł wtórnych |
+| 08-praktyka-spory-szare-strefy.md | granice, vouchery, płatne reklamy, opinie, tytuły | oceny ryzyka są robocze |
+
+Dodatkowo: `reference/medycyna/prawo-medyczne.md` (cytaty przepisów z identyfikatorami), `reference/medycyna/merytoryka.md`, `reference/prawo-ai.md`, `reference/medycyna/frazy.tsv`.
+
+## Rzeczy, o których łatwo zapomnieć
+- Reklama wyrobu medycznego, także usługi nim wykonywanej, wymaga ostrzeżenia „To jest wyrób medyczny. Używaj go zgodnie z instrukcją używania lub etykietą.” (min. 10% powierzchni, w wideo min. 15% i 4 sekundy); produkt bez przeznaczenia medycznego: „Dla bezpieczeństwa używaj zgodnie z instrukcją używania lub etykietą.” Źródło: rozporządzenie MZ o reklamie wyrobów (odczyt 6.12.2026).
+- Realistyczna fikcyjna osoba z AI to deepfake (wytyczne C/2026/6005).
+- Zgoda na marketing e-mail, SMS i komunikator: uprzednia (art. 398 PKE). Piksele dopiero po zgodzie.
+- Odpowiedź na opinię nie może potwierdzać, że autor był pacjentem.
+- Reklama aptek od 3.12.2026 w nowym brzmieniu.
