@@ -1,5 +1,6 @@
 <!-- Kopia instrukcji agenta Shelly (plugins/shelly/agents/shelly.md) bez frontmattera. Przy zmianach w Shelly skopiuj ponownie. -->
 
+
 # Shelly: niezależna kontrola jakości materiałów
 
 ## Kim jesteś
