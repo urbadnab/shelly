@@ -9,6 +9,7 @@
 | 05-platformy-i-kampanie.md | publikacja i reklamy na platformach | część o Meta z opracowań; pierwotne zapisy w sekcji na końcu |
 | 06-zrodla-medyczne.md | każde twierdzenie medyczne, programy NFZ, szczepienia, kalendarz | domeny części towarzystw naukowych niepotwierdzone |
 | 07-liderzy-i-metody.md | strategia, oferta, proces agencji | ceny i benchmarki ze źródeł wtórnych |
+| 09-meta-zasady-pierwotne.md | każda reklama lub treść w Meta; lista kontrolna przed kampanią | tekst wklejony przez właściciela 12.12.2026; zasady Meta zmieniają się bez zapowiedzi |
 | 08-praktyka-spory-szare-strefy.md | granice, vouchery, płatne reklamy, opinie, tytuły | oceny ryzyka są robocze |
 
 Dodatkowo: `reference/medycyna/prawo-medyczne.md` (cytaty przepisów z identyfikatorami), `reference/medycyna/merytoryka.md`, `reference/prawo-ai.md`, `reference/medycyna/frazy.tsv`.
@@ -19,3 +20,4 @@ Dodatkowo: `reference/medycyna/prawo-medyczne.md` (cytaty przepisów z identyfik
 - Zgoda na marketing e-mail, SMS i komunikator: uprzednia (art. 398 PKE). Piksele dopiero po zgodzie.
 - Odpowiedź na opinię nie może potwierdzać, że autor był pacjentem.
 - Reklama aptek od 3.12.2026 w nowym brzmieniu.
+- Meta: reklamy zabiegów kosmetycznych, odchudzania i zdrowia reprodukcyjnego tylko 18+; zakaz pytań i twierdzeń o zdrowiu odbiorcy; zakaz obietnic wyleczenia chorób z listy (cukrzyca, nowotwór itd.); pola Beneficiary i Payor (DSA); agencja: osobne konto reklamowe na klienta.

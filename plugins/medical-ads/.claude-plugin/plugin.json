@@ -1,7 +1,17 @@
 {
   "name": "medical-ads",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Medical Ads: zespół 20 agentów dla agencji marketingu medycznego. Kontrola prawna, merytoryczna i techniczna, tworzenie treści, strategia, kampanie, monitoring prawa.",
-  "author": { "name": "Fabian" },
-  "keywords": ["marketing medyczny", "reklama medyczna", "qa", "prawo", "rodo", "ai act", "meta ads"]
+  "author": {
+    "name": "Fabian"
+  },
+  "keywords": [
+    "marketing medyczny",
+    "reklama medyczna",
+    "qa",
+    "prawo",
+    "rodo",
+    "ai act",
+    "meta ads"
+  ]
 }

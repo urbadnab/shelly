@@ -11,7 +11,7 @@ Aby dodać specjalistę: skopiuj `templates/_NOWY-AGENT.md` do `agents/`, dopisz
 | prawnik-estetyka | medycyna estetyczna, stomatologia, urządzenia, preparaty, leki, wyroby | jeśli dotyczy |
 | prawnik-danych | osoby, zdjęcia, opinie, formularze, strona, e-mail, SMS, piksel | jeśli dotyczy |
 | prawnik-ai | ślady lub deklaracja AI, chatbot, wizerunek lub głos | jeśli dotyczy |
-| kontroler-platform | publikacja w Meta, Google, TikTok, YouTube, ZnanyLekarz | jeśli płatne |
+| kontroler-platform | publikacja w Meta, Google, TikTok, YouTube, ZnanyLekarz (Meta według wiedza/09; głębsza kontrola: wtyczka Shelly Meta) | jeśli płatne |
 | kontroler-techniczny | grafika, PDF do druku, wideo, strona | nie |
 | adwokat-diabla | tryb pełny, po pozostałych | nie |
 | redaktor-naczelny | zawsze na końcu trybu pełnego | nie |

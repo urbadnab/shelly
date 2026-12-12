@@ -85,3 +85,7 @@ Shelly nie jest radcą prawnym. Analiza opiera się na źródłach, które podaj
 ## Medical Ads (agencja marketingu medycznego)
 
 `/plugin install medical-ads@shelly` — zespół 20 agentów i komendy `/ma-*`. Opis: `plugins/medical-ads/README.md`.
+
+## Shelly Meta
+
+`/plugin install shelly-meta@shelly` — kontrola reklam i treści pod zasady Meta dla zdrowia, medycyny estetycznej i suplementów: prognoza odrzucenia, poprawki, lista kontrolna konta, grupy 18+ i pól DSA. Komenda `/shelly-meta`. Baza: `plugins/shelly-meta/reference/zasady-meta.md`.
