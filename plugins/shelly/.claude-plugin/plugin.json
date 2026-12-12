@@ -1,6 +1,6 @@
 {
   "name": "shelly",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "Shelly: niezależna kontrola jakości materiałów marketingowych (korekta, fakty, prawo PL/UE, marka, technika). Profil marki w .shelly/profil.md projektu, raporty w .shelly/raporty/.",
   "author": {
     "name": "Fabian"

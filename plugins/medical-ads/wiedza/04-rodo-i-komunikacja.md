@@ -1,6 +1,6 @@
 # Ochrona danych i komunikacja elektroniczna w marketingu placówek medycznych
 
-Stan na: 2026-12-06
+Stan na: 2026-12-12
 
 Statusy: **[PIERWOTNE]** = odczytane w źródle oficjalnym (06.12.2026), **[WTÓRNE]** = opracowanie, omówienie lub streszczenie z wyszukiwarki, **[DO POTWIERDZENIA]** = niesprawdzone. Dopisek „(ocena)” = wniosek praktyczny autora, nie treść przepisu. Numery źródeł [Zn] rozwija ostatnia sekcja.
 
@@ -15,7 +15,7 @@ Statusy: **[PIERWOTNE]** = odczytane w źródle oficjalnym (06.12.2026), **[WTÓ
 7. Zdjęcie pacjenta: zezwolenie na rozpowszechnianie wizerunku (art. 81 pr. aut.) **oraz** wyraźna zgoda na dane o zdrowiu (art. 9 ust. 2 lit. a RODO), osobno od zgody na zabieg. Lekarz nie może publicznie podać danych pozwalających zidentyfikować pacjenta bez jego zgody (art. 40 ust. 4). [PIERWOTNE]
 8. Potwierdzenia, przypomnienia i zmiany terminu to nie marketing i nie wymagają zgody marketingowej (kodeks UODO dla małych placówek). Dopisanie promocji do takiej wiadomości zmienia ją w marketing. [PIERWOTNE, Z4; druga część: ocena]
 9. Placówka medyczna, w której przebywają lub mogą przebywać małoletni, musi mieć standardy ochrony małoletnich, opublikowane na stronie i wywieszone, w wersji pełnej i skróconej (art. 22b–22c). [PIERWOTNE, Z2]
-10. Rok 2026 to duże wycieki (MyDr, ok. 19 mln osób; Medyc) i dodatkowe kontrole UODO w ochronie zdrowia. Za zgłoszenie naruszenia odpowiada placówka (administrator), nie tylko dostawca: 72 godziny na zgłoszenie. [PIERWOTNE, Z6–Z8]
+10. Rok 2026 to duże wycieki (MyDr, ok. 19 mln osób; Medyc) i dodatkowe kontrole UODO w ochronie zdrowia. Zmiana 2026-12-12: 10.12.2026 Prezes UODO nałożył na ALAB laboratoria ok. 29,99 mln zł kary za brak odpowiednich zabezpieczeń (art. 32 RODO) po ataku ransomware z 11.2023 (m.in. brak rzetelnej analizy ryzyka, nieaktualne oprogramowanie, nieskuteczne kopie); decyzja nieprawomocna, spółka zapowiada skargę [tytuł komunikatu na liście aktualności UODO https://uodo.gov.pl/pl/138/4719 ; treść WTÓRNE https://bezprawnik.pl/kara-30-mln-zl-od-uodo/ ; https://www.money.pl/gospodarka/final-glosnej-sprawy-rekordowa-kara-za-wyciek-danych-pacjentow-7360063640631328a.html , odczyt 2026-12-12]. Incydent enel-med (komunikat 27.09.2026, ok. 3% pacjentów) [WTÓRNE https://www.prawo.pl/zdrowie/enel-med-cyberatak-na-dane-pacjentow,1553695.html]. Za zgłoszenie naruszenia odpowiada placówka (administrator), nie tylko dostawca: 72 godziny na zgłoszenie. [PIERWOTNE, Z6–Z8]
 
 ## Szczegóły
 
@@ -44,7 +44,7 @@ Statusy: **[PIERWOTNE]** = odczytane w źródle oficjalnym (06.12.2026), **[WTÓ
 ### 2. Prawo komunikacji elektronicznej (Dz.U. 2024 poz. 1221)
 
 - **Art. 398 ust. 1**: zakaz używania automatycznych systemów wywołujących i telekomunikacyjnych urządzeń końcowych (w tym w usługach komunikacji interpersonalnej) do przesyłania informacji handlowej, w tym marketingu bezpośredniego, bez uprzedniej zgody. Ust. 2: zgodę można wyrazić przez udostępnienie adresu elektronicznego **w celu** otrzymywania informacji handlowej. Ust. 3: nie na koszt odbiorcy. Ust. 4: naruszenie to czyn nieuczciwej konkurencji. [PIERWOTNE, Z1]
-- „Informacja handlowa” (art. 2 pkt 2 ustawy o świadczeniu usług drogą elektroniczną, t.j. 2024 poz. 1513): każda informacja służąca bezpośrednio lub pośrednio promocji towarów, usług lub **wizerunku** przedsiębiorcy albo osoby wykonującej zawód regulowany. Zakres obejmuje więc także „newsletter edukacyjny”, który buduje wizerunek lekarza. [PIERWOTNE; ostatnie zdanie ocena] Ustawa zmieniona w 2026 r. (Dz.U. 2026 poz. 1296); czy zmieniono definicję: [DO POTWIERDZENIA].
+- „Informacja handlowa” (art. 2 pkt 2 ustawy o świadczeniu usług drogą elektroniczną, t.j. 2024 poz. 1513): każda informacja służąca bezpośrednio lub pośrednio promocji towarów, usług lub **wizerunku** przedsiębiorcy albo osoby wykonującej zawód regulowany. Zakres obejmuje więc także „newsletter edukacyjny”, który buduje wizerunek lekarza. [PIERWOTNE; ostatnie zdanie ocena] Ustawa zmieniona w 2026 r. (Dz.U. 2026 poz. 1296); czy zmieniono definicję: [DO POTWIERDZENIA]. Zmiana 2026-12-12: poz. 1296 nie zmienia art. 2 pkt 2 (dodaje w art. 2 pojęcia z DSA i uchyla rozdział 3 o wyłączeniu odpowiedzialności), definicja informacji handlowej bez zmian; w PKE dodaje tylko art. 419 ust. 1 pkt 24 (Prezes UKE koordynatorem ds. usług cyfrowych); w życie 6.11.2026 wg ELI. [PIERWOTNE https://api.sejm.gov.pl/eli/acts/DU/2026/1296/text.pdf , odczyt 2026-12-12]
 - Samo podanie e-maila przy rejestracji wizyty nie jest zgodą marketingową. (ocena na tle ust. 2) Soft opt-in z TSUE C-654/23 Inteligo (13.11.2025) wynika z art. 13 ust. 2 dyrektywy e-privacy [WTÓRNE, Z19]; art. 398 PKE nie zawiera takiego wyjątku, więc nie opierać na nim wysyłek w Polsce. (ocena)
 - UKE w piśmie z 23.09.2025 uznał, że uprzednia zgoda obejmuje cały marketing prowadzony środkami komunikacji elektronicznej. [WTÓRNE, Z17]
 - Sankcje: kara pieniężna z art. 444 ust. 1 pkt 81; przy art. 398 do 3% przychodu lub do 1 000 000 zł, wyższa (art. 446 ust. 5). Wykroczenie: grzywna za informacje handlowe bez zgody, ścigane na żądanie pokrzywdzonego (art. 448). [PIERWOTNE, Z1]
@@ -122,10 +122,10 @@ Statusy: **[PIERWOTNE]** = odczytane w źródle oficjalnym (06.12.2026), **[WTÓ
 |---|---|---|
 | Dodatkowe kontrole UODO w zdrowiu; wyniki kontroli MyDr i Qbusoft | do końca 2026 i później | https://uodo.gov.pl/pl/138/4570 |
 | Plan kontroli sektorowych UODO na 2027 | początek 2027 [DO POTWIERDZENIA termin] | https://bip.uodo.gov.pl/pl/693 |
-| Digital Omnibus: Rada przyjęła mandat 21.10.2026, usunęła proponowane art. 88a i 88b RODO i przebudowuje art. 5 ust. 3 e-privacy (więcej wyjątków od zgody); Parlament jeszcze nie głosował. Do czasu przyjęcia obowiązuje art. 399 PKE | trilogi, termin nieznany | [WTÓRNE] https://cookiecrumbs.eu/blog/digital-omnibus-cookies.html ; EUR-Lex i Legislative Observatory |
+| Digital Omnibus: Rada przyjęła mandat 21.10.2026, usunęła proponowane art. 88a i 88b RODO i przebudowuje art. 5 ust. 3 e-privacy (więcej wyjątków od zgody); Parlament jeszcze nie głosował. Do czasu przyjęcia obowiązuje art. 399 PKE. Zmiana 2026-12-12: procedura 2025/0360(COD) w PE na etapie „Awaiting committee decision” (komisje ITRE i LIBE wspólnie; opinie JURI 11.11.2026 i IMCO 20.11.2026), trilogów brak [PIERWOTNE https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD) , odczyt 2026-12-12] | trilogi, termin nieznany | [WTÓRNE] https://cookiecrumbs.eu/blog/digital-omnibus-cookies.html ; EUR-Lex i Legislative Observatory |
 | DPF: sprawa C-703/25 P, zapowiadana skarga noyb, ocena Komisji | 2027+ | https://curia.europa.eu , https://noyb.eu |
 | Rewizja do BGH w sprawach śledzenia przez Meta | nieznany | orzecznictwo BGH |
-| Nowelizacje PKE i ustawy o świadczeniu usług drogą elektroniczną (poz. 1296 z 06.10.2026, wejście po 30 dniach) | bieżąco | https://api.sejm.gov.pl/eli/acts/DU/2024/1221 |
+| Nowelizacje PKE i ustawy o świadczeniu usług drogą elektroniczną (poz. 1296 z 06.10.2026, wejście po 30 dniach; zmiana 2026-12-12: w życie 6.11.2026 wg ELI, późniejszych nowelizacji PKE brak [PIERWOTNE https://api.sejm.gov.pl/eli/acts/DU/2024/1221/references , odczyt 2026-12-12]) | bieżąco | https://api.sejm.gov.pl/eli/acts/DU/2024/1221 |
 | Polityki Meta, Google, WhatsApp | zmieniają się bez vacatio legis; sprawdzać przy każdej kampanii | Z13, Z25 |
 
 ## Reguły dla kontroli i tworzenia treści
@@ -199,7 +199,7 @@ K = krytyczne (blokuje publikację), W = ważne, D = do sprawdzenia. Regex bez r
 - Polskiej decyzji UODO o pikselu lub analityce na stronie medycznej, o odpowiedzi na opinię ani o zdjęciach „przed i po”.
 - Oficjalnego tekstu pisma UKE z 23.09.2025 (serwer Sejmu: pętla przekierowań) i stanowiska Prezesa UODO o art. 398 PKE.
 - Oryginałów wyroków TSUE (C-21/23, C-184/20, C-40/17, C-210/16, C-673/17, C-446/21, C-654/23); tezy z omówień lub niezweryfikowane.
-- Czy poz. 1296 z 2026 r. zmienia definicję informacji handlowej.
+- Czy poz. 1296 z 2026 r. zmienia definicję informacji handlowej. (Ustalono 2026-12-12: nie zmienia, zob. sekcja 2.)
 - Aktualnego brzmienia warunków Meta (Business Tools Terms, zasady o danych zdrowotnych) z oficjalnej strony.
 - Stanowiska o WhatsApp i Messengerze oraz o nagrywaniu rozmów rejestracji (to drugie nie było badane szczegółowo).
 - Progu wieku i trybu zgody na publikację wizerunku małoletniego pacjenta.

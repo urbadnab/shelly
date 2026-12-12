@@ -1,6 +1,6 @@
 # Medycyna estetyczna i stomatologia w Polsce: co wolno w marketingu
 
-Stan na: 2026-12-06
+Stan na: 2026-12-12
 
 Statusy: [PIERWOTNE] odczytane w oficjalnym źródle (numery S w sekcji źródeł; data odczytu 2026-12-06), [WTÓRNE] opracowanie lub streszczenie, [DO POTWIERDZENIA]. Oceny ryzyka oznaczone „ocena” to wnioski autora, nie przepisy.
 
@@ -109,11 +109,13 @@ Gabinet kosmetyczny wykonujący procedury z listy MZ: według MZ świadczenia zd
 
 | Co | Stan | Monitorować |
 |---|---|---|
-| Rozporządzenie z art. 51 ust. 3 u.w.m. (kwalifikacje użytkowników wyrobów) | prace URPL, bez terminu [PIERWOTNE S5] | https://legislacja.rcl.gov.pl , https://www.gov.pl/web/urpl |
+| Rozporządzenie z art. 51 ust. 3 u.w.m. (kwalifikacje użytkowników wyrobów) | prace URPL, bez terminu [PIERWOTNE S5]. Doprecyzowanie 2026-12-12: rozporządzenie wydaje Minister Zdrowia (art. 51 ust. 3), URPL proponuje wymagania (ust. 1); do 12.12.2026 nie wydane, projektu w RCL nie znaleziono [PIERWOTNE ELI DU/2022/974, odczyt 2026-12-12] |
+| EUDAMED | od 28.05.2026 obowiązkowe moduły: rejestracja podmiotów, UDI/rejestracja wyrobów, jednostki notyfikowane i certyfikaty, nadzór rynku [PIERWOTNE https://health.ec.europa.eu/md_eudamed/overview]; harmonogram KE z 8.12.2026 („under validation”): Vigilance obowiązkowy ok. Q2 2028, wersja testowa Q1–Q2 2027; moduł badań klinicznych bez daty [PIERWOTNE https://health.ec.europa.eu/latest-updates/updated-eudamed-timeline-december-2026-2026-12-08_en , odczyt 2026-12-12]. Ocena: sprawdzenie SRN i UDI reklamowanego wyrobu w EUDAMED jako element weryfikacji przed reklamą | https://health.ec.europa.eu/md_eudamed |
+| Pielęgniarki a medycyna estetyczna | odp. MZ na interpelację 18122 (20.07.2026): standardy kształcenia pielęgniarek i położnych nie obejmują samodzielnego wykonywania procedur medycyny estetyczno-naprawczej (m.in. kwas hialuronowy, wypełniacze, osocze, nici, peelingi chemiczne, lasery); projekt ustawy o zawodzie pielęgniarki i położnej (UD387) po konsultacjach [PIERWOTNE https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTDWDJJC/i18122-o1.pdf , odczyt 2026-12-12]. Od 23.12.2026 Dz.U. 2026 poz. 1644: pielęgniarka bez zlecenia m.in. krem lidokaina + prylokaina, szybkie testy antygenowe, lipidogram z urządzenia pomiarowego [PIERWOTNE] | api.sejm.gov.pl | https://legislacja.rcl.gov.pl , https://www.gov.pl/web/urpl |
 | Katalog procedur dla kosmetologów (MRiT z MZ) | prace, bez terminu [PIERWOTNE S5] | https://www.gov.pl/web/rozwoj-technologia |
-| UD384, nowelizacja ustawy o zawodach lekarza i dentysty | planowane przyjęcie przez RM w IV kw. 2026 [PIERWOTNE S20]; rozszerzenie definicji zawodu o świadczenia dla „dobrostanu” i stanowisko Prezydium NRL (odrzucić projekt, a zasady estetyki wpisać do ustawy) [WTÓRNE S35] | https://www.gov.pl/web/premier/wykaz |
+| UD384, nowelizacja ustawy o zawodach lekarza i dentysty | planowane przyjęcie przez RM w IV kw. 2026 [PIERWOTNE S20]; rozszerzenie definicji zawodu o świadczenia dla „dobrostanu” i stanowisko Prezydium NRL (odrzucić projekt, a zasady estetyki wpisać do ustawy) [WTÓRNE S35]. Zmiana 2026-12-12: RM projektu nie przyjęła; w RCL status „otwarty”, etap uzgodnień i konsultacji (modyfikacja 8.06.2026), etapy SKRM/KP/RM puste; brzmienie „dobrostanu fizycznego, psychicznego lub społecznego” w art. 2 ust. 1 potwierdzone w projekcie z 3.06.2026 [PIERWOTNE https://legislacja.rcl.gov.pl/projekt/12411050 , odczyt 2026-12-12] | https://www.gov.pl/web/premier/wykaz |
 | Nowelizacje u.d.l. Dz.U. 2026 poz. 1607 (ogł. 3.12.2026) | dotyczy konkursów ofert, nie art. 14 [PIERWOTNE S21] | https://api.sejm.gov.pl/eli |
-| Nowelizacja u.p.f. Dz.U. 2026 poz. 1518 | zmienia reklamę aptek (art. 94a), nie art. 57; w życie 14 dni od ogłoszenia [PIERWOTNE S22] | jw. |
+| Nowelizacja u.p.f. Dz.U. 2026 poz. 1518 | zmienia reklamę aptek (art. 94a), nie art. 57; w życie 14 dni od ogłoszenia [PIERWOTNE S22]. Zmiana 2026-12-12: obowiązuje od 3.12.2026 (ELI). Ust. 1 zawiera definicję reklamy apteki zamiast zakazu; ust. 1b: reklama apteki nie może oferować korzyści za zakup lub dowód zakupu (pkt 1), być porównawcza (pkt 2), kierować się do osób poniżej 18 lat ani używać ich wizerunku lub głosu (pkt 3), używać wizerunku lub głosu osób znanych publicznie albo z wykształceniem medycznym lub sugerujących je, ani ich zaleceń (pkt 4), używać farmaceutów z naruszeniem zasad zawodu (pkt 5), straszyć pogorszeniem zdrowia (pkt 6), naruszać art. 16 ust. 1 pkt 1–3 u.z.n.k. (pkt 7), łączyć się z treściami niezwiązanymi z apteką (pkt 8); ust. 1c: także reklama prowadzona przez podmioty trzecie (agencje); ust. 1d: wizerunek lub głos wygenerowany cyfrowo traktuje się jak prawdziwy; ust. 1a: z zakazu dla placówek pozaaptecznych skreślono wyroby medyczne; kara art. 129b do 1 000 000 zł (WIF). Wytycznych GIF brak. [PIERWOTNE https://api.sejm.gov.pl/eli/acts/DU/2026/1518/text.pdf , odczyt 2026-12-12] | praktyka WIF, https://www.gov.pl/web/gif | jw. |
 
 ## Reguły dla kontroli i tworzenia treści
 
@@ -166,7 +168,8 @@ K = blokada, W = ostrzeżenie do oceny, D = do dopisania lub sprawdzenia.
 - Treści decyzji Prezesa URPL wobec klinik, adresatów 44 kar; decyzji GIF o reklamie toksyny; decyzji UOKiK o voucherach klinik.
 - Pełnego tekstu i sygnatur orzeczeń (SN I KK 23/21 nieodczytane w źródle; orzecznictwa z 2025 do 2026 o kosmetologach poza karnym z Poznania nie znaleziono).
 - Stanowiska Komisji Stomatologicznej NRL, orzeczeń sądów lekarskich o „przed i po”.
-- Tekstu minimalnego standardu CMKP (znany z cytatu MZ), tekstu UD384 i pisma GIS w oryginale.
+- Tekstu minimalnego standardu CMKP (znany z cytatu MZ), tekstu UD384 i pisma GIS w oryginale. (Zmiana 2026-12-12: projekt UD384 z 3.06.2026 odczytany w RCL co do art. 2 ust. 1.)
+- (2026-12-12) Czy MRiT opublikował projekt katalogu procedur dla kosmetologów; wytycznych GIF do nowego art. 94a; data komunikatu MZ o kompetencjach (23.01 w bazie vs 30.01.2026 w prawo.pl) [DO POTWIERDZENIA].
 - Pełnego statusu regulacyjnego konkretnych urządzeń (HIFU, lasery) i alignerów.
 - Limit wyszukiwarki wyczerpał się pod koniec pracy; dalsze sprawdzanie projektu rozporządzenia URPL i sn.pl nie odbyło się.
 - W przeczytanych stronach nie zauważono poleceń skierowanych do agenta.

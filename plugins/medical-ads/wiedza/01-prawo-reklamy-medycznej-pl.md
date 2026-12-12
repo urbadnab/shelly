@@ -1,6 +1,6 @@
 # Prawo reklamy i informacji w ochronie zdrowia (PL): przychodnie i lekarze
 
-Stan na: 2026-12-06
+Stan na: 2026-12-12
 
 Statusy: **[PIERWOTNE]** tekst odczytany w oficjalnym źródle (API Sejmu, nil.org.pl, nipip.pl, kif.info.pl, kidl.org.pl, uokik.gov.pl, saos.org.pl) 6.12.2026. **[WTÓRNE]** opracowanie, media lub streszczenie z wyszukiwarki. **[DO POTWIERDZENIA]** niezweryfikowane. Oceny oznaczone „Wniosek” to interpretacja robocza, nie przepis.
 
@@ -12,7 +12,7 @@ Statusy: **[PIERWOTNE]** tekst odczytany w oficjalnym źródle (API Sejmu, nil.o
 4. Uchwała NRL 29/11/VI (nadal publikowana przez NIL) zakazuje praktykom lekarskim m.in. zachęt oraz informacji o **metodach**, skuteczności, czasie leczenia i jakości sprzętu; ceny tylko na stronie praktyki lub telefonie informacyjnym. [PIERWOTNE]
 5. KEL art. 71 (od 2025) pozwala lekarzowi na „informację o usługach”, także za pośrednictwem osób trzecich, za którą sam odpowiada. Nie uchyla art. 14 UDL. [PIERWOTNE]
 6. Medycyna estetyczno-naprawcza: komunikat MZ z 23.01.2026: tylko lekarze i lekarze dentyści z PWZ na czas nieokreślony i potwierdzonymi umiejętnościami, w zarejestrowanych podmiotach. [PIERWOTNE]
-7. „Lex szarlatan” nie obowiązuje: Prezydent skierował ustawę do TK 20.08.2026 (kontrola prewencyjna). Wyroku ani sygnatury nie znaleziono. [PIERWOTNE: przebieg w Sejmie; WTÓRNE: stan w TK]
+7. „Lex szarlatan” nie obowiązuje: Prezydent skierował ustawę do TK 20.08.2026 (kontrola prewencyjna). Wyroku ani sygnatury nie znaleziono. [PIERWOTNE: przebieg w Sejmie; WTÓRNE: stan w TK] Korekta 2026-12-12: sygnatura TK to Kp 3/26 (wniosek Prezydenta, sprawa w katalogu TK od 9.09.2026; rozprawy, wyroku ani postanowienia brak na 12.12.2026). [PIERWOTNE] https://trybunal.gov.pl/sprawy-w-trybunale/katalog/kp-3-26 (odczyt 2026-12-12)
 8. Od 3.12.2026 obowiązuje nowy art. 94a Prawa farmaceutycznego: apteki mogą się reklamować w granicach ustawy, zniknął też zakaz reklamy placówek pozaaptecznych w części dotyczącej wyrobów medycznych. Nie zmienia to nic dla przychodni. [PIERWOTNE]
 9. Świadczeniodawca NFZ **musi** mieć na zewnątrz budynku tablicę ze znakiem Funduszu (§ 11 ust. 2 OWU). [PIERWOTNE]
 10. Placówka medyczna, w której mogą przebywać małoletni, musi mieć standardy ochrony małoletnich, opublikowane na www i wywieszone w wersji pełnej i skróconej (art. 22b, 22c ust. 7). [PIERWOTNE]
@@ -98,13 +98,15 @@ https://api.sejm.gov.pl/eli/acts/DU/2026/110/text.pdf [PIERWOTNE]
 
 | Co | Stan 6.12.2026 | Monitorować |
 |---|---|---|
-| Lex szarlatan (druk 2598) | W TK od 20.08.2026; po ewentualnej publikacji vacatio legis (w projekcie 3 miesiące) | https://trybunal.gov.pl ; https://api.sejm.gov.pl/sejm/term10/processes/2598 |
+| Lex szarlatan (druk 2598) | W TK od 20.08.2026; po ewentualnej publikacji vacatio legis (w projekcie 3 miesiące). Zmiana 2026-12-12: sygnatura Kp 3/26, rozprawy nie wyznaczono; przebieg w Sejmie bez zmian [PIERWOTNE trybunal.gov.pl/sprawy-w-trybunale/katalog/kp-3-26; api.sejm.gov.pl/sejm/term10/processes/2598, odczyt 2026-12-12] | https://trybunal.gov.pl ; https://api.sejm.gov.pl/sejm/term10/processes/2598 |
 | Własny projekt Prezydenta (KK i prawa pacjenta) | Zapowiedziany; druku w Sejmie nie znaleziono [WTÓRNE] https://www.debaty-zdrowie.pl/lex-szarlatan-trafia-do-trybunalu-konstytucyjnego-prezydent-sklada-wlasny-projekt/ | sejm.gov.pl |
-| Zmiana art. 14 UDL / liberalizacja reklamy świadczeń | Projektu w Sejmie (po tytułach) ani w wyszukiwarce nie znaleziono; RCL nie przeszukano systematycznie | https://legislacja.rcl.gov.pl ; wykaz prac RM na gov.pl |
+| Zmiana art. 14 UDL / liberalizacja reklamy świadczeń | Projektu w Sejmie (po tytułach) ani w wyszukiwarce nie znaleziono; RCL nie przeszukano systematycznie. Zmiana 2026-12-12: procesy Sejmu dotykające UDL (druk 3144 = DU 2026/1607, w życie 4.01.2027 wg ELI; druk 2885 Centralny Rejestr Umów, I czytanie) nie dotyczą reklamy; prezydenckiego projektu w drukach X kadencji brak (stan 10.12.2026) [PIERWOTNE api.sejm.gov.pl/sejm/term10/processes/3144 , /2885 , /prints, odczyt 2026-12-12]; wyszukiwarka RCL odrzuciła zapytania (zapora), więc RCL nadal niezweryfikowany | https://legislacja.rcl.gov.pl ; wykaz prac RM na gov.pl |
 | Ustawa o zawodzie psychologa | 19.05.2028 | Dz.U. |
 | Art. 94a PF | obowiązuje od 3.12.2026 | praktyka WIF |
-| Uchwała NRL w sprawie informacji o usługach | brak nowej | https://nil.org.pl |
-| UOKiK: abonamenty medyczne | wyjaśnianie | https://uokik.gov.pl |
+| Uchwała NRL w sprawie informacji o usługach | brak nowej (potwierdzone 2026-12-12: Prezydium NRL 4.12.2026 przyjęło stanowiska 39/26/P-X i 40/26/P-X, nie o reklamie [PIERWOTNE https://nil.org.pl/aktualnosci/9498-stanowiska-podjete-przez-prezydium-nrl-w-dniu-4-grudnia-2026-r]) |
+| Ustawa z 19.11.2026 o zmianie ustawy o świadczeniach (m.in. art. 8a ustawy o prawach pacjenta: zakaz dyskryminacji w dostępie do świadczeń; art. 26–27 UDL) | podpisana 11.12.2026; w Dz.U. jeszcze brak [WTÓRNE https://nil.org.pl/aktualnosci/9500-prezydent-podpisal-ustawe ; DO POTWIERDZENIA pozycja i data wejścia w życie]; nie dotyczy reklamy | api.sejm.gov.pl/eli |
+| Postanowienie SN II ZK 91/25 z 24.02.2026 (dyscyplinarka lekarza za wpis w mediach społecznościowych) | treści nie odczytano [WTÓRNE, DO POTWIERDZENIA] | https://www.sn.pl | https://nil.org.pl |
+| UOKiK: abonamenty medyczne | wyjaśnianie. Zmiana 2026-12-12: brak nowej decyzji (aktualności 25.11–11.12.2026). Analogia: 3.12.2026 UOKiK nałożył 1,8 mln zł kar na The Juice Plus+ Company Europe m.in. za domyślną subskrypcję z auto-odnowieniem podaną drobnym drukiem [PIERWOTNE https://uokik.gov.pl/blisko-2-mln-zl-kary-za-praktyki-przy-sprzedazy-suplementow , odczyt 2026-12-12] | https://uokik.gov.pl |
 
 Zakres projektu lex szarlatan (druk 2598 w wersji wniesionej; tekst uchwalony po poprawkach Sejmu i Senatu może się różnić) [PIERWOTNE dla projektu]: „praktyka pseudomedyczna” to m.in. świadczenia przez osobę bez zawodu medycznego, przypisywanie metodzie niemedycznej działania diagnostycznego lub leczniczego, działalność lecznicza bez wpisu oraz mylące publiczne promowanie metod zagrażających zdrowiu lub podważanie metod zgodnych z wiedzą, dla korzyści. Kary RPP do 1 000 000 zł; decyzje publikowane, także nakaz publikacji na koszt podmiotu.
 

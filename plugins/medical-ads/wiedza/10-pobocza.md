@@ -1,0 +1,111 @@
+# Sprawy poboczne: podatki, konsument, dostępność, małoletni, e-zdrowie, NFZ
+
+Stan na: 2026-12-12
+
+Plik utworzony w tygodniowej aktualizacji z 12.12.2026 (zadanie `tygodniowy-research-prawa`). Odczyty [PIERWOTNE] z 12.12.2026, z adresów `https://api.sejm.gov.pl/eli/acts/DU/<rok>/<poz>/text.pdf` (dalej „DU rok/poz”). Daty wejścia w życie wyliczone z przepisów końcowych oznaczono „wyliczone”.
+
+## Najważniejsze w 10 punktach
+
+1. **Centralna e-Rejestracja (CeR) od 1.02.2027 obejmuje neurologię, genetykę, geriatrię i leczenie mukowiscydozy**, a do 1.12.2027 kolejne zakresy AOS. W zakresach CeR nie prowadzi się list oczekujących (art. 23c ust. 2 ustawy o świadczeniach). [PIERWOTNE DU 2026/1143, 2026/859, 2025/1871, 2025/1537]
+2. **Jawność konkursów ofert (DU 2026/1607)**: udzielający zamówienia publikuje ogłoszenia, oferentów i stawki na swojej stronie www i w systemie e-zdrowia; w życie po miesiącu od ogłoszenia 3.12.2026; według ELI 4.01.2027. [PIERWOTNE]
+3. **Nowelizacja UPNPR (DU 2026/1353) od 27.09.2027**: zakaz przedstawiania wymogów prawnych jako cechy wyróżniającej, zakaz ogólnych twierdzeń środowiskowych bez wykazania, zakaz „neutralności klimatycznej” opartej na kompensacji. [PIERWOTNE]
+4. **Usługi zdrowotne a prawo konsumenta (art. 3a, DU 2026/1244)**: ustawy co do zasady nie stosuje się, ale przy umowach na odległość i poza lokalem stosuje się obowiązki informacyjne i prawo odstąpienia. [PIERWOTNE]
+5. **VAT**: zwolnienie usług medycznych (art. 43 ust. 1 pkt 18–19a, t.j. DU 2026/1263) bez zmian; nowelizacje od 1.01.2027 go nie zmieniają. [PIERWOTNE]
+6. **KSeF**: od 1.01.2027 obowiązek dla najmniejszych podatników; zapowiadane odroczenie sankcji do 31.12.2027 nie znalezione w ogłoszonych ustawach. [WTÓRNE / DO POTWIERDZENIA]
+7. **Dostępność (DU 2024/731)**: „usługi handlu elektronicznego” objęte od 28.06.2025, mikroprzedsiębiorcy wyłączeni; zastosowanie do płatnej e-rejestracji placówek [DO POTWIERDZENIA].
+8. **Ochrona małoletnich**: t.j. DU 2026/110 ze zmianami DU 2026/187 i 2026/421; art. 22b i 22c (standardy) bez zmian. [PIERWOTNE]
+9. **Interpretacje KIS 2026** potwierdzają linię: o zwolnieniu decyduje cel zabiegu i status świadczącego. [WTÓRNE]
+10. **e-zdrowie**: DU 2026/1573 (e-Konsylium, triage ESI), DU 2026/972 (art. 27a UDL) bez znaczenia marketingowego. [PIERWOTNE]
+
+## Szczegóły
+
+### 1. e-zdrowie i NFZ: Centralna e-Rejestracja [PIERWOTNE]
+- Obecnie w CeR (DU 2025/1871, zmiana DU 2026/859): od 1.01.2026 kardiologia oraz programy profilaktyki raka szyjki macicy i raka piersi (etap podstawowy); od 1.08.2026 leczenie chorób naczyń, choroby zakaźne, endokrynologia, hepatologia, immunologia, nefrologia, neonatologia, gruźlica i choroby płuc.
+- Harmonogram z DU 2026/1143 (rozporządzenie MZ z 26.08.2026):
+  - 1.02.2027: neurologia, genetyka, geriatria, leczenie mukowiscydozy;
+  - 1.04.2027: toksykologia, transplantologia, reumatologia, HIV/AIDS;
+  - 1.06.2027: leczenie bólu, proktologia, urologia;
+  - 1.08.2027: chirurgia klatki piersiowej, ogólna, plastyczna, twarzowo-szczękowa, kardiochirurgia, gastroenterologia;
+  - 1.09.2027: choroby metaboliczne, diabetologia, laryngologia, audiologia, foniatria, logopedia;
+  - 1.10.2027: neurochirurgia, ortopedia;
+  - 1.11.2027: ginekologia i położnictwo, alergologia, dermatologia, medycyna sportowa;
+  - 1.12.2027: okulistyka, hematologia, onkologia, pediatria, choroby wewnętrzne.
+- Dla świadczeń w CeR nie prowadzi się list oczekujących (art. 23c ust. 2 ustawy o świadczeniach, dodany przez DU 2025/1537). Harmonogramy udostępnia się na co najmniej 3 pełne miesiące (§ 3 DU 2025/1871).
+- Inne akty: DU 2026/1573 (rozporządzenie MZ z 25.11.2026: karta i opis konsultacji w e-Konsylium, triage ESI), DU 2026/972 (art. 27a UDL: dane kadrowe), DU 2026/1618 (finansowanie programów polityki zdrowotnej; w życie 19.12.2026 wg ELI).
+
+### 2. Ustawa o działalności leczniczej: jawność konkursów (DU 2026/1607) [PIERWOTNE]
+- Nowe art. 26 ust. 4b–4e i art. 27 ust. 1a i 4a: publikacja na stronie www udzielającego zamówienia i w systemie e-zdrowia ogłoszeń o konkursie, oferentów i stawek; podmiot spoza sektora finansów publicznych publikuje także dane umów finansowanych ze środków publicznych.
+- Wejście w życie po miesiącu od ogłoszenia (art. 5; ogłoszenie 3.12.2026); ELI: 4.01.2027. Funkcja w systemie najpóźniej 3 miesiące od ogłoszenia (art. 4; wyliczone ok. 3.03.2027).
+- Art. 14 UDL bez zmian.
+
+### 3. Prawo konsumenckie [PIERWOTNE]
+- **DU 2026/1353** (ustawa z 4.09.2026, ogł. 19.10.2026, w życie 27.09.2027, art. 3), wdraża dyrektywę 2024/825:
+  - art. 5 ust. 2 pkt 7 UPNPR: wprowadzające w błąd reklamowanie korzyści nieistotnych, niewynikających z cech produktu lub działalności;
+  - art. 7 pkt 10a: zakaz w każdych okolicznościach przedstawiania wymogów prawnych obowiązujących wszystkie produkty danej kategorii jako cechy wyróżniającej ofertę;
+  - art. 7 pkt 4a: ogólne twierdzenia środowiskowe bez wykazania uznanej wysokiej efektywności środowiskowej;
+  - art. 7 pkt 4c: twierdzenia o neutralności klimatycznej oparte na kompensacji emisji;
+  - art. 7 pkt 2a: oznakowania zrównoważonego charakteru bez systemu certyfikacji;
+  - w ustawie o prawach konsumenta: informacje o gwarancji trwałości i naprawialności (placówki tylko przy sprzedaży towarów).
+- **Art. 3a ustawy o prawach konsumenta (t.j. DU 2026/1244)**: ustawy nie stosuje się do usług zdrowotnych świadczonych przez pracowników służby zdrowia, ale przy umowach na odległość i poza lokalem stosuje się m.in. art. 12 ust. 1 pkt 1–12 (informacje) i art. 27–37 oraz art. 38 pkt 1, 3–6 i 8 (odstąpienie). Prawo odstąpienia wygasa po pełnym wykonaniu usługi za wyraźną zgodą konsumenta (art. 38 pkt 1). Dotyczy e-rejestracji z przedpłatą, pakietów, voucherów online.
+
+### 4. Podatki
+- VAT [PIERWOTNE]: art. 43 ust. 1 pkt 18, 18a, 19, 19a w t.j. DU 2026/1263 w dotychczasowym brzmieniu. Nowelizacje DU 2026/1270 (głównie od 1.01.2027), 2026/1446 i 2026/1509 (od 1.01.2027) nie zmieniają zwolnienia medycznego (DU 2026/1270: skreślenie w art. 43 ust. 3, art. 17 ust. 1k, nowa poz. 15 zał. 3 o środkach dezynfekujących). Bony jednego i różnego przeznaczenia: art. 2 pkt 41–45 bez zmian.
+- Interpretacje KIS 2026 [WTÓRNE]: gabinet kosmetologiczny 0111-KDIB3-2.4012.91.2026.2.MGO z 19.05.2026; akupunktura bez zwolnienia; psychoterapia odmowa; telemedycyna tylko przy celu zdrowotnym; modelowanie ust kwasem hialuronowym. Źródła: https://akademialtca.pl/blog/uslugi-kosmetologa-z-vat-czy-bez ; https://www.prawo.pl/podatki/kiedy-uslugi-medycyny-estetycznej-sa-zwolnione-z-vat,531237.html ; https://ksiegowosc.infor.pl/podatki/vat/stawki-vat/7489957,czy-modelowanie-ust-kwasem-hialuronowym-podlega-opodatkowaniu-obnizona-stawka-vat.html ; https://akademialtca.pl/blog/psychoterapia-a-vat-kiedy-nie-skorzystasz-ze-zwolnienia . Treści interpretacji w EUREKA nie odczytano.
+- KSeF [WTÓRNE]: od 1.01.2027 obowiązek dla najmniejszych podatników, także zwolnionych z VAT; MF zapowiada przesunięcie sankcji do 31.12.2027 — w ustawach ogłoszonych do 17.11.2026 przepisu nie znaleziono [DO POTWIERDZENIA]. https://kpmg.com/pl/pl/wiedza/podatki/alert-podatkowy-przedluzenie-odroczenia-kar-za-bledy-w-stosowaniu-ksef-do-konca-2027-r.html ; https://amavat.pl/ksef-koniec-okresu-bez-sankcji-co-zmieni-sie-od-1-stycznia-2027/
+
+### 5. Dostępność cyfrowa
+- DU 2024/731 (ustawa o zapewnianiu spełniania wymagań dostępności niektórych produktów i usług przez podmioty gospodarcze), w życie od 28.06.2025 [PIERWOTNE]: „usługi handlu elektronicznego” (art. 5 pkt 32, art. 3); wyłączenie usług mikroprzedsiębiorców (art. 4 pkt 1); kary (art. 85). API Sejmu nie wykazuje nowelizacji.
+- Czy płatna e-rejestracja lub sklep placówki to „handel elektroniczny”: brak stanowiska urzędu [DO POTWIERDZENIA]. Ocena robocza: płatna rezerwacja lub zakup online w placówce niebędącej mikroprzedsiębiorcą prawdopodobnie objęte; sama bezpłatna rezerwacja niepewna.
+
+### 6. Ochrona małoletnich [PIERWOTNE]
+- T.j. DU 2026/110; zmiany: DU 2026/421 (art. 7 i 12: rejestr sprawców, dostęp organów), DU 2026/187 (art. 22j ust. 6 pkt 5; w życie 19.05.2028 wg API Sejmu). Art. 22b i 22c bez zmian.
+
+### 7. Aktualne teksty jednolite (do cytowania) [PIERWOTNE]
+- UDL: DU 2026 poz. 156, zm. 972 i 1607. Ustawa o SIOZ: DU 2026/1304. Ustawa o prawach konsumenta: DU 2026/1244. VAT: DU 2026/1263. Ustawa o prawach pacjenta: DU 2024/581, zm. DU 2026 poz. 26 i 791 (wg preambuły DU 2026/1573). Prawo farmaceutyczne: DU 2026 poz. 612, zm. 791, 1004, 1079 (wg przypisu w DU 2026/1244). Ustawa o zawodach pielęgniarki i położnej: t.j. DU 2026/1628.
+
+## Zmiany w toku i terminy
+
+| Co | Kiedy | Monitorować |
+|---|---|---|
+| DU 2026/1618 (programy polityki zdrowotnej) | 19.12.2026 | api.sejm.gov.pl/eli |
+| Nowelizacje VAT DU 2026/1270, 1509 | 1.01.2027 | jw. |
+| KSeF dla najmniejszych; sankcje (odroczenie DO POTWIERDZENIA) | 1.01.2027 | https://www.podatki.gov.pl/ksef/ , legislacja.rcl.gov.pl |
+| DU 2026/1607 jawność konkursów | 4.01.2027 (ELI) | jw. |
+| CeR: neurologia, genetyka, geriatria, mukowiscydoza | 1.02.2027 | DU 2026/1143 |
+| Funkcja systemu dla ogłoszeń konkursowych | najpóźniej ok. 3.03.2027 (wyliczone) | jw. |
+| CeR kolejne etapy | 1.04–1.12.2027 | jw. |
+| UPNPR po DU 2026/1353 | 27.09.2027 | jw. |
+| Art. 22j ustawy o ochronie małoletnich (DU 2026/187) | 19.05.2028 | jw. |
+
+## Reguły dla kontroli i tworzenia treści
+
+- Zakresy objęte CeR: nie obiecuj „zapisu u nas”, „własnej kolejki” ani krótszego terminu na NFZ; pisz, że obowiązuje centralna e-rejestracja (ocena na podstawie art. 23c ust. 2).
+- Sprzedaż online (voucher, pakiet, przedpłata): podaj informacje przedumowne i pouczenie o odstąpieniu (art. 3a i art. 12 ustawy o prawach konsumenta).
+- Od 27.09.2027 nie przedstawiaj obowiązków ustawowych (sterylizacja, wyroby z CE, zgodność z RODO) jako przewagi; nie używaj ogólnych haseł „eko”, „neutralny klimatycznie”. Już dziś oznaczaj jako D.
+- Placówki z umowami NFZ prowadzone przez agencję: od wejścia w życie DU 2026/1607 sprawdź, czy strona musi publikować dane konkursów i umów.
+
+## Frazy do słownika
+
+| Fraza / regex | Poziom | Podstawa | Zamiennik |
+|---|---|---|---|
+| `eko\|ekologiczn\w*\|przyjazn\w* (dla )?środowisk\w*\|zielon\w* gabinet` | D | art. 7 pkt 4a UPNPR po DU 2026/1353 (od 27.09.2027) | konkretne, sprawdzalne działanie |
+| `neutraln\w* (dla )?klimat\w*\|zeroemisyjn\w*\|CO2[- ]?neutral` | W | art. 7 pkt 4c UPNPR po DU 2026/1353 | usunąć |
+| `(jako jedyni\|wyróżnia nas\|gwarantujemy).{0,30}(sterylizacj\w*\|certyfikat\w* CE\|oznakowani\w* CE\|zgodnie z RODO)` | W | art. 7 pkt 10a UPNPR po DU 2026/1353 | „stosujemy wyroby z oznakowaniem CE, zgodnie z przepisami” |
+| `(zapisz się u nas\|nasza kolejka\|bez kolejki).{0,40}NFZ` | W | art. 23c ust. 2 ustawy o świadczeniach; DU 2026/1143 | „Na świadczenia NFZ w zakresie … obowiązuje centralna e-rejestracja” |
+
+## Luki i legalne możliwości
+
+- Sama informacja o terminach dostępnych w CeR i o tym, jak się zapisać, jest neutralna i dopuszczalna.
+- Konkretne działania środowiskowe opisane sprawdzalnie (np. segregacja odpadów zgodnie z przepisami, bez wartościowania) pozostają dopuszczalne po 27.09.2027.
+
+## Czego nie udało się ustalić
+
+- Pełnych treści interpretacji KIS 2026 o medycynie estetycznej i voucherach na zabiegi.
+- Czy sankcje KSeF przesunięto ustawą (projekty w RCL niesprawdzone).
+- Stanowiska PFRON lub MC, czy e-rejestracja placówki to „usługa handlu elektronicznego”.
+- Zarządzeń Prezesa NFZ z 6–12.12.2026 istotnych dla komunikacji.
+- Nowych decyzji UOKiK (Omnibus, opinie) po listopadzie 2026.
+
+## Źródła i pobrane pliki
+
+Akty odczytane 12.12.2026 przez API Sejmu (text.pdf): DU 2024/731; DU 2025/1537, 1871; DU 2026/110, 187, 421, 859, 972, 1143, 1244, 1263, 1270, 1353, 1446, 1509, 1573, 1607, 1618. Źródła wtórne wymienione w sekcji 4. Plików nie pobierano do repozytorium.

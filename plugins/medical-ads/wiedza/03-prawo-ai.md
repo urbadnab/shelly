@@ -1,6 +1,6 @@
 # Prawo AI dla agencji marketingu medycznego
 
-Stan na: 2026-12-06
+Stan na: 2026-12-12
 
 ## Najważniejsze w 10 punktach
 
@@ -35,7 +35,7 @@ Uwaga techniczna: EUR-Lex bywa pusty dla `curl`, ale `curl -H "Accept: applicati
 **Art. 5 (zakazy)** [PIERWOTNE: AIA, OMN]
 - lit. a: techniki podprogowe, celowo manipulacyjne lub wprowadzające w błąd, znacząco zmieniające zachowanie i mogące wyrządzić poważną szkodę.
 - lit. b: wykorzystywanie słabości ze względu na wiek, niepełnosprawność, sytuację społeczną lub ekonomiczną, z takim samym progiem szkody.
-- lit. ba (od 2.12.2026): realistyczne materiały z intymnymi częściami ciała lub czynnościami seksualnymi identyfikowalnej osoby bez dobrowolnej, konkretnej, świadomej, jednoznacznej i wyraźnej zgody. Ust. 1b: manipulacja, która nie zwiększa ekspozycji ani nie zmienia charakteru czynności, nie jest manipulacją w tym sensie. Istotne dla ginekologii estetycznej, chirurgii piersi i zdjęć „przed i po”.
+- lit. ba (od 2.12.2026): realistyczne materiały z intymnymi częściami ciała lub czynnościami seksualnymi identyfikowalnej osoby bez dobrowolnej, konkretnej, świadomej, jednoznacznej i wyraźnej zgody. Ust. 1b: manipulacja, która nie zwiększa ekspozycji ani nie zmienia charakteru czynności, nie jest manipulacją w tym sensie. Istotne dla ginekologii estetycznej, chirurgii piersi i zdjęć „przed i po”. Zmiana 2026-12-12: KE opublikowała 2.12.2026 projekt wytycznych (addendum) do lit. ba i bb, uwagi do 8.01.2027 22:00 CET; projekt, nie stanowisko KE. Pkt 59: zakres to realistyczne przedstawienia m.in. genitaliów, okolicy łonowej, odbytu, odsłoniętych pośladków, odsłoniętych piersi kobiecych, sutków i otoczek; częściowe zasłonięcie lub kadrowanie nie wyłącza zakazu; bielizna lub kostium bez odsłonięcia nie są objęte. Pkt 66–67: nie obejmuje osób nieidentyfikowalnych ani nierealistycznych przedstawień artystycznych. Pkt 68–69: wyjątek medyczny tylko dla diagnozy i leczenia (np. symulacje anatomiczne, obrazowanie) — marketing („przed i po” przerabiane AI) się w nim nie mieści (ocena). Zgoda musi dotyczyć konkretnie generowania lub modyfikacji AI; ogólna klauzula ani zgoda na samo zdjęcie nie wystarcza. [PIERWOTNE projekt https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate ; PDF https://ec.europa.eu/newsroom/dae/redirection/document/135633 ; KRiBSI https://www.gov.pl/web/kribsi/dolacz-do-konsultacji-wytycznych-dotyczacych-nowych-zakazanych-praktyk , odczyt 2026-12-12]
 - lit. bb (od 2.12.2026): materiały przedstawiające seksualne wykorzystywanie dzieci.
 
 **Art. 50 (przejrzystość, od 2.08.2026)** [PIERWOTNE: AIA, OMN, WYT]
@@ -160,7 +160,7 @@ Wyrób z AI wymagający oceny jednostki notyfikowanej będzie systemem wysokiego
 - Niemcy, AG München 142 C 9786/25 z 13.02.2026: brak ochrony logo wygenerowanych z ogólnych promptów; ochrona możliwa tylko przy rozpoznawalnym twórczym wkładzie człowieka (I instancja). [WTÓRNE: https://www.taylorwessing.com/en/insights-and-events/insights/2026/02/once-again-no-copyright-proetection-for-ai-generated-output]
 - Czechy, sąd miejski w Pradze 2023: obraz z ogólnego promptu bez ochrony. [WTÓRNE: https://www.morganlewis.com/pubs/2026/06/ai-and-copyright-judicial-landscape-in-germany]
 - TSUE C-580/23 (Mio, 4.12.2025): standard oryginalności (nie dotyczy AI). [WTÓRNE]
-- TSUE C-250/25 Like Company: opinia rzecznika generalnego 3.11.2026 (chatbot a prawa wydawców prasy), wyroku brak. [WTÓRNE: https://ceadigilaw.org/en/blog/like-company-advocate-general-ai-chatbots-press/]
+- TSUE C-250/25 Like Company: opinia rzecznika generalnego 3.11.2026 (chatbot a prawa wydawców prasy), wyroku brak. [WTÓRNE: https://ceadigilaw.org/en/blog/like-company-advocate-general-ai-chatbots-press/] Zmiana 2026-12-12: data opinii i autor (Pierwszy Rzecznik Generalny M. Szpunar) potwierdzone [PIERWOTNE https://curia.europa.eu/site/jcms/p1_1000088866/en/opinion-case-c-250-25-like-company]; treść opinii nadal tylko z omówień.
 - Art. 81 pr. aut.: rozpowszechnianie wizerunku wymaga zezwolenia (z wyjątkami ustawowymi). [PIERWOTNE]
 - Etykieta lub ikona AI nie przesądza o ochronie autorskoprawnej (WYT pkt 128). [PIERWOTNE]
 
@@ -185,7 +185,9 @@ Wyrób z AI wymagający oceny jednostki notyfikowanej będzie systemem wysokiego
 | 2.08.2028 | wysokie ryzyko, załącznik I (wyroby medyczne) | EUR-Lex |
 | 2027 (prognoza) | wyrok C-250/25 | https://curia.europa.eu |
 | bieżąco | prace grup sygnatariuszy, aktualizacja ikon i wytycznych | https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations |
-| bieżąco | decyzje, wyjaśnienia i opinie KRiBSI; komunikaty UODO i UOKiK | https://uodo.gov.pl/pl/p/aktualnosci, https://uokik.gov.pl, strony MC (adres BIP KRiBSI do ustalenia) |
+| bieżąco | decyzje, wyjaśnienia i opinie KRiBSI; komunikaty UODO i UOKiK | https://uodo.gov.pl/pl/p/aktualnosci, https://uokik.gov.pl, strony MC (adres BIP KRiBSI do ustalenia; zmiana 2026-12-12: BIP w serwisie https://www.gov.pl/web/kribsi (widok stron BIP: https://www.gov.pl/web/kribsi/mapa-strony?show-bip=true); opinii indywidualnych jeszcze nie opublikowano; podstrona https://www.gov.pl/web/kribsi/artykul-50 z polskimi omówieniami wytycznych i kodeksu; powołano Społeczną Radę ds. SI [PIERWOTNE, odczyt 2026-12-12]) |
+| 8.01.2027, 22:00 CET | koniec konsultacji projektu wytycznych KE do art. 5 lit. ba i bb (NCIM, CSAM) [PIERWOTNE] | https://digital-strategy.ec.europa.eu |
+| 15.01.2027 | koniec konsultacji szablonu oceny wpływu na prawa podstawowe (FRIA, art. 27; dotyczy stosujących systemy wysokiego ryzyka) [PIERWOTNE https://www.gov.pl/web/kribsi/komisja-europejska-zaprasza-do-konsultacji-projektu-szablonu-oceny-wplywu-systemow-ai-na-prawa-podstawowe] | gov.pl/web/kribsi |
 | w przygotowaniu | wspólne wytyczne KE i EROD o AI Act i RODO (WYT przypis 37) | https://edpb.europa.eu |
 
 ## Reguły dla kontroli i tworzenia treści

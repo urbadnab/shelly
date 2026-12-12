@@ -1,6 +1,6 @@
 # Oficjalne źródła merytoryczne do sprawdzania treści medycznych
 
-Stan na: 2026-12-06
+Stan na: 2026-12-12
 
 Legenda: [PIERWOTNE] = odczytane w oficjalnym źródle; [WTÓRNE] = opracowanie lub portal; [DO POTWIERDZENIA] = niezweryfikowane, nie publikować bez sprawdzenia. Data dostępu do wszystkich URL: 2026-12-06.
 
@@ -108,6 +108,17 @@ EUDAMED: od 28.05.2026 obowiązkowe moduły: podmioty, UDI/wyroby, jednostki not
 - NIZP PZH: "Sytuacja zdrowotna ludności Polski i jej uwarunkowania", wydanie 2025, https://www.pzh.gov.pl/raport-sytuacja-zdrowotna-ludnosci-polski-i-jej-uwarunkowania-2025/do-pobrania/ [WTÓRNE: nie czytano raportu].
 - Wzór podpisu w materiale: "Źródło: [instytucja], [tytuł], dane za [rok], dostęp [data]". W social wystarczy skrót "Źródło: KRN, dane za 2023 r." oraz pełny link w opisie lub komentarzu.
 
+### Dopisek 2026-12-12 (tygodniowa aktualizacja)
+
+- **KRN, dane za 2024** (biuletyn „Nowotwory złośliwe w Polsce w 2024 roku”, Wojciechowska U., Didkowska J.A. i in., Warszawa 2026): ponad 207 tys. nowych zachorowań i ponad 99,7 tys. zgonów; rak jelita grubego 11,7% zachorowań; nowotwory 26% zgonów mężczyzn i 23% kobiet. [PIERWOTNE https://onkologia.org.pl/pliki/pl/publikacje/242047/Nowotwory-Zlosliwe-w-Polsce-w-2024-roku.pdf , odczyt 2026-12-12] Dane za 2023 (wyżej) zostają jako historyczne; w nowych materiałach cytuj 2024: „Źródło: KRN, dane za 2024 r.”.
+- **Pielęgniarki i położne bez zlecenia lekarskiego** (Dz.U. 2026 poz. 1644, w życie 23.12.2026): pomiar cholesterolu całkowitego, HDL, LDL i triglicerydów z urządzenia pomiarowego; szybkie testy antygenowe na SARS-CoV-2, grypę A/B, RSV, Strep A; lidokaina (roztwór do wstrzykiwań u pielęgniarki tylko przy leczeniu ran), krem lidokaina + prylokaina. [PIERWOTNE https://api.sejm.gov.pl/eli/acts/DU/2026/1644/text.pdf]
+- **Obowiązek szczepienia przeciw HPV** zapowiadany od 1.01.2027 dla rocznika 2018: według opracowania odłożony bez nowej daty, warunkiem nowelizacja ustawy o zakażeniach (e-Karta szczepień). [WTÓRNE https://www.mp.pl/szczepienia/aktualnosci/462431,decyzja-zapadla (4.12.2026); komunikatu MZ nie odczytano] Nie pisać „obowiązkowe od 2027”.
+- **Kluczowe zalecenia MZ (ustawa o KSO)**: rak okrężnicy Dz. Urz. MZ 2026 poz. 78 (ogł. 30.10.2026), czerniak poz. 81 (ogł. 9.11.2026). [PIERWOTNE https://dziennikmz.mz.gov.pl/DUM_MZ/2026/78/akt.pdf ; https://dziennikmz.mz.gov.pl/DUM_MZ/2026/81/akt.pdf]
+- Urzędowy Wykaz Produktów Leczniczych, stan na 1.01.2026 (Dz. Urz. MZ 2026 poz. 84, ogł. 10.12.2026) — statyczny; do bieżącej weryfikacji leku używać Rejestru Produktów Leczniczych. Standardy akredytacyjne dla szpitali zmienione (poz. 85, ogł. 11.12.2026). [PIERWOTNE dziennikmz.mz.gov.pl]
+- Dz.U. 2026 poz. 1613 (Krajowy Program Zapobiegania Zakażeniom HIV w ramach NPZ) i poz. 1618 (finansowanie programów polityki zdrowotnej przez NFZ, w życie 19.12.2026) — bez zmian kryteriów programów. Pilotaż centrów zdrowia psychicznego przedłużony do 30.06.2027 (poz. 1640). Rejestr endoprotezoplastyk prowadzony przez NFZ (poz. 1639, w życie po 6 miesiącach). [PIERWOTNE api.sejm.gov.pl/eli]
+- Programy profilaktyczne od 1.01.2027: aktów zmieniających wiek lub częstotliwość brak (ELI do poz. 1661); strona NFZ o przesiewie raka jelita grubego nadal opisuje kolonoskopię (50–65 lat; 40–49 z obciążeniem rodzinnym), bez FIT. [PIERWOTNE https://www.nfz.gov.pl/dla-pacjenta/programy-profilaktyczne/program-badan-przesiewowych-raka-jelita-grubego] PSO 2027 bez korekty.
+- Kalendarz (potwierdzenia u organizatorów, odczyt 2026-12-12): 4.02 Światowy Dzień Walki z Rakiem, kampania „United by Unique” 2025–2027 [P https://www.worldcancerday.org/]; 28.02.2027 Dzień Chorób Rzadkich [P https://www.rarediseaseday.org/]; 3.03 Światowy Dzień Słuchu [P https://www.who.int/campaigns]; 4.03 Światowy Dzień Otyłości [P https://www.worldobesityday.org/]; Światowy Dzień Nerek 2027 — hasło podane [P https://www.worldkidneyday.org/], data 11.03 tylko z reguły [?]; dodatkowo 12.12 Dzień Powszechnego Ubezpieczenia Zdrowotnego i 30.01 Światowy Dzień Trądu [P WHO]. PTD: najnowsze zalecenia 2026, daty edycji 2027 brak [P https://ptdiab.pl/zalecenia-ptd].
+
 ## Zmiany w toku i terminy
 
 | Co | Kiedy | Monitorować |
@@ -115,7 +126,7 @@ EUDAMED: od 28.05.2026 obowiązkowe moduły: podmioty, UDI/wyroby, jednostki not
 | Wejście zmiany DU 2026/1536 (14 dni od ogłoszenia 20.11.2026) | ok. 5.12.2026 | https://api.sejm.gov.pl/eli/acts/search?title=programów%20zdrowotnych |
 | PSO 2027 | rok 2027 | https://www.gov.pl/web/gis |
 | Czasowy program HPV 19-26 lat | do 31.05.2027 lub wyczerpania dawek | https://www.gov.pl/web/zdrowie |
-| Obowiązek HPV (zapowiadany dla rocznika 2018) | niepewne [WTÓRNE] | https://legislacja.rcl.gov.pl |
+| Obowiązek HPV (zapowiadany dla rocznika 2018) | niepewne [WTÓRNE]; zmiana 2026-12-12: odłożony, brak terminu; warunek: nowelizacja ustawy o zakażeniach (e-Karta szczepień) [WTÓRNE mp.pl 4.12.2026] | https://legislacja.rcl.gov.pl |
 | Przesiew jelita grubego oparty na FIT | brak daty i aktu [WTÓRNE] | strony MZ, NFZ, AOTMiT |
 | Mniejsze finansowanie POZ przy niskiej zgłaszalności na mammografię | 2027 [WTÓRNE, niesprawdzone w zarządzeniu NFZ] | https://www.nfz.gov.pl/zarzadzenia-prezesa/ |
 | Zalecenia PTD i inne doroczne | zwykle początek roku [DO POTWIERDZENIA] | strony z tabeli D |
@@ -162,7 +173,7 @@ Pominięte zgodnie ze zleceniem. Robocze flagi aktualności: "cytologi\w+ co 3 l
 - Większość dat kalendarza spoza listy WHO i hasła na 2027.
 - Porównanie PSO 2027 z PSO 2026 (nie czytano PSO 2026).
 - Aktualny status projektu o obowiązku HPV w RCL.
-- Najnowsze liczby KRN w źródle pierwotnym; raport PZH 2026 (znaleziono tylko wydanie 2025).
+- Najnowsze liczby KRN w źródle pierwotnym; raport PZH 2026 (znaleziono tylko wydanie 2025). (Zmiana 2026-12-12: KRN za 2024 odczytany pierwotnie, zob. dopisek; raport PZH ukazuje się co dwa lata, kolejny prawdopodobnie 2027 [WTÓRNE].)
 
 ## Źródła i pobrane pliki
 

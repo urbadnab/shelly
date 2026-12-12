@@ -1,6 +1,6 @@
 # Platformy i kampanie: zasady reklam i profili medycznych (PL)
 
-Stan na: 2026-12-06
+Stan na: 2026-12-12
 
 Statusy: [PIERWOTNE] = odczytane w oficjalnym źródle platformy; [WTÓRNE] = opracowanie albo streszczenie z wyszukiwarki (także gdy dotyczy strony oficjalnej, której treści nie dało się otworzyć); [DO POTWIERDZENIA] = wniosek własny lub brak źródła. Numery w nawiasach, np. (Z1), odsyłają do listy źródeł.
 
@@ -153,6 +153,18 @@ Odwołania:
 - GBP: jedno odwołanie, więc najpierw poprawić profil i skompletować dokumenty. [PIERWOTNE] (G17)
 
 Wzór uzasadnienia: „Reklama dotyczy usług [rodzaj] świadczonych przez podmiot leczniczy [nazwa, numer w rejestrze]. Nie wskazuje cech zdrowotnych odbiorcy, nie zawiera nazw leków na receptę ani obietnic efektu. Wprowadzone zmiany: [lista]. Prosimy o ponowną ocenę." Pisać tylko to, co prawdziwe.
+
+### Dopisek 2026-12-12 (tygodniowa aktualizacja)
+
+- Google Ads, Healthcare and medicines (ogł. 4.11.2026): nowa ścieżka certyfikacji telemedycyny dla akredytowanych w NABP, tylko USA, Kanada, Wielka Brytania; PL bez zmian. [PIERWOTNE https://support.google.com/adspolicy/answer/18794834 , odczyt 2026-12-12] Wcześniej (22.07.2026, od sierpnia 2026) podobne poluzowanie tylko dla Hiszpanii (LegitScript + certyfikat Google; leki Rx nadal zakazane w reklamie). [PIERWOTNE https://support.google.com/adspolicy/answer/17219940]
+- Google Ads, Personalized advertising (ogł. 11.11.2026): doprecyzowanie zakazu targetowania po zainteresowaniu kategoriami zakazanymi w sieci reklamowej. [PIERWOTNE https://support.google.com/adspolicy/answer/18873108] Alkohol na YouTube (od 30.10.2026): Polska wyłączona z personalizacji reklam alkoholu; targetowanie informacji zdrowotnych o alkoholu nadal zakazane (istotne dla poradni uzależnień). [PIERWOTNE https://support.google.com/adspolicy/answer/17598957]
+- Google Ads, Unacceptable business practices (ogł. 11.11.2026): reklamy podszywające się z użyciem AI pod osoby publiczne zakazane także wtedy, gdy mają oznaczenie AI (dotyczy deepfake'ów znanych lekarzy w reklamach estetyki i suplementów). [PIERWOTNE https://support.google.com/adspolicy/answer/18891933]
+- Google, YouTube i Discover (1.12.2026): usunięto tekst o „editorial quality checks”, egzekwowanie bez zmian; nic o zdrowiu. [PIERWOTNE https://support.google.com/adspolicy/answer/16415566]
+- TikTok, Weight management and body image (maj 2026, strona „Last updated: June 2026”): globalnie zakaz przesadnych lub szkodliwych twierdzeń o masie ciała, negatywnego obrazu ciała, zawstydzania wyglądem i sugerowania, że wygląd decyduje o pewności siebie, atrakcyjności, sukcesie lub samopoczuciu. [PIERWOTNE https://ads.tiktok.com/help/article/update-to-weight-management-and-body-image-policy-may-2026]
+- TikTok, Weight loss and muscle gain (lipiec 2026): w EMEA, NA, LATAM mogą być dopuszczone reklamy suplementów na kontrolę masy ciała przy targetowaniu wiekowym i licencjach lokalnych; czy dotyczy PL: [DO POTWIERDZENIA]. [PIERWOTNE, strona ucięta https://ads.tiktok.com/resources/help/article/update-to-weight-loss-and-muscle-gain-policy-july-2026]
+- TikTok Healthcare and pharmaceuticals: bez zmian („Last updated: September 2026”); change log 2026 w X–XII tylko hazard. [PIERWOTNE, odczyt 2026-12-12]
+- ZnanyLekarz (zasady opinii): bez zmian [PIERWOTNE https://pro.znanylekarz.pl/zaufane-opinie]. Google Business Profile: ostatnia znana zmiana zasad opinii z kwietnia 2026 (już w §6). [WTÓRNE]
+- Meta: stron Transparency Center nie dało się odczytać narzędziem (zwracają sam tytuł); porównania z 09 w tym przebiegu brak. Uwaga na niespójność dat: w tym pliku „22.07.2026”, w dopisku końcowym i w 09 „23.07.2026” — obie wersje pozostawione, [DO POTWIERDZENIA] przy najbliższym ręcznym odczycie strony. Pierwotne brzmienie zasad Meta: plik 09 (stan 12.12.2026).
 
 ## Zmiany w toku i terminy
 

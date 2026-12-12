@@ -1,6 +1,6 @@
 # Liderzy marketingu medycznego i ich metody
 
-Stan na: 2026-12-06
+Stan na: 2026-12-12
 
 Oznaczenia statusu: [PIERWOTNE], [WTÓRNE], [DO POTWIERDZENIA]. „Wtórne (wynik wyszukiwarki)” = znam tylko streszczenie z wyszukiwarki, strony nie otwierałem.
 
@@ -184,13 +184,23 @@ Proces:
 
 Start branżowy: 1 specjalizacja (np. stomatologia) i 3–5 klientów; estetyka wymaga najostrzejszej kontroli (wyroby, leki Rx).
 
+### Dopisek 2026-12-12 (tygodniowa aktualizacja): wyszukiwanie AI i pomiar
+
+- W okresie 6–12.12.2026 nie znaleziono nowych raportów ani zmian w ofertach polskich agencji marketingu medycznego.
+- **ChatGPT Health** niedostępny w EOG, Szwajcarii i Wielkiej Brytanii (premiera 7.01.2026; 23.07.2026 udostępnienie w USA dla 18+); terminu dla Europy brak. Nie sprzedawać klientom „obecności w ChatGPT Health”. [PIERWOTNE https://openai.com/index/introducing-chatgpt-health/ , odczyt 2026-12-12]
+- **AI Overviews w zdrowiu**: dane z USA różnią się zależnie od doboru zapytań (np. 51% zapytań zdrowotnych z AI Overview, 73,9% przy zapytaniach 7+ słów — WebFX; inne badania 13,7% do 89%). Nie obiecywać klientom liczb. [WTÓRNE https://www.webfx.com/blog/healthcare/ai-overviews-in-healthcare/ ; https://seranking.com/blog/health-ai-overviews-youtube-vs-medical-sites/ ; https://arxiv.org/html/2605.14021v1]
+- Tryb AI Google działa w PL od 8.10.2025; reklam w trybie AI w PL brak terminu. [WTÓRNE; oficjalny wpis https://blog.google/intl/pl-pl/nowosci-produktowe/wyszukiwarka-google-wprowadzamy-tryb-ai-w-polsce/ nieodczytany; reklamy DO POTWIERDZENIA]
+- Zdrowie wskazywane jako branża najbardziej narażona na utratę kliknięć przez AI Overviews [WTÓRNE https://pressgazette.co.uk/media-audience-and-business-data/ai-overviews-publisher-traffic/]. W raportach dla klienta spadek ruchu z wyszukiwarki nie musi oznaczać spadku pacjentów: priorytet to wizyty, połączenia i wzmianki w odpowiedziach AI.
+- Raport „State of Healthcare Marketing 2026” (Invoca i Freshpaint, 11.05.2026, USA, 200 liderów; autor sprzedaje call tracking): 1% potrafi powiązać ponad połowę wydatków z wynikami pacjentów, 9% ma zintegrowane dane z połączeń. Potwierdza metodę: mierzyć telefony i wizyty. [WTÓRNE https://www.invoca.com/blog/state-of-healthcare-marketing-report]
+- Propozycja do oferty (ocena, nie fakt): element „widoczność w wyszukiwaniu AI” w istniejących pakietach — kwartalny ręczny test 10–20 pytań pacjentów (tryb AI Google, Gemini, ChatGPT), FAQ na długie pytania, autor i recenzent na stronie, data przeglądu, spójne dane w wizytówce i katalogach; wynik jako obserwacja, nie KPI z obietnicą. Art. 14: ta sama neutralna informacja co w SEO.
+
 ## Zmiany w toku i terminy
 
 | Co | Stan | Monitorować |
 |---|---|---|
 | Zmiana art. 14 | projektu nie znalazłem; to nie dowód, że go nie ma. W 2025 r. organizacje pracodawców postulowały zmianę zakazu przy UD207 [WTÓRNE] https://www.pracodawcydlazdrowia.pl/wp-content/uploads/2025/07/Stanowisko-ws.-nowelizacji-ustawy-o-RPP-UD-207_FINAL.pdf | https://legislacja.rcl.gov.pl , https://www.sejm.gov.pl |
 | Reklama aptek po wyroku TSUE C-200/24 (19.06.2025) | dotyczy aptek, nie art. 14; nowelizacja UD291 z wejściem w życie ok. 3.12.2026 [WTÓRNE, DO POTWIERDZENIA] https://polmed.org.pl/koniec-zakazu-reklamy-sukces-izby/ | https://dziennikustaw.gov.pl |
-| Nowelizacja 2026/1607 | ogłoszona 3.12.2026, w życie po miesiącu; konkursy ofert, nie reklama [PIERWOTNE] | ISAP |
+| Nowelizacja 2026/1607 | ogłoszona 3.12.2026, w życie po miesiącu; konkursy ofert, nie reklama [PIERWOTNE]. Zmiana 2026-12-12: wejście w życie 4.01.2027 wg ELI; obowiązek publikacji danych konkursów na stronie www udzielającego zamówienia (zob. 10-pobocza.md) | ISAP |
 | Skarga konstytucyjna w Niemczech (przed i po) | w toku wg wyników wyszukiwania | https://www.bundesverfassungsgericht.de |
 | Polityki Meta i Google | zmieniają się często | https://support.google.com/adspolicy |
 

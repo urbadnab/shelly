@@ -1,4 +1,4 @@
-# Indeks bazy wiedzy Medical Ads (stan 6.12.2026)
+# Indeks bazy wiedzy Medical Ads (stan 12.12.2026)
 
 | Plik | Czytaj, gdy | Główne ograniczenia |
 |---|---|---|
@@ -11,6 +11,7 @@
 | 07-liderzy-i-metody.md | strategia, oferta, proces agencji | ceny i benchmarki ze źródeł wtórnych |
 | 09-meta-zasady-pierwotne.md | każda reklama lub treść w Meta; lista kontrolna przed kampanią | tekst wklejony przez właściciela 12.12.2026; zasady Meta zmieniają się bez zapowiedzi |
 | 08-praktyka-spory-szare-strefy.md | granice, vouchery, płatne reklamy, opinie, tytuły | oceny ryzyka są robocze |
+| 10-pobocza.md | podatki i VAT, prawo konsumenta (vouchery online, UPNPR od 27.09.2027), dostępność, małoletni, centralna e-rejestracja NFZ, jawność konkursów | interpretacje KIS i odroczenie sankcji KSeF tylko z opracowań; zakres dostępności dla placówek niepotwierdzony |
 
 Dodatkowo: `reference/medycyna/prawo-medyczne.md` (cytaty przepisów z identyfikatorami), `reference/medycyna/merytoryka.md`, `reference/prawo-ai.md`, `reference/medycyna/frazy.tsv`.
 
@@ -21,3 +22,4 @@ Dodatkowo: `reference/medycyna/prawo-medyczne.md` (cytaty przepisów z identyfik
 - Odpowiedź na opinię nie może potwierdzać, że autor był pacjentem.
 - Reklama aptek od 3.12.2026 w nowym brzmieniu.
 - Meta: reklamy zabiegów kosmetycznych, odchudzania i zdrowia reprodukcyjnego tylko 18+; zakaz pytań i twierdzeń o zdrowiu odbiorcy; zakaz obietnic wyleczenia chorób z listy (cukrzyca, nowotwór itd.); pola Beneficiary i Payor (DSA); agencja: osobne konto reklamowe na klienta.
+- (2026-12-12) Centralna e-rejestracja NFZ: od 1.02.2027 neurologia, genetyka, geriatria, mukowiscydoza; w zakresach CeR nie ma list oczekujących. Reklama aptek: zakazy z art. 94a ust. 1b PF obejmują też agencję (ust. 1c) i wizerunek wygenerowany przez AI (ust. 1d). Dane KRN cytuj za 2024 r.
