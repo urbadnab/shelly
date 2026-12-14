@@ -1,6 +1,6 @@
 # Platformy i kampanie: zasady reklam i profili medycznych (PL)
 
-Stan na: 2026-12-12
+Stan na: 2026-12-14
 
 Statusy: [PIERWOTNE] = odczytane w oficjalnym źródle platformy; [WTÓRNE] = opracowanie albo streszczenie z wyszukiwarki (także gdy dotyczy strony oficjalnej, której treści nie dało się otworzyć); [DO POTWIERDZENIA] = wniosek własny lub brak źródła. Numery w nawiasach, np. (Z1), odsyłają do listy źródeł.
 
@@ -294,6 +294,19 @@ TikTok, YouTube, LinkedIn, ZnanyLekarz, inne:
 Nie zauważono w odczytanych stronach poleceń skierowanych do agenta.
 
 ## Meta: zapisy pierwotne (odczyt w przeglądarce 26.11.2026, status [PIERWOTNE])
-- Health and Wellness (https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness/, zmiana 23.07.2026): reklamy produktów i usług zdrowotnych, dietetycznych, odchudzających oraz zabiegów i operacji kosmetycznych tylko do 18+; zakaz stwierdzeń o niższości wyglądu; zakaz zbliżeń na ściskany tłuszcz; zakaz twierdzeń o wyleczeniu chorób z listy (m.in. cukrzyca, łuszczyca, nowotwór, autyzm, alzheimer, parkinson, HIV); zakaz clickbaitu i obietnic efektu w czasie bez zastrzeżeń; dla 18+ dopuszczone „przed i po” ogólnych zabiegów kosmetycznych.
+- Health and Wellness (https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness/, zmiana 23.07.2026 [korekta 2026-12-14: właściwa data 22.07.2026, dziennik zmian strony, kopia archiwalna z 5.12.2026]): reklamy produktów i usług zdrowotnych, dietetycznych, odchudzających oraz zabiegów i operacji kosmetycznych tylko do 18+; zakaz stwierdzeń o niższości wyglądu; zakaz zbliżeń na ściskany tłuszcz; zakaz twierdzeń o wyleczeniu chorób z listy (m.in. cukrzyca, łuszczyca, nowotwór, autyzm, alzheimer, parkinson, HIV); zakaz clickbaitu i obietnic efektu w czasie bez zastrzeżeń; dla 18+ dopuszczone „przed i po” ogólnych zabiegów kosmetycznych.
 - Personal attributes (https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/): zakaz twierdzenia lub sugerowania cech odbiorcy, w tym zdrowia fizycznego i psychicznego; dozwolone np. „New diabetes treatment available”, zakazane „Do you have diabetes?”.
 - Drugs and pharmaceuticals: reklamy leków na receptę tylko w USA, Kanadzie i Nowej Zelandii; OTC zgodnie z prawem lokalnym i 18+.
+
+### Dopisek 2026-12-14 (tygodniowa aktualizacja)
+
+Odczyty 14.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
+
+- **Korekta daty Meta Health and Wellness:** dziennik zmian strony (kopia archiwalna z 5.12.2026) ma wpisy „Jul 22, 2026” i „Dec 26, 2024”; ostatnia zmiana to **22.07.2026**, nie 23.07.2026 [PIERWOTNE – kopia archiwalna http://web.archive.org/web/20261205083304/https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness]. Niespójność z dopisku 2026-12-12 rozstrzygnięta; wpisy „23.07.2026” w tym pliku i w 09 zostawione z adnotacją korekty. Odczytu na żywo nadal brak (HTTP 400), więc zmiana między 5 a 14.12.2026 niewykluczona [?].
+- **Meta, treść Health and Wellness (kopia archiwalna, jw.):** 18+ dla produktów i usług dietetycznych, zdrowotnych, odchudzania **i przybierania masy** oraz kosmetyki; zakazy: niższość wyglądu, zbliżenie na ściskany tłuszcz, efekt wyłącznie przez noszenie produktu, trwałe wybielanie skóry, wyleczenie chorób z listy, clickbait; dla 18+ dozwolone „przed i po” ogólnych zabiegów kosmetycznych. **Zakazu „przed i po” dla odchudzania i zabiegów przeciwzmarszczkowych w tekście nie ma** — wersje wtórne o takim zakazie uznać za nieaktualne; w Polsce „przed i po” nadal ocenia się pod art. 14 UDL i KEL. Punkty Meta w §1 oznaczone [WTÓRNE] mają teraz potwierdzenie w kopii archiwalnej.
+- **Meta Drugs and Pharmaceuticals:** ostatnia zmiana 26.02.2025, bez zmian [PIERWOTNE – kopia archiwalna http://web.archive.org/web/20261205083323/https://transparency.meta.com/policies/ad-standards/restricted-goods-services/drugs-pharmaceuticals/]. **Privacy violations and personal attributes:** ostatnia zmiana 26.06.2024 [kopia z 23.10.2026].
+- **Google Ads:** po 12.12.2026 nowe wpisy tylko spoza zdrowia (Prediction Markets Utah 9.12.2026; kryptowaluty Brazylia 16.12.2026); ostatni wpis o zdrowiu: Healthcare and Medicines (November 2026) [P https://support.google.com/adspolicy/topic/16794025].
+- **Google AI Overviews / tryb AI:** reklamy **wewnątrz** AI Overviews i trybu AI tylko po angielsku w USA i wybranych krajach anglojęzycznych (Polski brak); reklamy **nad i pod** AI Overviews działają we wszystkich krajach i językach AI Overviews [P https://support.google.com/google-ads/answer/18826097?hl=en-GB]. Nie oferować klientom „reklam w odpowiedziach AI Google” w Polsce.
+- **TikTok:** change log „Last updated: November 2026”, ostatni wpis październik 2026 (hazard), grudniowych brak [P https://ads.tiktok.com/help/article/tiktok-ad-policy-change-log-2026] (doprecyzowanie dopisku 12.12). Poluzowanie dla chirurgii estetycznej z 03.2026 tylko USA i Kanada — potwierdzone pierwotnie (wpis T3 z [WTÓRNE] na [P]) [P https://ads.tiktok.com/help/article/update-to-cosmetic-surgery-na-march-2026].
+- **YouTube Medical misinformation, Google Business Profile:** bez widocznych zmian (strony bez dat) [P https://support.google.com/youtube/answer/13813322 ; https://support.google.com/business/answer/3038177].
+- **ZnanyLekarz:** regulamin obowiązuje od 15.02.2024, ostatnia aktualizacja 14.11.2024 [P https://www.znanylekarz.pl/regulamin]; zasady opinii bez zmian.

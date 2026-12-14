@@ -1,6 +1,6 @@
 # Ochrona danych i komunikacja elektroniczna w marketingu placówek medycznych
 
-Stan na: 2026-12-12
+Stan na: 2026-12-14
 
 Statusy: **[PIERWOTNE]** = odczytane w źródle oficjalnym (06.12.2026), **[WTÓRNE]** = opracowanie, omówienie lub streszczenie z wyszukiwarki, **[DO POTWIERDZENIA]** = niesprawdzone. Dopisek „(ocena)” = wniosek praktyczny autora, nie treść przepisu. Numery źródeł [Zn] rozwija ostatnia sekcja.
 
@@ -249,3 +249,16 @@ K = krytyczne (blokuje publikację), W = ważne, D = do sprawdzenia. Regex bez r
 - Z25 https://whatsappbusiness.com/policy/
 - Z26 https://uodo.gov.pl/pl/138/2929 ; https://uodo.gov.pl/pl/138/2569
 - Z27 [WTÓRNE] https://www.prawo.pl/zdrowie/utrata-danych-medycznych-uodo-ukaral-szpital,534273.html ; https://www.prawo.pl/biznes/uodo-rodo-nsa-dane-medyczne,535747.html
+
+### Dopisek 2026-12-14 (tygodniowa aktualizacja)
+
+Odczyty 14.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
+
+- **ALAB laboratoria (korekta i doprecyzowanie pkt o karze):** kara **29 994 426 zł**, sygn. DKN.5112.46.2023; ransomware, ponad 200 tys. osób, dane medyczne; analiza ryzyka „w sposób dowolny”, przestarzały sprzęt i oprogramowanie (także systemy bez danych jako punkt wejścia), nieegzekwowana polityka haseł, kopie zapasowe nie pozwoliły odtworzyć danych, ukrywanie audytów zwiększyło karę; nakaz regularnego testowania zabezpieczeń [P https://uodo.gov.pl/pl/138/4719]. Decyzja doręczona 8.12.2026; badane art. 5 ust. 1 lit. f, art. 5 ust. 2, art. 24 ust. 1, art. 25 ust. 1, art. 32 ust. 1 i 2 RODO; ukarano za brak środków, nie za sam atak [P https://uodo.gov.pl/pl/138/4724]. Nieprawomocność i skarga — tylko z mediów [W]. Status wpisu z 12.12.2026 („treść [W]”) zmieniony na [P komunikaty]. Wniosek dla agencji: niezałatane wtyczki, formularze i CRM to ryzyko klienta. Fraza R03.
+- **Uwaga techniczna:** uodo.gov.pl działa przez curl z normalną weryfikacją certyfikatu; błąd dotyczy tylko narzędzia WebFetch.
+- **Sąd UE T-8/24 Meta Platforms Ireland v EROD (9.12.2026):** skarga oddalona; reklama behawioralna nie może opierać się na umowie ani na prawnie uzasadnionym interesie; lokalizacja i interakcje z reklamami mieszczą się w reklamie behawioralnej; nieprawomocny (odwołanie do TSUE możliwe) [P https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260176pl.pdf]. Wzmacnia regułę: remarketing i profilowanie tylko na zgodę. Fraza R01.
+- **EROD wytyczne 1/2024 (art. 6 ust. 1 lit. f), wersja 2.0 z 10.11.2026:** marketing e-mail/SMS/komunikatory wymagający zgody z e-privacy wyklucza lit. f; śledzenie i profilowanie na wielu stronach — test równowagi „bardzo mało prawdopodobny”; sprzeciw wobec marketingu bezwarunkowy; pkt 36: zbiór z choćby jedną daną szczególnej kategorii jest w całości daną szczególną (liczy się obiektywna możliwość wywnioskowania) [P https://www.edpb.europa.eu/system/files/2026-11/edpb_guidelines_202401_legitimateinterest_v2_en.pdf]. Przypis 172 potwierdza C-654/23 Inteligo Media (13.11.2025, ECLI:EU:C:2025:871) — wpis Inteligo w tym pliku: status podniesiony z [WTÓRNE] do „potwierdzone w dokumencie EROD”.
+- **TSUE C-474/24 NADA Austria (14.07.2026) — sprawa zamknięta:** publikacja sankcji dopingowej nie jest co do zasady daną o zdrowiu, staje się nią, gdy w połączeniu z innymi informacjami pozwala wywnioskować stan zdrowia [P https://curia.europa.eu/site/upload/docs/application/pdf/2026-07/cp260103en.pdf]. Wzmacnia regułę o wnioskowaniu o zdrowiu z kontekstu (nazwa zabiegu przy osobie).
+- **TSUE C-317/25 Groupe Canal+, opinia RG (17.09.2026):** zgoda na marketing „partnerów” bez wskazania ich tożsamości nieważna; link do wypisania nie zastępuje uprzedniej zgody; opinia niewiążąca, wyroku brak [P https://curia.europa.eu/site/upload/docs/application/pdf/2026-09/cp260130pl.pdf]. Frazy R02, R04. Do „Zmian w toku”: wyrok C-317/25, termin nieznany.
+- **Bez zmian:** Digital Omnibus 2025/0360(COD) nadal „Awaiting committee decision” [P OEIL]; PKE bez nowych nowelizacji [P https://api.sejm.gov.pl/eli/acts/DU/2024/1221/references]; plan kontroli UODO na 2027 nieopublikowany [P https://bip.uodo.gov.pl/pl/693]; kontrole platform dostaw przesunięte na I–II kw. 2027, kontrole podmiotów marketingowych trwają [P https://uodo.gov.pl/pl/138/4570]; wyniki MyDr i Qbusoft — brak.
+- **Wyciek CenterMed (24.11.2026):** dostęp do infrastruktury dostawcy obsługi telefonicznej; mogły wyciec nagrania rozmów z PESEL i informacjami o zdrowiu [W spidersweb.pl, rmf24.pl; komunikatu placówki nie odczytano, ?]. Przykład ryzyka call center (art. 28, 33 RODO).

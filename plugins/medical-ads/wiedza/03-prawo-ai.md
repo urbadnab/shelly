@@ -1,6 +1,6 @@
 # Prawo AI dla agencji marketingu medycznego
 
-Stan na: 2026-12-12
+Stan na: 2026-12-14
 
 ## Najważniejsze w 10 punktach
 
@@ -274,3 +274,19 @@ K = krytyczne, W = ważne, D = do sprawdzenia. Poziomy to propozycja redakcyjna.
 | nil-kodeks-etyki-lekarskiej.pdf | https://nil.org.pl/uploaded_images/1723037323_kel-2305.pdf | 6.12.2026 | KEL (uchwała z 18.05.2024) |
 
 Pozostałe źródła podane przy punktach. Instrukcji skierowanych do agenta w odczytanych materiałach nie stwierdzono.
+
+### Dopisek 2026-12-14 (tygodniowa aktualizacja)
+
+Odczyty 14.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
+
+- **Brak nowych wytycznych, aktów wykonawczych i delegowanych AI Act po 10.12.2026** [P https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai]. Konsultacje projektu wytycznych do art. 5 lit. ba/bb bez przedłużenia: do 8.01.2027, 22:00 CET [P https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate].
+- **Ustawa o systemach SI (DU 2026/1003):** ogłoszona 27.07.2026, w życie 11.08.2026; art. 8–18 oraz rozdz. 3–5, 8, 9 od 28.10.2026; brak aktów zmieniających [P https://api.sejm.gov.pl/eli/acts/DU/2026/1003].
+- **Omnibus AI (rozp. 2026/1744):** terminy wysokiego ryzyka 2.12.2027 i 2.08.2028 — wiedza aktualna. Nie mylić z Digital Omnibus 2025/0360(COD) (RODO/e-privacy, w PE bez decyzji komisji).
+- **Piaskownice regulacyjne:** rozporządzenie wykonawcze (UE) 2026/2487 z 10.11.2026 (Dz.Urz. L 11.11.2026) [P http://publications.europa.eu/resource/celex/32026R2487]. Dla agencji poboczne.
+- **Opinia o kodeksie praktyk (art. 50):** ocena KE 8.07.2026, Rada ds. AI dzień później, publikacja 9.07.2026 [P https://digital-strategy.ec.europa.eu/en/library/commission-opinion-assessment-code-practice-transparency-ai-generated-content] — zapis w pliku poprawny.
+- **KRiBSI:** materiały z webinaru o AI Act i ustawie (PDF z 11.12.2026), opinii indywidualnych nadal brak [P https://www.gov.pl/web/kribsi/webinar-kribsi-udostepniamy-materialy-edukacyjne-dotyczace-ai-act-i-ustawy-o-systemach-sztucznej-inteligencji].
+- **Sklonowany głos w reklamie:** SO w Warszawie, wyrok z 13.11.2026, XXII GW 724/25, nieprawomocny — reklamy na Facebooku z głosem lektora wygenerowanym przez AI bez zgody uznano za naruszenie dóbr osobistych; przeprosiny, zakaz użycia próbek głosu, 30 tys. zł zadośćuczynienia i ok. 17 tys. zł odszkodowania [W https://czasopismo.legeartis.org/2026/12/wykorzystanie-glosu-wygenerowanego-sztuczna-inteligencja-deepfake-lektor-naruszenie-dobr-osobistych-wyrok/ ; wyroku w portalu orzeczeń brak]. Wzmacnia regułę „nie klonować głosu ani wizerunku bez zgody obejmującej AI”. Fraza AI02.
+- **Getty Images v Stability AI (UK), [2026] EWCA Civ 1599, 10.12.2026:** apelacja oddalona; wagi modelu nie są „infringing copy” w rozumieniu CDPA [P https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599]. Dotyczy trenowania w UK, nie oznaczania treści; reguły bez zmian.
+- **UODO vs prokuratura (deepfake):** komunikat UODO z 24.11.2026 — prokuratura uznała, że przeróbka zdjęcia z publicznych źródeł nie jest przetwarzaniem danych; UODO się nie zgadza i złożyło zażalenie [P https://uodo.gov.pl/pl/138/4681]. Ryzyko rozbieżnej praktyki; zasada „podstawa z RODO dla deepfake'a” zostaje.
+- **TSUE C-250/25:** opinia RG z 3.11.2026, wyroku brak; treści opinii nie odczytano [?].
+- **MDCG 2025-6** (FAQ o relacji MDR/IVDR i AI Act, 06.2025) figuruje na liście MDCG [P https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance_en]; treści nie czytano — źródło do sprawdzenia przy chatbotach.

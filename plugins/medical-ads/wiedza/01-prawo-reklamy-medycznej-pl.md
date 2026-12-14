@@ -1,6 +1,6 @@
 # Prawo reklamy i informacji w ochronie zdrowia (PL): przychodnie i lekarze
 
-Stan na: 2026-12-12
+Stan na: 2026-12-14
 
 Statusy: **[PIERWOTNE]** tekst odczytany w oficjalnym źródle (API Sejmu, nil.org.pl, nipip.pl, kif.info.pl, kidl.org.pl, uokik.gov.pl, saos.org.pl) 6.12.2026. **[WTÓRNE]** opracowanie, media lub streszczenie z wyszukiwarki. **[DO POTWIERDZENIA]** niezweryfikowane. Oceny oznaczone „Wniosek” to interpretacja robocza, nie przepis.
 
@@ -185,3 +185,15 @@ Pliki w `../pdf-urzedowe/` (pobrane 2026-12-06):
 | 01-NIPiP-kodeks-etyki-2023.pdf | https://nipip.pl/wp-content/uploads/2023/06/2023_05_17_U_18_Z.pdf | etyka pielęgniarek i położnych |
 
 Teksty UDL, KW, UPP, ustawy o ochronie małoletnich, KEL i komentarz do art. 71 były już w katalogu (pobrane przez inne prace).
+
+### Dopisek 2026-12-14 (tygodniowa aktualizacja)
+
+Odczyty 14.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
+
+- **Ustawa z 19.11.2026 o zmianie ustawy o świadczeniach (proces Sejmu 3157).** Przekazana Prezydentowi 20.11.2026 [P https://api.sejm.gov.pl/sejm/term10/processes/3157]; podpis 11.12.2026 [W nil.org.pl/aktualnosci/9500]; w Dz.U. jeszcze brak (ostatnia poz. 1661 z 10.12.2026) [P https://api.sejm.gov.pl/eli/acts/DU/2026]. Art. 8a ustawy o prawach pacjenta (równe traktowanie, zakaz dyskryminacji w dostępie do świadczeń) pozostał [P https://api.sejm.gov.pl/sejm/term10/processes/3157/attachment/3157_u3.pdf]. Senat skreślił art. 3 pkt 2–5 wersji sejmowej: obowiązek informowania o zakazie udzielania świadczeń NFZ przy rejestracji, na stronie www i w serwisach rezerwacji oraz karę RPP do 1 mln zł; Sejm nie odrzucił tych poprawek (głosowanie 19.11.2026) [P https://api.sejm.gov.pl/sejm/term10/prints/3337/3337-uchwała.docx ; https://api.sejm.gov.pl/sejm/term10/votings/69]. W życie po miesiącu od ogłoszenia (cała ustawa) [P]. Wpływ: brak zmiany zasad reklamy; komunikaty o „pierwszeństwie” lub ograniczeniu dostępu dla grup pacjentów sprawdzać pod art. 8a od wejścia w życie.
+- **Uwaga na pomyłkę:** proces 2621 to inna ustawa z 19.11.2026 o zmianie ustawy o prawach pacjenta (zwierzęta w hospicjach); Senat wniósł poprawki 8.12.2026, wraca do Sejmu [P https://api.sejm.gov.pl/sejm/term10/processes/2621]. Nie dotyczy reklamy.
+- **Lex szarlatan (TK Kp 3/26):** bez zmian, rozprawy brak. Katalog TK nazywa akt „ustawą z dnia 31 lipca 2026 r. o zmianie ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta”; zarzuty m.in. wobec art. 67zj ust. 1–2, 67zl, 67zn i zmiany art. 68 [P https://trybunal.gov.pl/sprawy-w-trybunale/katalog/kp-3-26].
+- **Projekt prezydencki (KK i prawa pacjenta):** nie wpłynął do Sejmu (procesy X kadencji do 10.12.2026) [P https://api.sejm.gov.pl/sejm/term10/processes].
+- **NIL/NRL 10–14.12.2026:** brak uchwał i stanowisk o reklamie lub KEL [P https://nil.org.pl/aktualnosci]. Art. 14 UDL: brak projektu w Sejmie [P]; RCL nadal blokuje wyszukiwanie (zapora).
+- **UOKiK, analogia cenowa:** 10.12.2026 kara ponad 16 mln zł dla Netii (decyzja RKR-5/2026, nieprawomocna) za reklamę ceny abonamentu po rabatach warunkowych (zgody marketingowe, e-faktura) bez jasnej ceny bazowej i warunków [P https://uokik.gov.pl/reklama-z-rabatem-rachunek-bez-ponad-16-mln-zl-kary-dla-netii]. 9.12.2026: podwyżka subskrypcji w modelu opt-out niedopuszczalna, wymagana wyraźna zgoda (Google, zwrot 33 mln zł) [P https://uokik.gov.pl/google-odda-konsumentom-33-miliony-zlotych-po-interwencji-prezesa-uokik]. Wpływ: cenniki i abonamenty medyczne (tam, gdzie informacja o cenie jest dopuszczalna) podawać z ceną bazową i warunkami zniżki; sam rabat w przekazie podmiotu leczniczego nadal sprzeczny z art. 14 UDL. Frazy U04, U05.
+- **Reklama leków B2B:** Dz.U. 2026 poz. 910 (od 22.07.2026 wg ELI) dodaje § 12 ust. 4a rozporządzenia o reklamie produktów leczniczych: w reklamie dla fachowców dane z § 12 ust. 1 i 2 można przekazać elektronicznie, kodem QR/Data Matrix lub adresem strony [P https://api.sejm.gov.pl/eli/acts/DU/2026/910/text.pdf]. Tylko treści dla profesjonalistów.

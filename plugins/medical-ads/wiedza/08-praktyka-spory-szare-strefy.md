@@ -1,6 +1,6 @@
 # Praktyka, spory i szare strefy reklamy medycznej (PL)
 
-Stan na: 2026-12-12
+Stan na: 2026-12-14
 
 Statusy: [PIERWOTNE] = odczytane w oficjalnym źródle; [WTÓRNE] = opracowanie, portal, blog (część znana tylko ze streszczenia wyszukiwarki, co zaznaczono „skrót”); [DO POTWIERDZENIA]. Oceny ryzyka (niskie / średnie / wysokie / bardzo wysokie) to ocena autora tego opracowania, nie źródeł. Numery źródeł [Sx] na końcu pliku. Data dostępu do wszystkich: 2026-12-06.
 
@@ -252,3 +252,13 @@ Nie jest luką: „prywatne” konto lekarza prowadzącego praktykę, brak oznac
 - S35 https://nil.org.pl/dla-lekarzy/prawo/medycyna-estetyczna/5054-certyfikaty-tytuly
 - S36 https://onkokurier.pl/prezydent-nie-podpisal-lex-szarlatan-ustawa-chroniaca-pacjentow-przed-pseudomedycyna-nie-wchodzi-w-zycie/
 - S37 https://www.prawo.pl/zdrowie/rzad-przyjal-projekt-ustawy-znoszacy-calkowity-zakaz-reklamy-aptek,1549973.html
+
+### Dopisek 2026-12-14 (tygodniowa aktualizacja)
+
+Odczyty 14.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
+
+- **Korekta spójności z 01 (wiersz „Orzecznictwo na tle art. 71 KEL: brak znanych spraw”):** w 01 jest postanowienie SN II ZK 91/25 z 24.02.2026 (dyscyplinarka lekarza za wpis w internecie). Według fragmentów z wyszukiwarki dotyczyło odwołania od orzeczenia OSL z 1.02.2024 i kary pieniężnej [W]; czy podstawą był art. 71 KEL — [?]. Traktować jako sprawę potencjalnie związaną, nie jako „brak spraw”. Treści na sn.pl nie odczytano (strona nie ładuje się narzędziem).
+- **Art. 14 u.d.l.:** stan jak w 01 (dopiski 12.12 i 14.12): brak projektu zmiany w Sejmie [P api.sejm.gov.pl, odczyt 14.12.2026], RCL niezweryfikowany (zapora).
+- **Lex szarlatan:** ustawa z 31.07.2026 (wg katalogu TK), Kp 3/26, rozprawy brak [P].
+- **Ceny z rabatem warunkowym (warunkowo dopuszczalne tylko poza przekazem podmiotu leczniczego objętym art. 14):** decyzja UOKiK wobec Netii z 10.12.2026 — cena musi być podana z ceną bazową, rodzajem, wysokością i warunkami zniżki [P, zob. 01].
+- **Kierunek legislacyjny (nie prawo):** „Kierunki Polityki Lekowej 2027–2032” (MZ, 9.12.2026) zapowiadają m.in. zakaz wizerunku medyków i sugerowania kwalifikacji medycznych w reklamie suplementów, zakaz reklamy suplementów do dzieci i młodzieży, kary administracyjne GIF za reklamę leków, ograniczenie reklamy OTC i wyrobów finansowanych publicznie [P https://www.gov.pl/web/zdrowie/nowe-kierunki-polityki-lekowej-na-lata-20272032-dostepnosc-lekow-bezpieczenstwo-leczenia-i-pacjent-w-centrum-zmian ; wersja skrócona https://www.gov.pl/attachment/f5681c73-ce03-4503-aa8e-d6778d50c883, s. 38–40]. Brak projektów i terminów; monitorować.

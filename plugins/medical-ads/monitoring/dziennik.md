@@ -16,3 +16,15 @@
 | 2026-12-12 | UODO: kara ALAB ok. 29,99 mln zł | 10.12.2026 | https://uodo.gov.pl/pl/138/4719 (tytuł); treść [WTÓRNE] | 04 | do potwierdzenia treść |
 | 2026-12-12 | Google Ads XI–XII 2026; TikTok (body image, weight loss) | XI 2026 | https://support.google.com/adspolicy/answer/18891933 | 05 | sprawdzone |
 | 2026-12-12 | Raport tygodniowy | — | monitoring/tygodniowy/2026-12-12.md | — | — |
+| 2026-12-14 | monitor.py: 0 nowych aktów (API Dz.U. do poz. 1661 z 10.12.2026) | — | https://api.sejm.gov.pl/eli/acts/DU/2026 | brak | sprawdzone |
+| 2026-12-14 | UOKiK: Netia (cena po rabatach warunkowych, RKR-5/2026) i Google (podwyżka subskrypcji tylko opt-in) | 9–10.12.2026 | https://uokik.gov.pl/reklama-z-rabatem-rachunek-bez-ponad-16-mln-zl-kary-dla-netii | 01, 08, 10, frazy X01–X02 | sprawdzone |
+| 2026-12-14 | Sąd UE T-8/24 (reklama behawioralna nie na uzasadnionym interesie); EROD 1/2024 v2.0 | 9.12.2026 (nieprawomocny) | https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260176pl.pdf | 04, fraza X03 | sprawdzone |
+| 2026-12-14 | UODO ALAB: 29 994 426 zł, DKN.5112.46.2023 (treść komunikatów) | 10.12.2026 | https://uodo.gov.pl/pl/138/4719 ; /4724 | 04 (korekta) | sprawdzone (decyzja do potwierdzenia) |
+| 2026-12-14 | HPV: brak terminu obowiązku (odp. MZ 9.12.2026), projekt 9–15 lat; test HPV HR bez skierowania | — | https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTE2NK6S/i20910-o1.pdf | 06 (korekta), frazy H01, X08–X10 | sprawdzone |
+| 2026-12-14 | e-DiLO i zmiany w chirurgii NFZ | 1.01.2027 | https://www.nfz.gov.pl/aktualnosci/aktualnosci-centrali/komunikat-dla-swiadczeniodawcow-edilo,9070.html | 06, 10, frazy X11–X12 | sprawdzone |
+| 2026-12-14 | Ustawa z 19.11.2026 (proces 3157): art. 8a UPP zostaje, Senat skreślił obowiązek informacji w serwisach rezerwacji i karę RPP | miesiąc po ogłoszeniu | https://api.sejm.gov.pl/sejm/term10/processes/3157 | 01 | czeka na Dz.U. |
+| 2026-12-14 | Meta Health and Wellness: ostatnia zmiana 22.07.2026 (nie 23.07), „przed i po” kosmetyczne 18+, weight gain 18+ | 22.07.2026 | web.archive.org kopia 5.12.2026 strony transparency.meta.com | 05, 09 (korekta), frazy X14–X15 | sprawdzone (kopia archiwalna) |
+| 2026-12-14 | KSeF: kary od 1.01.2028 (druk 3245, u Prezydenta); faktury konsumenckie poza KSeF; e-paragon DU 2026/1659 | 1.01.2027 / 1.01.2028 | https://api.sejm.gov.pl/sejm/term10/processes/3245 | 10 (korekta) | czeka na podpis |
+| 2026-12-14 | Kierunki Polityki Lekowej 2027–2032 (suplementy, reklama OTC i wyrobów) | kierunek | https://www.gov.pl/web/zdrowie/nowe-kierunki-polityki-lekowej-na-lata-20272032-dostepnosc-lekow-bezpieczenstwo-leczenia-i-pacjent-w-centrum-zmian | 02, 08, fraza X06 | kierunek |
+| 2026-12-14 | AI: wyrok SO Warszawa XXII GW 724/25 (sklonowany głos w reklamie); DU 2026/1003 daty potwierdzone; rozp. 2026/2487 | 13.11.2026 | czasopismo.legeartis.org [WTÓRNE]; api.sejm.gov.pl/eli/acts/DU/2026/1003 | 03, prawo-ai, fraza X07 | wyrok do potwierdzenia |
+| 2026-12-14 | Raport tygodniowy | — | monitoring/tygodniowy/2026-12-14.md | — | — |

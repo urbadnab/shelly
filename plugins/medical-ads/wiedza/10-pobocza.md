@@ -1,6 +1,6 @@
 # Sprawy poboczne: podatki, konsument, dostępność, małoletni, e-zdrowie, NFZ
 
-Stan na: 2026-12-12
+Stan na: 2026-12-14
 
 Plik utworzony w tygodniowej aktualizacji z 12.12.2026 (zadanie `tygodniowy-research-prawa`). Odczyty [PIERWOTNE] z 12.12.2026, z adresów `https://api.sejm.gov.pl/eli/acts/DU/<rok>/<poz>/text.pdf` (dalej „DU rok/poz”). Daty wejścia w życie wyliczone z przepisów końcowych oznaczono „wyliczone”.
 
@@ -109,3 +109,17 @@ Plik utworzony w tygodniowej aktualizacji z 12.12.2026 (zadanie `tygodniowy-rese
 ## Źródła i pobrane pliki
 
 Akty odczytane 12.12.2026 przez API Sejmu (text.pdf): DU 2024/731; DU 2025/1537, 1871; DU 2026/110, 187, 421, 859, 972, 1143, 1244, 1263, 1270, 1353, 1446, 1509, 1573, 1607, 1618. Źródła wtórne wymienione w sekcji 4. Plików nie pobierano do repozytorium.
+
+### Dopisek 2026-12-14 (tygodniowa aktualizacja)
+
+Odczyty 14.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
+
+- **KSeF — odroczenie kar (korekta zapisu „odroczenie [DO POTWIERDZENIA]”):** ustawa z 6.11.2026 (druk 3245) zmienia art. 23 ustawy z 16.06.2023: przepisy o karach (art. 106ni ust. 1–3 i 5–7) od **1.01.2028**; przedłuża też art. 145e do 30.06.2030; sama ustawa w życie 31.12.2026. Senat bez poprawek 26.11.2026, u Prezydenta od 27.11.2026 (termin podpisu wyliczony ok. 18.12.2026); na 14.12.2026 nieogłoszona [P https://api.sejm.gov.pl/sejm/term10/processes/3245 ; tekst https://api.sejm.gov.pl/sejm/term10/processes/3245/attachment/3245_u3.pdf]. Obowiązek KSeF od 1.01.2027 dla najmniejszych bez zmian.
+- **KSeF a pacjent:** „Faktury konsumenckie nie są objęte obowiązkowym KSeF” [P https://ksef.podatki.gov.pl/jdg-i-msp/ ; https://ksef.podatki.gov.pl/od-kiedy-trzeba-wystawiac-faktury-w-ksef/]. Faktura dla pacjenta (osoba fizyczna bez działalności) może być poza KSeF; KSeF dotyczy faktur B2B (medycyna pracy, pakiety firmowe).
+- **Kasy rejestrujące (DU 2026/1659, w życie 1.01.2027):** usunięto wystawianie faktur kasą; nowy § 20a — e-paragon za zgodą nabywcy [P https://api.sejm.gov.pl/eli/acts/DU/2026/1659/text.pdf]. DU 2026/1509 nie zawiera przepisów o KSeF.
+- **UOKiK (prawo konsumenckie):** Netia 10.12.2026 (cena z rabatem warunkowym bez ceny bazowej) i Google 9.12.2026 (podwyżka subskrypcji wymaga opt-in) — zob. 01, dopisek 2026-12-14. Dotyczy abonamentów i pakietów medycznych z odnawianiem. Frazy U04, U05.
+- **Ogólne warunki umów NFZ (DU 2026/1615, w życie 5.12.2026):** nowa kategoria „powiatowe centra zdrowia”, „ryczałt dostępności terytorialnej”, w § 3c pkt 2 termin 31.12.2026 zmieniony na 31.12.2027 [P https://api.sejm.gov.pl/eli/acts/DU/2026/1615/text.pdf]. Bez bezpośredniego wpływu na komunikację.
+- **e-DiLO i chirurgia od 1.01.2027:** zob. 06, dopisek 2026-12-14.
+- **CeR:** 3.12.2026 przywrócono obsługę wizyt na szczepienia COVID-19 w centralnej e-rejestracji (Gabinet.gov.pl) [P https://www.gov.pl/web/zdrowie/wiadomosci].
+- **Bez zmian:** VAT medyczny i bony (brak nowych aktów i objaśnień MF po 10.12), dostępność (brak nowelizacji DU 2024/731, stanowiska o e-rejestracji brak), małoletni (brak nowych aktów).
+- **Terminy (uzupełnienie tabeli):** ok. 18.12.2026 — termin podpisu ustawy KSeF (wyliczony); 1.01.2027 — DU 2026/1659 (e-paragon); 1.01.2028 — kary KSeF (po ogłoszeniu ustawy z 6.11.2026).

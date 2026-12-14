@@ -1,6 +1,6 @@
 # Oficjalne źródła merytoryczne do sprawdzania treści medycznych
 
-Stan na: 2026-12-12
+Stan na: 2026-12-14
 
 Legenda: [PIERWOTNE] = odczytane w oficjalnym źródle; [WTÓRNE] = opracowanie lub portal; [DO POTWIERDZENIA] = niezweryfikowane, nie publikować bez sprawdzenia. Data dostępu do wszystkich URL: 2026-12-06.
 
@@ -189,3 +189,17 @@ Pozostałe:
 - N2: https://www.nfz-krakow.pl/dla-mediow/informacje-prasowe/skontroluj-jelito-grube-bezplatnie-bez-skierowania-bez-limitow-zrob-kolonoskopie-i-badanie-fit-oc,239.html (2026)
 - https://pacjent.gov.pl/program-moje-zdrowie
 - https://www.who.int/campaigns
+
+### Dopisek 2026-12-14 (tygodniowa aktualizacja)
+
+Odczyty 14.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
+
+- **HPV — obowiązek (korekta statusu z [WTÓRNE] na [P]):** MZ „podtrzymuje postulat” obowiązku, trwają prace nad e-Kartą szczepień; „na tym etapie nie można wskazać wiążącego terminu” [P odpowiedź MZ z 9.12.2026 na interpelację 20910 https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTE2NK6S/i20910-o1.pdf]. MZ nie używa słowa „odłożony”. Projekt (MZ 1820) obejmuje dziewczęta i chłopców od ukończenia 9. do ukończenia 15. r.ż. [P odpowiedź z 10.10.2026, interpelacja 19944 https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTDYTK53/i19944-o1.pdf]. Zapis „rocznik 2018” nie ma potwierdzenia pierwotnego [?] — nie podawać jako faktu.
+- **Test HPV HR i mammografia bez skierowania** (25–64 i 45–74), rezerwacja przez centralną e-rejestrację, placówki podłączone do CeR od 1.07.2026 [P https://www.nfz.gov.pl/aktualnosci/aktualnosci-centrali/centralna-e-rejestracja-na-mammografie-test-hpv-hr-i-pierwsza-wizyte-u-kardiologa,8969.html]. Oznaczenie [DO POTWIERDZENIA] przy skierowaniu na HPV w tabeli A — zamknięte.
+- **Rak szyjki macicy:** od 1.08.2026 wyłącznie schemat z testem HPV HR (DU 2026 poz. 754), zarządzenie NFZ 79/2026/DSOZ z 24.07.2026 [P odpowiedź MZ, interpelacja 20114 https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTDZAK64/i20114-o1.pdf]. Fraza H03 („darmowa cytologia w programie”).
+- **e-DiLO od 1.01.2027:** NFZ finansuje planowe leczenie nowotworów litych u dorosłych tylko z kartą DiLO/e-DiLO i w placówkach SOLO Krajowej Sieci Onkologicznej; hematoonkologia na karcie papierowej [P https://www.nfz.gov.pl/aktualnosci/aktualnosci-centrali/komunikat-dla-swiadczeniodawcow-edilo,9070.html, 7.12.2026]. Wpływ: reklamy „leczenia onkologicznego na NFZ”.
+- **Chirurgia od 1.01.2027:** wybrane zabiegi finansowane na oddziałach danej specjalności; dotychczasowe skierowania honorowane przy tym samym celu leczenia [P https://www.nfz.gov.pl/aktualnosci/aktualnosci-centrali/zmiany-w-chirurgii-od-2027-roku-pacjenci-nie-musza-miec-nowych-skierowan,9072.html, 8.12.2026; komunikat bez podstawy prawnej]. Nie pisać „potrzebne nowe skierowanie”.
+- **FIT:** MZ „analizujemy, pracujemy nad tym” (komisja zdrowia 2.09.2026) [P https://api.sejm.gov.pl/sejm/term10/committees/ZDR/sittings/159/html]; program NFZ nadal kolonoskopia 50–65 lat (40–49 przy obciążeniu rodzinnym) [P https://www.nfz.gov.pl/dla-pacjenta/programy-profilaktyczne/program-badan-przesiewowych-raka-jelita-grubego]. Brak aktu.
+- **Kalendarz (korekty):** Światowy Dzień Nerek 2027 = **11.03.2027** [P https://www.worldkidneyday.org/2027-campaign/] (data z 12.12 potwierdzona, zdjąć „?”). Dzień Otyłości 4.03 — źródło zastąpić https://www.worldobesity.org/what-we-do/world-obesity-day [P]. Nowe: Międzynarodowy Dzień Epilepsji 8.02.2027 [P https://www.internationalepilepsyday.org/]; Dzień Walki z Nowotworami Dziecięcymi 15.02 [P https://www.internationalchildhoodcancerday.org/]; Światowy Tydzień Jaskry 7–13.03.2027 [P https://www.worldglaucomaweek.org/]; Światowy Dzień Słuchu 3.03.2027, hasło „Hearing loss doesn't wait. Neither should you” [P https://www.who.int/campaigns/world-hearing-day]; Światowy Dzień Walki z Rakiem 4.02, hasło „United by Unique” (2025–2027) [P https://www.worldcancerday.org/about].
+- **GUS (sekcja F, korekta statusu na [P]):** trwanie życia 2025: M 75,37, K 82,48 [P https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5470/2/20/1/trwanie_zycia_w_2025_roku.pdf]; lata życia w zdrowiu 2025: M 62,04, K 65,18 [P https://stat.gov.pl/obszary-tematyczne/ludnosc/trwanie-zycia/trwanie-zycia-w-zdrowiu-w-2025-r-,5,6.html].
+- **Bez zmian:** PSO 2027 bez korekt [P https://www.gov.pl/web/gis/program-szczepien-ochronnych-na-2027-rok]; zalecenia PTD 2027 jeszcze nieopublikowane [P https://ptdiab.pl/zalecenia-ptd]; zarządzenia NFZ po 10.12.2026 bez zmian w programach (ostatnie 113/2026/DSOZ z 9.12.2026, Portal NFZ).

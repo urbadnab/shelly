@@ -1,6 +1,6 @@
 # Liderzy marketingu medycznego i ich metody
 
-Stan na: 2026-12-12
+Stan na: 2026-12-14
 
 Oznaczenia statusu: [PIERWOTNE], [WTÓRNE], [DO POTWIERDZENIA]. „Wtórne (wynik wyszukiwarki)” = znam tylko streszczenie z wyszukiwarki, strony nie otwierałem.
 
@@ -266,3 +266,12 @@ Adresy i daty dostępu (2026-12-06) są przy punktach. Do `../pdf-urzedowe/` nie
 | Kodeks wykroczeń, t.j. 2026/1372 | https://api.sejm.gov.pl/eli/acts/DU/2026/1372/text.pdf |
 | Ustawa o wyrobach medycznych, t.j. 2024/1620 | https://api.sejm.gov.pl/eli/acts/DU/2024/1620/text.pdf |
 | Kodeks Etyki Lekarskiej | https://nil.org.pl/uploaded_files/art_1716532029_kel-2024.pdf |
+
+### Dopisek 2026-12-14 (tygodniowa aktualizacja)
+
+Odczyty 14.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
+
+- **Reklamy w AI Overviews (doprecyzowanie zapisu „reklamom w trybie AI w PL brak terminu”):** wewnątrz AI Overviews i trybu AI — tylko anglojęzyczne rynki, Polski brak; nad i pod AI Overviews — działają [P https://support.google.com/google-ads/answer/18826097?hl=en-GB]. Spadek CTR przy zapytaniach z AI Overview tłumaczyć tym kontekstem.
+- **ChatGPT Health:** nadal tylko USA (strona „Updated: 2 days ago”, bez opisu zmian) [P https://help.openai.com/en/articles/20001036-what-is-chatgpt-health]. Dopisek z 12.12 aktualny.
+- **Raport PMR o rynku prywatnej opieki zdrowotnej 2026:** wzrost ok. 10% r/r w 2025 r. [W https://xyz.pl/?p=241221, 22.08.2026]; oryginału nie znaleziono — tylko kontekst, nie benchmark.
+- Brak nowości z ostatnich tygodni u liderów (ZnanyLekarz, Lux Med, Medicover, Enel-Med) [W wyszukiwarka, 14.12.2026].

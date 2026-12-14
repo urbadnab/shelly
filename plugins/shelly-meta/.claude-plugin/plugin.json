@@ -1,6 +1,6 @@
 {
   "name": "shelly-meta",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Shelly Meta: kontrola reklam i treści pod zasady Meta (Facebook, Instagram) dla zdrowia, medycyny estetycznej, ginekologii i suplementów, przed uruchomieniem kampanii. Prognoza odrzucenia, lista poprawek, lista kontrolna konta i pól DSA.",
   "author": { "name": "Fabian" },
   "keywords": ["meta ads", "facebook", "instagram", "reklama zdrowotna", "personal attributes", "health and wellness"]

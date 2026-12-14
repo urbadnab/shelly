@@ -1,6 +1,6 @@
 # Medycyna estetyczna i stomatologia w Polsce: co wolno w marketingu
 
-Stan na: 2026-12-12
+Stan na: 2026-12-14
 
 Statusy: [PIERWOTNE] odczytane w oficjalnym źródle (numery S w sekcji źródeł; data odczytu 2026-12-06), [WTÓRNE] opracowanie lub streszczenie, [DO POTWIERDZENIA]. Oceny ryzyka oznaczone „ocena” to wnioski autora, nie przepisy.
 
@@ -215,3 +215,16 @@ Wszystkie odczytane 2026-12-06. ELI = https://api.sejm.gov.pl/eli/acts/DU/<rok>/
 | 02-nil-kodeks-etyki-lekarskiej-2024.pdf | S3 | 2026-12-06 | KEL |
 | 02-mz-rozp-reklama-wyrobow.pdf | S11 | 2026-12-06 | wymogi reklamy wyrobów |
 | 02-mz-rozp-umiejetnosci-zawodowe.pdf | S14 | 2026-12-06 | umiejętność 028 |
+
+### Dopisek 2026-12-14 (tygodniowa aktualizacja)
+
+Odczyty 14.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
+
+- **Kierunki Polityki Lekowej 2027–2032 (MZ, opubl. 9.12.2026):** dokument strategiczny, nie prawo. Zapowiedzi dla suplementów i reklamy OTC/wyrobów jak w 08 (dopisek 2026-12-14) [P]. Reguła A01 (rekomendacja medyka przy suplementach) bez zmiany poziomu; fraza D02 (suplement dla dzieci) jako D.
+- **UD387 (ustawa o zawodzie pielęgniarki i położnej):** 4.12.2026 w RCL dodano raporty z uzgodnień i konsultacji; MZ nie uwzględniło uwagi NRL do art. 4 ust. 1 pkt 6 (ustawowy zakres samodzielnych świadczeń, spory z „branżą beauty”) — wykaz czynności ma określić akt wykonawczy; RM projektu nie przyjęła [P https://legislacja.rcl.gov.pl/projekt/12410308]. W raportach brak odniesień do zabiegów estetycznych. Reguła P01 bez zmian.
+- **UD384:** bez zmian (status „otwarty”, ostatnia modyfikacja 8.06.2026) [P https://legislacja.rcl.gov.pl/projekt/12411050].
+- **Rozporządzenie z art. 51 ust. 3 u.w.m.:** brak w wykazie prac legislacyjnych MZ (stan 9.12.2026) [P https://www.gov.pl/web/zdrowie/wykaz-prac-legislacyjnych].
+- **EUDAMED (uzupełnienie):** wg komunikatu Prezesa URPL z 25.05.2026 producenci mieli do 27.11.2026 zarejestrować w EUDAMED wyroby wprowadzone przed 28.05.2026 i nadal w obrocie; importer od 28.05.2026 sprawdza rejestrację i dodaje swoje dane [P https://www.gov.pl/web/urpl/komunikat-prezesa-urzedu-rejestracji-produktow-leczniczych-wyrobow-medycznych-i-produktow-biobojczych-z-dnia-25-maja-2026-r-w-sprawie-uruchomienia-bazy-eudamed]. Weryfikacja SRN/UDI przed reklamą obejmuje więc od 28.11.2026 także wyroby „starsze”. Rejestracja w EUDAMED to obowiązek podmiotu, nie zatwierdzenie przez urząd (fraza A10).
+- **Komunikat MZ o procedurach medycyny estetyczno-naprawczej:** pismo z 23.01.2026 (znak RKLU.81223.2.2026.BB), opublikowane na gov.pl 30.01.2026 — obie daty poprawne [P https://www.gov.pl/web/zdrowie/komunikat-w-sprawie-wykonywania-procedur-medycyny-estetyczno-naprawczej ; PDF https://www.gov.pl/attachment/34bfee64-34e1-4f17-88c1-92498dd1354c]. Wcześniejsze oznaczenie [DO POTWIERDZENIA] daty można uznać za zamknięte.
+- **GIF/URPL/GIS 10–14.12.2026:** brak wytycznych GIF do art. 94a PF, brak decyzji wobec reklam klinik; URPL: notatka bezpieczeństwa dla oprogramowania stomatologicznego exocad exoplan (1.12.2026) [P https://www.gov.pl/web/urpl/komunikaty-dot-wyrobow-medycznych]. Dz.Urz. MZ: ostatnia poz. 85/2026 (11.12.2026, standardy akredytacyjne), bez znaczenia dla reklamy.
+- **Reklama leków B2B:** DU 2026/910 (§ 12 ust. 4a, QR/Data Matrix) — zob. 01, dopisek 2026-12-14.
