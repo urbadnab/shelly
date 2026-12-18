@@ -10,6 +10,16 @@ Wykonuje zadanie zaplanowane `tygodniowy-research-prawa`. Ten plik jest instrukc
 5. **Granice.** Nie edytujesz plików w repozytoriach projektów klientów poza opisanymi w kroku 8 plikami lokalnymi, nie commitujesz i nie pushujesz w tych repozytoriach, nie logujesz się na żadne konta, nie wydajesz pieniędzy, nie uruchamiasz kampanii.
 6. **Bezpieczeństwo wdrożenia.** Przed pushem wszystkie wtyczki muszą przejść `claude plugin validate`. Gdy walidacja nie przejdzie albo nie da się jej uruchomić, nie pushuj; opisz problem w podsumowaniu.
 
+## Tryb chmurowy (zadanie `tygodniowy-research-prawa` w chmurze Claude, poniedziałek 7:00)
+Gdy przebieg odbywa się w chmurze (świeży klon repozytorium w izolowanym środowisku, bez dostępu do komputera właściciela), stosuj te różnice:
+- **Krok 1:** repozytorium jest już sklonowane (katalog roboczy); `git pull` niepotrzebny. Wszystkie ścieżki `~/Shelly/...` czytaj jako ścieżki względem korzenia klonu.
+- **Narzędzia:** sprawdź `command -v python3 curl pdftotext claude`. Brak `pdftotext`: spróbuj `pip install pypdf` i wyciągnij tekst z PDF w Pythonie albo użyj WebFetch (oznacz to w raporcie). Brak `claude`: walidację zastąp kontrolą w Pythonie: każdy `plugin.json` i `marketplace.json` parsuje się jako JSON, nagłówki YAML w `agents/*.md` i `commands/*.md` zaczynają się od `---`, mają `name` lub `description` i zamykają `---`, a `python3 tools/sync.py --check` daje 0. Opisz użytą metodę w podsumowaniu.
+- **Pobieranie źródeł (krok 2b):** jeśli środowisko blokuje sieć do któregoś serwera, wpisz to do „czego nie udało się ustalić”; nie obchodź blokad. Stan `monitoring/stan-zrodel.json` jest w repozytorium, więc commituj go po `--zapisz`.
+- **Krok 7, push:** `git push origin main`. Jeśli push na `main` zostanie odrzucony przez uprawnienia, wypchnij na gałąź `tygodniowy-RRRR-MM-DD` i napisz w podsumowaniu wyraźnie: „PUSH NA MAIN ZABLOKOWANY, zmiany czekają na gałęzi …” (właściciel scali je jednym kliknięciem). Nie zmieniaj ustawień repozytorium ani uprawnień.
+- **Krok 7, po pushu:** nie wywołuj `claude plugin update` (to dotyczy instalacji na komputerze właściciela).
+- **Krok 8 (alerty dla projektów): pomiń.** W chmurze nie ma projektów właściciela. Zamiast tego dopisz w raporcie tygodniowym sekcję „Alerty dla projektów” z listą zmian i tym, które typy materiałów mogą być dotknięte (laser, estetyka, Meta, AI, dane, apteki, suplementy); właściciel zobaczy ją przy najbliższym użyciu wtyczki.
+- **Krok 9:** podsumowanie jest ostatnią wiadomością sesji (widoczne w historii zadania w claude.ai/code/routines).
+
 ## Krok 1. Punkt wyjścia
 - `cd ~/Shelly && git status --short` (czysto? jeśli są cudze zmiany niezacommitowane, nie nadpisuj ich: zapisz je w podsumowaniu i pracuj tylko na własnych plikach) oraz `git pull --ff-only`.
 - Przeczytaj `plugins/medical-ads/monitoring/dziennik.md` (data ostatniego wpisu = OD), `monitoring/zrodla.md`, `wiedza/00-indeks.md` oraz sekcje „Zmiany w toku i terminy” w `wiedza/01` do `wiedza/09`.
