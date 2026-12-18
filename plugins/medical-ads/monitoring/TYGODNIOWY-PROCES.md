@@ -17,6 +17,10 @@ Wykonuje zadanie zaplanowane `tygodniowy-research-prawa`. Ten plik jest instrukc
 ## Krok 2. Nowe akty prawne
 `python3 plugins/medical-ads/scripts/monitor.py --od <OD>`. Dla każdego aktu, który dotyczy zdrowia, leków, wyrobów, reklamy, danych, AI, konsumentów, zawodów medycznych: odczytaj pełny tekst (`https://api.sejm.gov.pl/eli/acts/DU/<rok>/<poz>/text.pdf` + `pdftotext -layout`) i sprawdź, czy zmienia reklamę, informację, dane, kary, zawody lub programy.
 
+## Krok 2b. Źródła z rejestru (OIL, NIL, urzędy i inne)
+`python3 plugins/medical-ads/scripts/pobierz_zrodla.py --zapisz` (pobiera nowe pozycje ze źródeł z `monitoring/zrodla-rejestr.json`: NIL, OIL Warszawa, MZ, GIF, GIS, NFZ, UODO, KE i inne; sprawdza robots.txt, nie loguje się). Zapisz wynik do zmiennej roboczej i przekaż każdemu agentowi z kroku 3 te pozycje, które dotyczą jego obszaru, jako **punkt wyjścia do czytania źródła pierwotnego** (nowe stanowisko NRL, komunikat MZ, decyzja UODO itd.). Pozycje z poziomów A i B czytaj w całości; F tylko jako wskazówkę tematu. Źródła oznaczone `reczne` w rejestrze agent sprawdza wyszukiwaniem ograniczonym do domeny (np. `site:gov.pl/web/urpl reklama`). Błędy pobierania (HTTP, robots) wpisz do raportu jako „czego nie udało się ustalić”; nigdy nie obchodź blokad. Jeśli adres źródła przestał działać, popraw rejestr i `python3 plugins/medical-ads/scripts/rejestr_do_md.py`.
+Zasady oceny źródeł i rekomendacji: `wiedza/10-zrodla-wiarygodne.md`.
+
 ## Krok 3. Research równoległy (agenci)
 Uruchom równolegle agentów badawczych (typ `general-purpose`; każdy dostaje kompletne polecenie, stan wiedzy z odpowiedniego pliku, datę OD, regułę nr 1 i zakaz przeglądarki oraz logowania). Obszary:
 1. **Prawo reklamy medycznej PL:** nowelizacje i projekty (RCL, Sejm, MZ), uchwały i komunikaty NIL i NRL, orzecznictwo (sądy lekarskie, administracyjne, powszechne), decyzje UOKiK, RPP, wojewodów, nowe komentarze do art. 71 KEL. Plik: `wiedza/01`, `wiedza/08`.

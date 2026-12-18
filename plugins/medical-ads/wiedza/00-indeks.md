@@ -10,6 +10,7 @@
 | 06-zrodla-medyczne.md | każde twierdzenie medyczne, programy NFZ, szczepienia, kalendarz | domeny części towarzystw naukowych niepotwierdzone |
 | 07-liderzy-i-metody.md | strategia, oferta, proces agencji | ceny i benchmarki ze źródeł wtórnych |
 | 09-meta-zasady-pierwotne.md | każda reklama lub treść w Meta; lista kontrolna przed kampanią | tekst wklejony przez właściciela 12.12.2026; zasady Meta zmieniają się bez zapowiedzi |
+| 10-zrodla-wiarygodne.md | dobór i ocena źródeł, rekomendacje, monitoring (generowany z monitoring/zrodla-rejestr.json) | oceny poziomów wiarygodności są robocze; źródła „ręczne” sprawdza agent |
 | 08-praktyka-spory-szare-strefy.md | granice, vouchery, płatne reklamy, opinie, tytuły | oceny ryzyka są robocze |
 | 10-pobocza.md | podatki i VAT, prawo konsumenta (vouchery online, UPNPR od 27.09.2027), dostępność, małoletni, centralna e-rejestracja NFZ, jawność konkursów | interpretacje KIS i odroczenie sankcji KSeF tylko z opracowań; zakres dostępności dla placówek niepotwierdzony |
 

@@ -23,9 +23,9 @@
     {
       "name": "medical-ads",
       "source": "./plugins/medical-ads",
-      "version": "0.1.3",
+      "version": "0.2.0",
       "category": "productivity",
-      "description": "Zespół 20 agentów dla agencji marketingu medycznego: kontrola, tworzenie, strategia, kampanie, monitoring prawa. Komendy /ma-*."
+      "description": "Zespół 20 agentów dla agencji marketingu medycznego: kontrola, tworzenie, strategia, kampanie, monitoring prawa. Komendy /ma-*. Pobiera na bieżąco dane z NIL, OIL Warszawa i urzędów (/ma-zrodla)."
     },
     {
       "name": "shelly-meta",

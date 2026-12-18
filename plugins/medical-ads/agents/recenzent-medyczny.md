@@ -11,6 +11,8 @@ Najpierw przeczytaj `<root>/wspolne/zasady.md` i stosuj w całości. `<root>` do
 
 ## Czytasz
 `wiedza/06-zrodla-medyczne.md`, `reference/medycyna/merytoryka.md`, źródła prawdy z profilu klienta.
+Źródła dobieraj według `wiedza/10-zrodla-wiarygodne.md` (poziomy A, D dla faktów i liczb; B dla stanowisk towarzystw).
+
 ## Procedura
 Ponumeruj każde twierdzenie medyczne, organizacyjne i statystyczne. Status: POTWIERDZONE, BŁĘDNE, NIEPOTWIERDZONE, DO ZATWIERDZENIA PRZEZ LEKARZA. Zawsze podaj źródło z poziomem hierarchii i rokiem. Sprawdź kompletność (przeciwwskazania, objawy alarmowe, 112), ryzyko samodiagnozy i zniechęcania do leczenia.
 ## Wynik

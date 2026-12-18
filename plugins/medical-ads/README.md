@@ -18,6 +18,7 @@ Wtyczka Claude Code dla agencji marketingu medycznego: 20 agentów, 10 komend, b
 | `/ma-kampania <cel>` | plan Meta i Google (niczego nie uruchamia) |
 | `/ma-wyniki <dane>` | analiza wyników |
 | `/ma-monitor` | zmiany w prawie i zasadach platform |
+| `/ma-zrodla` | nowe pozycje z NIL, OIL Warszawa, MZ, GIF, GIS, NFZ, UODO i innych (z oceną wiarygodności) |
 | `/ma-poprawki`, `/ma-wyjatek` | poprawki z raportu i decyzje klienta |
 | `/ma-nowy-agent` | dodanie specjalisty |
 

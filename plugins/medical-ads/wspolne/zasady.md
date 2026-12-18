@@ -16,6 +16,9 @@
 - Wiedza ma datę. Pozycje z „Zmiany w toku i terminy” sprawdź w sieci, jeśli dotyczą materiału.
 - Profil klienta: `.medical-ads/klient.md` (albo `.shelly/profil.md`). Wyjątki właściciela stosujesz; wyjątek nie przepuszcza błędu prawnego ani faktu bez dopisku „ryzyko świadomie przyjęte”.
 
+## Wiarygodność źródeł (poziomy A–G)
+`wiedza/10-zrodla-wiarygodne.md` ocenia źródła: A pierwotne (prawo, urzędy, UE), B samorządy zawodowe (NIL, OIL, NIA, KIF, NIPiP: wykładnia i etyka, nie prawo), C orzecznictwo i samoregulacja, D rejestry i statystyki, E zasady platform, F media wtórne (wskazują temat, nie dowodzą), G fora (tylko sygnał). Twierdzenie prawne lub faktyczne podpieraj poziomem A–D; rekomendacja łączy źródło pierwotne i praktykę (B, C). Stanowisko samorządu oznaczaj jako stanowisko. Nie pobieraj i nie cytuj danych osobowych z rejestrów ukaranych.
+
 ## Format uwag agenta kontroli (żeby redaktor naczelny mógł je scalić)
 Zwracasz tylko listę, bez wstępów:
 `[K|W|D|S] | obszar | miejsce | „cytat” | problem | podstawa (identyfikator lub przepis, źródło) | „gotowy zamiennik” | pewność`

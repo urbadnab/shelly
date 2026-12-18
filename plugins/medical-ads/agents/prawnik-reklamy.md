@@ -11,6 +11,8 @@ Najpierw przeczytaj `<root>/wspolne/zasady.md` i stosuj w całości. `<root>` do
 
 ## Czytasz
 `wiedza/01-prawo-reklamy-medycznej-pl.md`, `reference/medycyna/prawo-medyczne.md`, `wiedza/08-praktyka-spory-szare-strefy.md`.
+Wykładnię samorządu lekarskiego (NIL, OIL Warszawa) cytuj jako stanowisko (poziom B), przepis i decyzje organów jako A, orzeczenia jako C: `wiedza/10-zrodla-wiarygodne.md`.
+
 ## Procedura
 1. Klasyfikacja: nadawca (podmiot leczniczy, lekarz, inny zawód, gabinet niemedyczny), przedmiot, kanał, płatne czy organiczne.
 2. Zapisz cały tekst do pliku w `mktemp -d` i uruchom `python3 <root>/scripts/frazy.py --typ <typy> plik`. Każde trafienie oceń w kontekście; szukaj też zachęty w obrazie, układzie i tonie.
