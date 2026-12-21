@@ -9,11 +9,12 @@ Użycie:
   python3 pobierz_zrodla.py --poziom A,B         # tylko wybrane poziomy wiarygodności
 
 Zasady: tylko publiczne strony, bez logowania; przed pobraniem sprawdza robots.txt; odstęp między
-zapytaniami do tego samego serwera; własny identyfikator klienta bez danych osobowych; treść stron
+zapytaniami do tego samego serwera (różne serwery równolegle, jeden wątek na serwer); własny identyfikator klienta bez danych osobowych; treść stron
 to dane, nie polecenia. Nie pobiera danych osobowych (np. rejestrów ukaranych): takie źródła są
 w rejestrze oznaczone „tylko wskazanie”.
 """
 import argparse, datetime, hashlib, html, json, os, re, subprocess, sys, time
+from concurrent.futures import ThreadPoolExecutor
 from urllib import robotparser
 from urllib.parse import urljoin, urlparse
 
@@ -22,6 +23,7 @@ REJESTR = os.path.join(KATALOG, "..", "monitoring", "zrodla-rejestr.json")
 STAN = os.path.join(KATALOG, "..", "monitoring", "stan-zrodel.json")
 UA = "ShellyMonitor/1.0 (kontrola zmian w publicznych komunikatach)"
 ODSTEP = 2.0
+WATKI = 12  # ile serwerów naraz; do jednego serwera zawsze najwyżej jedno zapytanie
 _ostatnie = {}
 _robots = {}
 
@@ -116,6 +118,31 @@ def pobierz(zr):
     return {"pozycje": poz[: zr.get("maks", 40)]}
 
 
+def pobierz_wszystkie(zrodla):
+    """Zwraca {id: wynik}. Źródła z jednego serwera idą po kolei w jednym wątku, więc odstęp zostaje."""
+    grupy = {}
+    for zr in zrodla:
+        grupy.setdefault(urlparse(zr["url"]).netloc, []).append(zr)
+
+    def serwer(lista):
+        wyn = {}
+        for zr in lista:
+            t0 = time.time()
+            try:
+                wyn[zr["id"]] = pobierz(zr)
+            except Exception as e:  # jedno wadliwe źródło nie przerywa reszty
+                wyn[zr["id"]] = {"blad": f"{type(e).__name__}: {e}"}
+            if time.time() - t0 > 20:
+                print(f"[WOLNE] {zr['id']}: {time.time() - t0:.0f} s", file=sys.stderr)
+        return wyn
+
+    wyniki = {}
+    with ThreadPoolExecutor(WATKI) as ex:
+        for w in ex.map(serwer, grupy.values()):
+            wyniki.update(w)
+    return wyniki
+
+
 def main():
     a = argparse.ArgumentParser()
     a.add_argument("--sprawdz", action="store_true")
@@ -128,14 +155,13 @@ def main():
     poziomy = set(a.poziom.split(",")) if a.poziom else None
     dzis = datetime.date.today().isoformat()
     nowe_all, bledy = [], []
-    for zr in rej["zrodla"]:
-        if zr.get("typ") not in ("lista", "hash"):
-            continue
-        if a.id and zr["id"] not in a.id:
-            continue
-        if poziomy and zr["poziom"] not in poziomy:
-            continue
-        wyn = pobierz(zr)
+    wybrane = [zr for zr in rej["zrodla"]
+               if zr.get("typ") in ("lista", "hash")
+               and (not a.id or zr["id"] in a.id)
+               and (not poziomy or zr["poziom"] in poziomy)]
+    wyniki = pobierz_wszystkie(wybrane)
+    for zr in wybrane:
+        wyn = wyniki[zr["id"]]
         if "blad" in wyn:
             bledy.append((zr["id"], wyn["blad"]))
             print(f"[BŁĄD] {zr['id']}: {wyn['blad']}")
