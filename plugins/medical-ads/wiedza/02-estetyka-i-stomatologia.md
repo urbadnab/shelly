@@ -1,6 +1,6 @@
 # Medycyna estetyczna i stomatologia w Polsce: co wolno w marketingu
 
-Stan na: 2026-12-14
+Stan na: 2026-12-21
 
 Statusy: [PIERWOTNE] odczytane w oficjalnym źródle (numery S w sekcji źródeł; data odczytu 2026-12-06), [WTÓRNE] opracowanie lub streszczenie, [DO POTWIERDZENIA]. Oceny ryzyka oznaczone „ocena” to wnioski autora, nie przepisy.
 
@@ -228,3 +228,15 @@ Odczyty 14.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = w
 - **Komunikat MZ o procedurach medycyny estetyczno-naprawczej:** pismo z 23.01.2026 (znak RKLU.81223.2.2026.BB), opublikowane na gov.pl 30.01.2026 — obie daty poprawne [P https://www.gov.pl/web/zdrowie/komunikat-w-sprawie-wykonywania-procedur-medycyny-estetyczno-naprawczej ; PDF https://www.gov.pl/attachment/34bfee64-34e1-4f17-88c1-92498dd1354c]. Wcześniejsze oznaczenie [DO POTWIERDZENIA] daty można uznać za zamknięte.
 - **GIF/URPL/GIS 10–14.12.2026:** brak wytycznych GIF do art. 94a PF, brak decyzji wobec reklam klinik; URPL: notatka bezpieczeństwa dla oprogramowania stomatologicznego exocad exoplan (1.12.2026) [P https://www.gov.pl/web/urpl/komunikaty-dot-wyrobow-medycznych]. Dz.Urz. MZ: ostatnia poz. 85/2026 (11.12.2026, standardy akredytacyjne), bez znaczenia dla reklamy.
 - **Reklama leków B2B:** DU 2026/910 (§ 12 ust. 4a, QR/Data Matrix) — zob. 01, dopisek 2026-12-14.
+
+### Dopisek 2026-12-21 (tygodniowa aktualizacja)
+
+Odczyty 21.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
+
+- **Osocze i fibryna bogatopłytkowa (PRP/PRF, 84.5021) jako świadczenie gwarantowane od 2.01.2027** [P DU 2026/962 AOS https://api.sejm.gov.pl/eli/acts/DU/2026/962/text.pdf ; DU 2026/960 szpital https://api.sejm.gov.pl/eli/acts/DU/2026/960/text.pdf]. Zamknięta lista 9 grup: zwyrodnienie kolana (M17); uraz ścięgien stożka rotatorów (S46.0); zapalenie powięzi stopy (M77.5); martwica kości szczęki i żuchwy po lekach (M87.1 z K10.x); choroba zwyrodnieniowa stawu skroniowo-żuchwowego (K07.6); wspomagająco przy przeszczepach skóry (Z94.5, T86.8); rany przewlekłe w owrzodzeniu żylnym (I83.0, I83.2); w stopie cukrzycowej (E10.5–E14.5 z L97); w oparzeniach (T20–T32, T75.4, T95). **Brak wskazań estetycznych** (odmładzanie, zmarszczki, łysienie, blizny potrądzikowe).
+  Wniosek: „PRP na NFZ” lub „refundowane” przy zabiegu estetycznym wprowadza w błąd. O finansowaniu może informować tylko placówka z umową i dla tych wskazań. Google nadal nie pozwala promować PRP (zob. 05). Fraza Y01. Projekt zarządzenia NFZ dla AOS: uwagi do 28.12.2026 [P https://www.nfz.gov.pl/zarzadzenia-prezesa/projekty-zarzadzen/projekt-zarzadzenia-ambulatoryjna-opieka-specjalistyczna,7017.html].
+- **Zmiana MDR/IVDR, 2025/0404(COD), projekt:** PE przyjął stanowisko 16.12.2026 [P https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0404(COD)]. W tekstach KE i Rady zakaz wprowadzania w błąd z art. 7 obejmuje też wyroby używane przy usługach z art. 6 ust. 2 [P https://data.consilium.europa.eu/doc/document/ST-16416-2026-ADD-1/en/pdf]. Start trilogu 13.01.2027 [W https://www.pharmazeutische-zeitung.de/eu-parlament-stimmt-mit-grosser-mehrheit-fuer-mdr-reform-172781/]. Czy PE zachował zmianę art. 7: [?]. Dziś reguły bez zmian.
+- **Leki a otyłość:** w wykazie refundacyjnym na 1.01.2027 (załącznik do obwieszczenia MZ z 16.12.2026, poz. 89) nie ma Wegovy, Mounjaro, Saxendy, Mysimby ani kodu E66; semaglutyd (Ozempic) tylko w cukrzycy typu 2, a otyłość jest tam jednym z kryteriów [P https://www.gov.pl/attachment/a3ea51ca-6fe8-49ec-a8e3-4fdebc758200]. „Refundowane leki na odchudzanie” nie ma oparcia. Zakaz reklamy leków Rx bez zmian. Fraza Y02.
+- **Plan prac MZ (15.12.2026)** [P https://www.gov.pl/web/zdrowie/wykaz-prac-legislacyjnych]: MZ 1936 (umiejętności zawodowe lekarzy i dentystów, nowe umiejętności); MZ 1754 (stomatologia NFZ, „materiał do wypełnień ostatecznych”). Projekty.
+- **Suplementy, projekt UD247:** kary mają objąć prezentację, reklamę i promocję; limit z 30- do 100-krotności przeciętnego wynagrodzenia [P odpowiedź MZ z 22.05.2026 https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTDUHJK3/i16957-o1.pdf]; obecny etap [?].
+- **Bez zmian:** GIF (brak wytycznych i decyzji do art. 94a), URPL (reklama, toksyna, wypełniacze), GIS, katalog kosmetologów MRiT. UD384 i UD387 nieodczytane (RCL zwróciło stronę blokady); EUDAMED nie sprawdzano.

@@ -1,6 +1,6 @@
 # Praktyka, spory i szare strefy reklamy medycznej (PL)
 
-Stan na: 2026-12-14
+Stan na: 2026-12-21
 
 Statusy: [PIERWOTNE] = odczytane w oficjalnym źródle; [WTÓRNE] = opracowanie, portal, blog (część znana tylko ze streszczenia wyszukiwarki, co zaznaczono „skrót”); [DO POTWIERDZENIA]. Oceny ryzyka (niskie / średnie / wysokie / bardzo wysokie) to ocena autora tego opracowania, nie źródeł. Numery źródeł [Sx] na końcu pliku. Data dostępu do wszystkich: 2026-12-06.
 
@@ -262,3 +262,14 @@ Odczyty 14.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = w
 - **Lex szarlatan:** ustawa z 31.07.2026 (wg katalogu TK), Kp 3/26, rozprawy brak [P].
 - **Ceny z rabatem warunkowym (warunkowo dopuszczalne tylko poza przekazem podmiotu leczniczego objętym art. 14):** decyzja UOKiK wobec Netii z 10.12.2026 — cena musi być podana z ceną bazową, rodzajem, wysokością i warunkami zniżki [P, zob. 01].
 - **Kierunek legislacyjny (nie prawo):** „Kierunki Polityki Lekowej 2027–2032” (MZ, 9.12.2026) zapowiadają m.in. zakaz wizerunku medyków i sugerowania kwalifikacji medycznych w reklamie suplementów, zakaz reklamy suplementów do dzieci i młodzieży, kary administracyjne GIF za reklamę leków, ograniczenie reklamy OTC i wyrobów finansowanych publicznie [P https://www.gov.pl/web/zdrowie/nowe-kierunki-polityki-lekowej-na-lata-20272032-dostepnosc-lekow-bezpieczenstwo-leczenia-i-pacjent-w-centrum-zmian ; wersja skrócona https://www.gov.pl/attachment/f5681c73-ce03-4503-aa8e-d6778d50c883, s. 38–40]. Brak projektów i terminów; monitorować.
+
+### Dopisek 2026-12-21 (tygodniowa aktualizacja)
+
+Odczyty 21.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
+
+- **SN II ZK 91/25 (korekta dopisku 14.12):** według fragmentów z wyszukiwarki chodziło o obraźliwą odpowiedź na post z października 2022, nie o reklamę [W]. Prawdopodobnie sprawa niezwiązana z art. 71 KEL; treść i wynik [?] (sn.pl HTTP 403).
+- **„Tylko wspomagająco” nie chroni:** RPP, komunikat 17.12.2026 o suplementacji ziołowej w boreliozie [P, zob. 01]. Dotyczy świadczeń; przeniesienie na treści to wniosek.
+- **Lex szarlatan:** osobna kategoria „dezinformacja medyczna” (art. 67zn), nie obowiązuje [P, zob. 01].
+- **Pakiety i „drugi zabieg taniej”:** zarzuty UOKiK z 14.12.2026 (analogia, nie decyzja): cena pojedynczej usługi i najniższa z 30 dni [P, zob. 01 i 10]. W podmiocie leczniczym sama zachęta rabatowa nadal narusza art. 14 UDL. Fraza Y04.
+- **Hasła „eko”:** ryzyko już dziś, nie dopiero od 27.09.2027 (zob. 10).
+- **Orzecznictwo o art. 14 UDL i art. 71 KEL:** nic nowego w SAOS i wyszukiwarce; CBOSA nieprzeszukana.

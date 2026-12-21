@@ -1,6 +1,6 @@
 # Ochrona danych i komunikacja elektroniczna w marketingu placówek medycznych
 
-Stan na: 2026-12-14
+Stan na: 2026-12-21
 
 Statusy: **[PIERWOTNE]** = odczytane w źródle oficjalnym (06.12.2026), **[WTÓRNE]** = opracowanie, omówienie lub streszczenie z wyszukiwarki, **[DO POTWIERDZENIA]** = niesprawdzone. Dopisek „(ocena)” = wniosek praktyczny autora, nie treść przepisu. Numery źródeł [Zn] rozwija ostatnia sekcja.
 
@@ -114,7 +114,7 @@ Statusy: **[PIERWOTNE]** = odczytane w źródle oficjalnym (06.12.2026), **[WTÓ
 - Art. 33: zgłoszenie do UODO bez zbędnej zwłoki, w miarę możliwości do 72 godzin, chyba że ryzyko jest mało prawdopodobne; procesor zgłasza administratorowi bez zbędnej zwłoki. Art. 34: przy wysokim ryzyku zawiadomienie osób prostym językiem. [PIERWOTNE, Z3]
 - MyDr: UODO potwierdził, że obowiązki z art. 33 i 34 spoczywają na placówkach jako administratorach, po uzyskaniu od procesora potwierdzenia, że incydent dotyczy ich danych. [PIERWOTNE, Z7]
 - Incydenty marketingowe do tej samej procedury (ocena): wysyłka z jawną listą adresatów, SMS do złej osoby, piksel wysyłający dane o zdrowiu, publikacja zdjęcia bez zgody, odpowiedź na opinię z danymi, przejęte konto reklamowe lub skrzynka.
-- Osobne obowiązki z art. 401–405 PKE dotyczą dostawców usług komunikacji elektronicznej, nie zwykłej przychodni. (ocena) Czy dana placówka podlega znowelizowanej ustawie o KSC (NIS2, Dz.U. 2026 poz. 252): [DO POTWIERDZENIA] indywidualnie.
+- Osobne obowiązki z art. 401–405 PKE dotyczą dostawców usług komunikacji elektronicznej, nie zwykłej przychodni. (ocena) Czy dana placówka podlega znowelizowanej ustawie o KSC (NIS2, Dz.U. 2026 poz. 252): [DO POTWIERDZENIA] indywidualnie. Zmiana 2026-12-21: progi ustalone u źródła, zob. dopisek 2026-12-21.
 
 ## Zmiany w toku i terminy
 
@@ -262,3 +262,15 @@ Odczyty 14.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = w
 - **TSUE C-317/25 Groupe Canal+, opinia RG (17.09.2026):** zgoda na marketing „partnerów” bez wskazania ich tożsamości nieważna; link do wypisania nie zastępuje uprzedniej zgody; opinia niewiążąca, wyroku brak [P https://curia.europa.eu/site/upload/docs/application/pdf/2026-09/cp260130pl.pdf]. Frazy R02, R04. Do „Zmian w toku”: wyrok C-317/25, termin nieznany.
 - **Bez zmian:** Digital Omnibus 2025/0360(COD) nadal „Awaiting committee decision” [P OEIL]; PKE bez nowych nowelizacji [P https://api.sejm.gov.pl/eli/acts/DU/2024/1221/references]; plan kontroli UODO na 2027 nieopublikowany [P https://bip.uodo.gov.pl/pl/693]; kontrole platform dostaw przesunięte na I–II kw. 2027, kontrole podmiotów marketingowych trwają [P https://uodo.gov.pl/pl/138/4570]; wyniki MyDr i Qbusoft — brak.
 - **Wyciek CenterMed (24.11.2026):** dostęp do infrastruktury dostawcy obsługi telefonicznej; mogły wyciec nagrania rozmów z PESEL i informacjami o zdrowiu [W spidersweb.pl, rmf24.pl; komunikatu placówki nie odczytano, ?]. Przykład ryzyka call center (art. 28, 33 RODO).
+
+### Dopisek 2026-12-21 (tygodniowa aktualizacja)
+
+Odczyty 21.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
+
+- **KSC/NIS2 a podmioty lecznicze (domyka pkt z sekcji 9):** DU 2026/252, w życie 3.04.2026 [P https://api.sejm.gov.pl/eli/acts/DU/2026/252/text.pdf]. Podmiot leczniczy jest w zał. 1. Przedsiębiorca: średni = podmiot ważny, większy = kluczowy. Niebędący przedsiębiorcą: 50–249 osób = ważny, od 250 = kluczowy (art. 5 ust. 8). Mikro i mała placówka co do zasady poza ustawą (ocena; wyjątki: decyzja z art. 7l, powiązania kapitałowe). Zmiana danych, w tym używanych stale domen, w 14 dni (art. 7c ust. 3), więc nowa domena kampanii klienta objętego KSC może wymagać aktualizacji (ocena). Wdrożenie obowiązków przez podmioty objęte ustawą od początku: do 3.04.2027 [P https://samorzad.gov.pl/web/gov/nowelizacja-ustawy-o-krajowym-systemie-cyberbezpieczenstwa-ksc---najwazniejsze-terminy].
+- **Gyncentrum, WSA w Warszawie, 4.11.2026, II SA/Wa 21/26:** oddalona skarga na karę 40 tys. zł (DKN.5131.3.2025). Potwierdzenie przelewu z nazwą badania trafiło do innej pacjentki, naruszenia nie zgłoszono [P komunikat https://uodo.gov.pl/pl/138/4689]; prawomocność [?]. Wniosek: bez nazw badań w tytułach płatności i wiadomościach; fraza Y09.
+- **UODO, 18.12.2026, korespondencja świąteczna:** adresy odbiorców w polu UDW; ostrożnie z użyciem daty urodzenia [P https://uodo.gov.pl/pl/138/4735]. Życzenia od placówki traktować jak marketing (ocena). Pogląd z Biuletynu UODO, że samo podanie e-maila bywa zgodą, to głos redakcji, nie stanowisko Prezesa; reguły nie łagodzić. Fraza Y08.
+- **Wyciek u dostawcy AI do obsługi telefonów (Healthicate), wykryty 24.11.2026:** dostęp do **tekstowych zapisów** rozmów (telefon, u części PESEL, cel wizyty, objawy) [P komunikat placówki https://uni-med.pl/informacje-o-naruszeniu-danych-healthicare/]. Doprecyzowuje dopisek 14.12 o CenterMed („nagrania rozmów”); że chodzi o tego samego dostawcę: [W]. Wniosek: „rejestratorka AI” wymaga umowy powierzenia, krótkiej retencji i zakazu zbierania objawów.
+- **NIZP PZH:** incydent wykryty 30.11.2026, komunikat 4.12.2026, zakres danych nieustalony [P https://www.pzh.gov.pl/komunikat-w-sprawie-incydentu-cyberbezpieczenstwa/]. Nie pisać o „wycieku danych pacjentów”.
+- **Kary zagraniczne (EROD):** Grecja, 20 tys. EUR za kampanię bezpłatnych testów STI m.in. bez informacji z art. 13 [P https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en]; Włochy, wyniki badań dostępne po zmianie numeru w adresie, łącznie 28 tys. EUR [P https://www.edpb.europa.eu/news/italian-dpa-fines-radiology-centre-and-it-provider-a-combined-eur-28-000-for-exposing-patient_en]. Akcje profilaktyczne potrzebują klauzuli i podstawy.
+- **Bez zmian:** plan kontroli UODO 2027 nieopublikowany, wyniki MyDr i Qbusoft brak, Digital Omnibus w komisji PE [P OEIL], PKE bez nowych zmian [P API Sejmu]. Nie znaleziono: decyzji ALAB, wyroku C-317/25, odwołania od T-8/24.

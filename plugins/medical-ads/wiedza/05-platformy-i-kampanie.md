@@ -1,12 +1,12 @@
 # Platformy i kampanie: zasady reklam i profili medycznych (PL)
 
-Stan na: 2026-12-14
+Stan na: 2026-12-21
 
 Statusy: [PIERWOTNE] = odczytane w oficjalnym źródle platformy; [WTÓRNE] = opracowanie albo streszczenie z wyszukiwarki (także gdy dotyczy strony oficjalnej, której treści nie dało się otworzyć); [DO POTWIERDZENIA] = wniosek własny lub brak źródła. Numery w nawiasach, np. (Z1), odsyłają do listy źródeł.
 
 Zasada nadrzędna: zgoda platformy nie oznacza zgodności z prawem polskim (reklama działalności leczniczej, KEL, leki, wyroby medyczne, RODO). Materiał musi przejść oba filtry. Obowiązuje ostrzejsza reguła.
 
-**Ważne ograniczenie:** stron Meta Transparency Center i Meta Business Help nie udało się odczytać (zwracają sam tytuł). Wszystkie reguły Mety poniżej są [WTÓRNE] i przed użyciem w sprawie spornej trzeba je otworzyć w przeglądarce.
+**Ważne ograniczenie:** stron Meta Transparency Center i Meta Business Help nie udało się odczytać (zwracają sam tytuł). Wszystkie reguły Mety poniżej są [WTÓRNE] i przed użyciem w sprawie spornej trzeba je otworzyć w przeglądarce. Zmiana 2026-12-21: zapis częściowo nieaktualny, część reguł potwierdzają kopie archiwalne (zob. dopiski 14.12 i 21.12); Pixel i CAPI nadal [WTÓRNE].
 
 ## Najważniejsze w 10 punktach
 
@@ -310,3 +310,16 @@ Odczyty 14.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = w
 - **TikTok:** change log „Last updated: November 2026”, ostatni wpis październik 2026 (hazard), grudniowych brak [P https://ads.tiktok.com/help/article/tiktok-ad-policy-change-log-2026] (doprecyzowanie dopisku 12.12). Poluzowanie dla chirurgii estetycznej z 03.2026 tylko USA i Kanada — potwierdzone pierwotnie (wpis T3 z [WTÓRNE] na [P]) [P https://ads.tiktok.com/help/article/update-to-cosmetic-surgery-na-march-2026].
 - **YouTube Medical misinformation, Google Business Profile:** bez widocznych zmian (strony bez dat) [P https://support.google.com/youtube/answer/13813322 ; https://support.google.com/business/answer/3038177].
 - **ZnanyLekarz:** regulamin obowiązuje od 15.02.2024, ostatnia aktualizacja 14.11.2024 [P https://www.znanylekarz.pl/regulamin]; zasady opinii bez zmian.
+
+### Dopisek 2026-12-21 (tygodniowa aktualizacja)
+
+Odczyty 21.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
+
+- **Google Ads, Healthcare and medicines:** ogłoszenie z 14.12.2026, zmiana „w styczniu 2027” bez dnia [P https://support.google.com/adspolicy/answer/18876139]. Leki OTC można promować zgodnie z prawem lokalnym; doprecyzowane będą treści wymagające certyfikacji i zasady krajowe. Zakazu nazw leków Rx dla Polski ogłoszenie nie znosi. Po publikacji odczytać ponownie https://support.google.com/adspolicy/answer/176031. Uzupełnia zapis z 14.12 „ostatni wpis o zdrowiu: November 2026”.
+- **Reklamy w ChatGPT:** dla Polski samoobsługa ma status „Available” [P https://help.openai.com/en/articles/20001245-chatgpt-ads-availability], ale zasady OpenAI (9.12.2026) mówią, że reklamy opieki zdrowotnej i leków poza USA są co do zasady zakazane („generally prohibited”) [P https://openai.com/policies/ad-policies/]. Nie oferować placówkom w Polsce. Reklama samej agencji B2B: [?].
+- **Meta:** porównanie kopii strony zbiorczej z 5.12 i 20.12.2026 nie wykazało zmian w streszczeniach zasad zdrowotnych [P kopia http://web.archive.org/web/20261220045418/https://transparency.meta.com/policies/ad-standards/]. Pełnych podstron Health and Wellness i Drugs po 5.12 nie potwierdzono [?]. Discriminatory practices: ostatnia zmiana 20.12.2024 (kopia z 14.12.2026).
+- **KE wobec Meta:** 30.11.2026 wiążące zobowiązania, m.in. pole na wyjaśnienie i do 3 plików w odwołaniu, wdrożenie w 4 miesiące [P https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2616]; czy obejmie odrzucone reklamy [?]. 3.12.2026 ustalenia wstępne o reklamach oszukańczych [P https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670].
+- **Mniej spersonalizowane reklamy (M8):** wybór dla użytkowników w UE od stycznia 2026, status z [WTÓRNE] na [P https://digital-markets-act.ec.europa.eu/meta-commits-give-eu-users-choice-personalised-ads-under-digital-markets-act-2025-12-08_en]; zdanie o doborze kontekstowym zostaje [WTÓRNE].
+- **TikTok:** kara KE 1,91 mld EUR (DSA, 17.12.2026) za uzależniający projekt; bez nowych obowiązków dla reklamodawców [P https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854]. Zasady reklam bez wpisów z grudnia; Healthcare nadal bez Polski.
+- **ZnanyLekarz:** profil usuwany na żądanie „w rozsądnym terminie”, chyba że serwis uzna nadrzędny interes; dotyczy też niezarejestrowanych [P https://www.znanylekarz.pl/public/doc/pl/2024_02_regulamin_serwisu_znanylekarz.pdf]. Częściowo domyka lukę o usuwaniu profilu.
+- **Bez zmian:** YouTube, Google Business Profile, Google personalized advertising. Commerce Audiences (18.01.2027) nie dotyczy EOG.

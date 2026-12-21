@@ -1,6 +1,6 @@
 # Sprawy poboczne: podatki, konsument, dostępność, małoletni, e-zdrowie, NFZ
 
-Stan na: 2026-12-14
+Stan na: 2026-12-21
 
 Plik utworzony w tygodniowej aktualizacji z 12.12.2026 (zadanie `tygodniowy-research-prawa`). Odczyty [PIERWOTNE] z 12.12.2026, z adresów `https://api.sejm.gov.pl/eli/acts/DU/<rok>/<poz>/text.pdf` (dalej „DU rok/poz”). Daty wejścia w życie wyliczone z przepisów końcowych oznaczono „wyliczone”.
 
@@ -11,7 +11,7 @@ Plik utworzony w tygodniowej aktualizacji z 12.12.2026 (zadanie `tygodniowy-rese
 3. **Nowelizacja UPNPR (DU 2026/1353) od 27.09.2027**: zakaz przedstawiania wymogów prawnych jako cechy wyróżniającej, zakaz ogólnych twierdzeń środowiskowych bez wykazania, zakaz „neutralności klimatycznej” opartej na kompensacji. [PIERWOTNE]
 4. **Usługi zdrowotne a prawo konsumenta (art. 3a, DU 2026/1244)**: ustawy co do zasady nie stosuje się, ale przy umowach na odległość i poza lokalem stosuje się obowiązki informacyjne i prawo odstąpienia. [PIERWOTNE]
 5. **VAT**: zwolnienie usług medycznych (art. 43 ust. 1 pkt 18–19a, t.j. DU 2026/1263) bez zmian; nowelizacje od 1.01.2027 go nie zmieniają. [PIERWOTNE]
-6. **KSeF**: od 1.01.2027 obowiązek dla najmniejszych podatników; zapowiadane odroczenie sankcji do 31.12.2027 nie znalezione w ogłoszonych ustawach. [WTÓRNE / DO POTWIERDZENIA]
+6. **KSeF**: od 1.01.2027 obowiązek dla najmniejszych podatników; zapowiadane odroczenie sankcji do 31.12.2027 nie znalezione w ogłoszonych ustawach. [WTÓRNE / DO POTWIERDZENIA] Korekta 2026-12-21: ustawa podpisana 16.12.2026, kary od 1.01.2028 (zob. dopisek).
 7. **Dostępność (DU 2024/731)**: „usługi handlu elektronicznego” objęte od 28.06.2025, mikroprzedsiębiorcy wyłączeni; zastosowanie do płatnej e-rejestracji placówek [DO POTWIERDZENIA].
 8. **Ochrona małoletnich**: t.j. DU 2026/110 ze zmianami DU 2026/187 i 2026/421; art. 22b i 22c (standardy) bez zmian. [PIERWOTNE]
 9. **Interpretacje KIS 2026** potwierdzają linię: o zwolnieniu decyduje cel zabiegu i status świadczącego. [WTÓRNE]
@@ -88,7 +88,7 @@ Plik utworzony w tygodniowej aktualizacji z 12.12.2026 (zadanie `tygodniowy-rese
 
 | Fraza / regex | Poziom | Podstawa | Zamiennik |
 |---|---|---|---|
-| `eko\|ekologiczn\w*\|przyjazn\w* (dla )?środowisk\w*\|zielon\w* gabinet` | D | art. 7 pkt 4a UPNPR po DU 2026/1353 (od 27.09.2027) | konkretne, sprawdzalne działanie |
+| `eko\|ekologiczn\w*\|przyjazn\w* (dla )?środowisk\w*\|zielon\w* gabinet` | D | art. 7 pkt 4a UPNPR po DU 2026/1353 (od 27.09.2027); zmiana 2026-12-21: poziom W, bo UOKiK karze już dziś (decyzje z 16.12.2026) | konkretne, sprawdzalne działanie |
 | `neutraln\w* (dla )?klimat\w*\|zeroemisyjn\w*\|CO2[- ]?neutral` | W | art. 7 pkt 4c UPNPR po DU 2026/1353 | usunąć |
 | `(jako jedyni\|wyróżnia nas\|gwarantujemy).{0,30}(sterylizacj\w*\|certyfikat\w* CE\|oznakowani\w* CE\|zgodnie z RODO)` | W | art. 7 pkt 10a UPNPR po DU 2026/1353 | „stosujemy wyroby z oznakowaniem CE, zgodnie z przepisami” |
 | `(zapisz się u nas\|nasza kolejka\|bez kolejki).{0,40}NFZ` | W | art. 23c ust. 2 ustawy o świadczeniach; DU 2026/1143 | „Na świadczenia NFZ w zakresie … obowiązuje centralna e-rejestracja” |
@@ -101,7 +101,7 @@ Plik utworzony w tygodniowej aktualizacji z 12.12.2026 (zadanie `tygodniowy-rese
 ## Czego nie udało się ustalić
 
 - Pełnych treści interpretacji KIS 2026 o medycynie estetycznej i voucherach na zabiegi.
-- Czy sankcje KSeF przesunięto ustawą (projekty w RCL niesprawdzone).
+- Czy sankcje KSeF przesunięto ustawą (projekty w RCL niesprawdzone). Zamknięte 2026-12-21: tak, zob. dopisek.
 - Stanowiska PFRON lub MC, czy e-rejestracja placówki to „usługa handlu elektronicznego”.
 - Zarządzeń Prezesa NFZ z 6–12.12.2026 istotnych dla komunikacji.
 - Nowych decyzji UOKiK (Omnibus, opinie) po listopadzie 2026.
@@ -123,3 +123,18 @@ Odczyty 14.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = w
 - **CeR:** 3.12.2026 przywrócono obsługę wizyt na szczepienia COVID-19 w centralnej e-rejestracji (Gabinet.gov.pl) [P https://www.gov.pl/web/zdrowie/wiadomosci].
 - **Bez zmian:** VAT medyczny i bony (brak nowych aktów i objaśnień MF po 10.12), dostępność (brak nowelizacji DU 2024/731, stanowiska o e-rejestracji brak), małoletni (brak nowych aktów).
 - **Terminy (uzupełnienie tabeli):** ok. 18.12.2026 — termin podpisu ustawy KSeF (wyliczony); 1.01.2027 — DU 2026/1659 (e-paragon); 1.01.2028 — kary KSeF (po ogłoszeniu ustawy z 6.11.2026).
+
+### Dopisek 2026-12-21 (tygodniowa aktualizacja)
+
+Odczyty 21.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
+
+- **KSeF, kary od 1.01.2028:** Prezydent podpisał ustawę z 6.11.2026 (druk 3245) 16.12.2026 [P https://www.prezydent.pl/aktualnosci/wydarzenia/dwanascie-ustaw-z-podpisem-prezydenta-rp,134342]; nieogłoszona (Dz.U. do poz. 1728). Obowiązek KSeF od 1.01.2027 zostaje; limit 10 000 zł miesięcznie poza KSeF do 31.12.2026 [P https://ksef.podatki.gov.pl/od-kiedy-trzeba-wystawiac-faktury-w-ksef/]. Zastępuje wyliczony termin podpisu z 14.12.
+- **Greenwashing karany już dziś:** UOKiK, 16.12.2026: InPost 29 347 000 zł, DPD 19 461 000 zł, DHL 14 007 000 zł, decyzje nieprawomocne [P https://uokik.gov.pl/obiecywali-wiecej-eko-a-dowiezli-mniej-prezes-uokik-naklada-kary-na-inpost-dpd-i-dhl-za-greenwashing]. Fraza U01 podniesiona z D na W.
+- **Wielosztuki i pakiety:** zarzuty UOKiK dla Żabki i Dino, 14.12.2026 [P, zob. 01]. Fraza Y04.
+- **Alkohol (DU 2026/1703, ogł. 15.12.2026, w życie co do zasady 1.06.2027)** [P https://api.sejm.gov.pl/eli/acts/DU/2026/1703/text.pdf]: zakaz reklamy i promocji napojów alkoholowych (art. 13[1]) z wyjątkami m.in. dla przekazów informacyjno-kulturalnych o winie i piwie rzemieślniczym; dotychczasowa reklama piwa najdłużej do 31.12.2027; grzywna 30 tys.–1 mln zł lub ograniczenie wolności. Zakłady lecznicze i obiekty, gdzie udziela się świadczeń, dopisano do miejsc objętych zakazem z art. 14 ust. 1 (pkt 1a). Dla placówek i salonów: nie łączyć wydarzeń i usług z promocją alkoholu (ocena).
+- **CeR, etap II (m.in. endokrynologia, choroby naczyń, nefrologia):** harmonogramy do 31.12.2026; od 1.01.2027 NFZ wstrzymuje płatności przy ich braku; od 1.02.2027 wszystkie wizyty przez CeR [P https://www.gov.pl/web/zdrowie/centralna-e-rejestracja-cer]. Neurologia, genetyka, geriatria i mukowiscydoza od 1.02.2027 bez zmian.
+- **DU 2026/1695 i 1697 (od 16.12.2026):** wąskie zwolnienie małych podatników PIT i ryczałtu z cyfrowej ewidencji środków trwałych za lata 2026–2028 [P https://api.sejm.gov.pl/eli/acts/DU/2026/1695/text.pdf ; /1697/text.pdf]. Nie zwalnia z pozostałych ksiąg.
+- **Digital Fairness Act:** wniosek KE z 11.11.2026 (dark patterns, influencerzy, mylące ceny, auto-odnowienia) [P https://commission.europa.eu/law/law-topic/consumer-protection-law/digital-fairness-act_en]; projekt.
+- **Małoletni:** Sejm uchwalił ustawę o dostępie do treści pornograficznych, komunikat 18.12.2026; zwykłych stron placówek nie obejmuje [P https://www.gov.pl/web/cyfryzacja/sejm-uchwalil-ustawe-o-ochronie-maloletnich-przed-dostepem-do-tresci-pornograficznych].
+- **Limity płac i czasu pracy lekarzy (proces 3157):** w tekście z 22.10.2026 nie znaleziono obowiązku publikowania wynagrodzeń na stronie placówki; tekst końcowy [?].
+- **Bez zmian:** VAT medyczny i bony, dostępność (DU 2024/731), UPNPR od 27.09.2027, e-Konsylium.

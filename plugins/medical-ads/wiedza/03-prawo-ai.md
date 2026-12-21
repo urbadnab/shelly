@@ -1,6 +1,6 @@
 # Prawo AI dla agencji marketingu medycznego
 
-Stan na: 2026-12-14
+Stan na: 2026-12-21
 
 ## Najważniejsze w 10 punktach
 
@@ -290,3 +290,17 @@ Odczyty 14.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = w
 - **UODO vs prokuratura (deepfake):** komunikat UODO z 24.11.2026 — prokuratura uznała, że przeróbka zdjęcia z publicznych źródeł nie jest przetwarzaniem danych; UODO się nie zgadza i złożyło zażalenie [P https://uodo.gov.pl/pl/138/4681]. Ryzyko rozbieżnej praktyki; zasada „podstawa z RODO dla deepfake'a” zostaje.
 - **TSUE C-250/25:** opinia RG z 3.11.2026, wyroku brak; treści opinii nie odczytano [?].
 - **MDCG 2025-6** (FAQ o relacji MDR/IVDR i AI Act, 06.2025) figuruje na liście MDCG [P https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance_en]; treści nie czytano — źródło do sprawdzenia przy chatbotach.
+
+### Dopisek 2026-12-21 (tygodniowa aktualizacja)
+
+Odczyty 21.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
+
+- **Sklonowany głos, SO Warszawa, 13.11.2026, XXII GW 724/25 — status z [W] na [P sentencja]** (korekta dopisku 14.12: „wyroku w portalu orzeczeń brak”, „ok. 17 tys. zł”): 30 000 zł zadośćuczynienia i **17 280 zł** odszkodowania, przeprosiny, usunięcie materiałów także z biblioteki reklam, zakaz wprowadzania próbek głosu do systemów AI [P https://bip.warszawa.so.gov.pl/uploads/judgments_src/przetworzone/XXII%20Gw%20724.25%20wyrok.pdf]. Uzasadnienia brak; nieprawomocność [W].
+- **Art. 50 ust. 2:** okres przejściowy dla starszych systemów **minął 2.12.2026** [P rozp. 2026/1744, art. 111 ust. 4, http://publications.europa.eu/resource/celex/32026R1744 ; KRiBSI https://www.gov.pl/web/kribsi/komunikat-w-sprawie-nowych-obowiazkow-dotyczacych-systemow-sztucznej-inteligencji]. Obowiązek ciąży na dostawcach, nie na stosujących.
+- **Art. 5 lit. ba i bb:** stosowane od 2.12.2026, kara do 35 mln EUR lub 7% obrotu [P https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply]. Wprowadzanie do obrotu jest zakazane, gdy taki wynik jest celem systemu albo jest racjonalnie przewidywalny, a brak skutecznych zabezpieczeń (art. 5 ust. 1a). Konsultacje wytycznych do 8.01.2027, 22:00 CET bez zmian.
+- **MDCG 2025-6 (06.2025), odczytane** [P https://health.ec.europa.eu/document/download/b78a17d7-e3cd-4943-851d-e02a2f22bbb4_en?filename=mdcg_2025-6_en.pdf]: art. 5 i 50 AI Act stosuje się niezależnie od klasy MDR; wyroby z AI klasy IIa, IIb, III i produkty z zał. XVI to wysokie ryzyko. Wniosek: bot placówki informuje o AI także wtedy, gdy nie jest wyrobem. Dokument podaje dla wyrobów 2.08.2027; po omnibusie jest 2.08.2028.
+- **OLG Hamm, 12.05.2026, 4 UKl 3/25 (Aesthetify):** firma odpowiada za chatbota, który podawał nieistniejące tytuły specjalistów, nawet przy poprawnych danych źródłowych [P https://www.olg-hamm.nrw.de/behoerde/presse/Pressemitteilungen/zt-Archiv/2026_Pressearchiv/16_26_PE_KI-Chatbot/index.php]. Prawo niemieckie, dopuszczono rewizję; w Polsce tylko argument porównawczy. Reguła robocza: przed startem testuj bota pytaniami o kwalifikacje, ceny i efekty; tytuły tylko z zamkniętej listy.
+- **TSUE C-250/25, opinia RG z 3.11.2026, odczytana** [P http://publications.europa.eu/resource/celex/62025CC0250]: bot zwielokrotnia publikację m.in. wtedy, gdy jej forma wyrazu jest rozpoznawalna i zastępuje oryginał; niewiążąca, wyroku nie znaleziono. Wniosek: tekst AI nie powinien parafrazować cudzych artykułów blisko oryginału.
+- **BGH, 17.12.2026, I ZR 281/25 (LAION):** pytania do TSUE o eksplorację tekstów i danych oraz ważność zastrzeżeń [P https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026255.html]. Bez wpływu na reklamę.
+- **Druk 3268 (KK, intymne deepfake'i), w toku:** karalne rozpowszechnianie bez zgody intymnego wizerunku wytworzonego cyfrowo; I czytanie 19.11.2026 [P https://api.sejm.gov.pl/sejm/term10/processes/3268]; wynik komisji z 17.12.2026 nieustalony.
+- **OLG Düsseldorf, I-20 W 2/26 (2.04.2026):** brak ochrony obrazu AI bez twórczego wkładu człowieka [W heise.de, tylko z wyszukiwarki]. KRiBSI: brak decyzji i opinii indywidualnych [P gov.pl/web/kribsi].

@@ -1,6 +1,6 @@
 # Liderzy marketingu medycznego i ich metody
 
-Stan na: 2026-12-14
+Stan na: 2026-12-21
 
 Oznaczenia statusu: [PIERWOTNE], [WTÓRNE], [DO POTWIERDZENIA]. „Wtórne (wynik wyszukiwarki)” = znam tylko streszczenie z wyszukiwarki, strony nie otwierałem.
 
@@ -275,3 +275,13 @@ Odczyty 14.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = w
 - **ChatGPT Health:** nadal tylko USA (strona „Updated: 2 days ago”, bez opisu zmian) [P https://help.openai.com/en/articles/20001036-what-is-chatgpt-health]. Dopisek z 12.12 aktualny.
 - **Raport PMR o rynku prywatnej opieki zdrowotnej 2026:** wzrost ok. 10% r/r w 2025 r. [W https://xyz.pl/?p=241221, 22.08.2026]; oryginału nie znaleziono — tylko kontekst, nie benchmark.
 - Brak nowości z ostatnich tygodni u liderów (ZnanyLekarz, Lux Med, Medicover, Enel-Med) [W wyszukiwarka, 14.12.2026].
+
+### Dopisek 2026-12-21 (tygodniowa aktualizacja)
+
+Odczyty 21.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
+
+- **Reklamy w ChatGPT:** samoobsługa dostępna w Polsce (plany Free i Go; bez reklam przy rozmowach o zdrowiu osobistym) [P https://help.openai.com/en/articles/20001047-ads-in-chatgpt], ale reklamy zdrowotne poza USA co do zasady zakazane [P https://openai.com/policies/ad-policies/]. Nie sprzedawać placówkom; oferować audyt obecności w odpowiedziach AI. Nie mylić z ChatGPT Health (nadal tylko USA). Fraza Y05.
+- **Reklamy w trybie AI Google:** Polski nadal nie ma na liście (status [P]) [https://support.google.com/google-ads/answer/18826097?hl=en-GB ; https://blog.google/products/ads-commerce/ads-in-ai-mode-global/].
+- **Wizytówka Google:** właściciel może sam wyłączyć zewnętrznego dostawcę rezerwacji [P https://support.google.com/business/answer/7475773?hl=en]. Nowy punkt audytu: dokąd prowadzi przycisk rezerwacji. Dostępność dla placówek w Polsce [?].
+- **Badanie CeZ (2523 osoby, CAWI, VIII 2025–I 2026):** 39% dowiedziało się o rejestracji online od lekarza, w rejestracji POZ lub na stronie placówki [P https://cez.gov.pl/sites/default/files/paragraph.attachments.field_attachments/2026-03/CeR_Raport%20z%20badania_pacjenci_online.pdf]. Próba z samodoboru, tylko pilotaż NFZ.
+- **Rynek (tło):** LUX MED przejął OLMED, Medicover Klinikę Alfa [W xyz.pl]. Brak nowych benchmarków zdrowotnych dla Polski.

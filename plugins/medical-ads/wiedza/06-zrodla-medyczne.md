@@ -1,6 +1,6 @@
 # Oficjalne źródła merytoryczne do sprawdzania treści medycznych
 
-Stan na: 2026-12-14
+Stan na: 2026-12-21
 
 Legenda: [PIERWOTNE] = odczytane w oficjalnym źródle; [WTÓRNE] = opracowanie lub portal; [DO POTWIERDZENIA] = niezweryfikowane, nie publikować bez sprawdzenia. Data dostępu do wszystkich URL: 2026-12-06.
 
@@ -128,7 +128,7 @@ EUDAMED: od 28.05.2026 obowiązkowe moduły: podmioty, UDI/wyroby, jednostki not
 | Czasowy program HPV 19-26 lat | do 31.05.2027 lub wyczerpania dawek | https://www.gov.pl/web/zdrowie |
 | Obowiązek HPV (zapowiadany dla rocznika 2018) | niepewne [WTÓRNE]; zmiana 2026-12-12: odłożony, brak terminu; warunek: nowelizacja ustawy o zakażeniach (e-Karta szczepień) [WTÓRNE mp.pl 4.12.2026] | https://legislacja.rcl.gov.pl |
 | Przesiew jelita grubego oparty na FIT | brak daty i aktu [WTÓRNE] | strony MZ, NFZ, AOTMiT |
-| Mniejsze finansowanie POZ przy niskiej zgłaszalności na mammografię | 2027 [WTÓRNE, niesprawdzone w zarządzeniu NFZ] | https://www.nfz.gov.pl/zarzadzenia-prezesa/ |
+| Mniejsze finansowanie POZ przy niskiej zgłaszalności na mammografię | 2027 [WTÓRNE, niesprawdzone w zarządzeniu NFZ]; zmiana 2026-12-21: od maja 2027, także rak szyjki macicy [P komunikat NFZ 9018, zob. dopisek] | https://www.nfz.gov.pl/zarzadzenia-prezesa/ |
 | Zalecenia PTD i inne doroczne | zwykle początek roku [DO POTWIERDZENIA] | strony z tabeli D |
 | Moduły EUDAMED: vigilance, badania kliniczne | w przygotowaniu [PIERWOTNE] | strona KE o EUDAMED |
 
@@ -203,3 +203,19 @@ Odczyty 14.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = w
 - **Kalendarz (korekty):** Światowy Dzień Nerek 2027 = **11.03.2027** [P https://www.worldkidneyday.org/2027-campaign/] (data z 12.12 potwierdzona, zdjąć „?”). Dzień Otyłości 4.03 — źródło zastąpić https://www.worldobesity.org/what-we-do/world-obesity-day [P]. Nowe: Międzynarodowy Dzień Epilepsji 8.02.2027 [P https://www.internationalepilepsyday.org/]; Dzień Walki z Nowotworami Dziecięcymi 15.02 [P https://www.internationalchildhoodcancerday.org/]; Światowy Tydzień Jaskry 7–13.03.2027 [P https://www.worldglaucomaweek.org/]; Światowy Dzień Słuchu 3.03.2027, hasło „Hearing loss doesn't wait. Neither should you” [P https://www.who.int/campaigns/world-hearing-day]; Światowy Dzień Walki z Rakiem 4.02, hasło „United by Unique” (2025–2027) [P https://www.worldcancerday.org/about].
 - **GUS (sekcja F, korekta statusu na [P]):** trwanie życia 2025: M 75,37, K 82,48 [P https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5470/2/20/1/trwanie_zycia_w_2025_roku.pdf]; lata życia w zdrowiu 2025: M 62,04, K 65,18 [P https://stat.gov.pl/obszary-tematyczne/ludnosc/trwanie-zycia/trwanie-zycia-w-zdrowiu-w-2025-r-,5,6.html].
 - **Bez zmian:** PSO 2027 bez korekt [P https://www.gov.pl/web/gis/program-szczepien-ochronnych-na-2027-rok]; zalecenia PTD 2027 jeszcze nieopublikowane [P https://ptdiab.pl/zalecenia-ptd]; zarządzenia NFZ po 10.12.2026 bez zmian w programach (ostatnie 113/2026/DSOZ z 9.12.2026, Portal NFZ).
+
+### Dopisek 2026-12-21 (tygodniowa aktualizacja)
+
+Odczyty 21.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
+
+- **PRP/PRF na NFZ od 2.01.2027:** tylko 9 grup wskazań leczniczych, bez estetyki; szczegóły w 02, dopisek 2026-12-21 [P DU 2026/960 i 962].
+- **Narodowy Program Zdrowia 2027–2036:** rozporządzenie przyjęte przez RM, komunikat 15.12.2026 [P https://www.gov.pl/web/zdrowie/rada-ministrow-przyjela-narodowy-program-zdrowia-na-lata-20272036]; nieogłoszone (Dz.U. do poz. 1728). Według MZ to nie program leczenia [P https://www.gov.pl/web/zdrowie/narodowy-program-zdrowia-20272036-profilaktyka-przede-wszystkim]. Zapisów o reklamie nie ustalono (załącznik za CAPTCHA). Nie pisać „badanie w ramach NPZ”; fraza Y07.
+- **POZ a profilaktyka:** od maja 2027 stawka niższa o 5%, gdy zgłaszalność nie przekroczy 4,55% (rak piersi) lub 0,044% (rak szyjki macicy), dla wybranych grup wiekowych [P https://www.nfz.gov.pl/aktualnosci/aktualnosci-centrali/nfz-zmiany-w-chirurgii-i-rozszerzenie-modelu-placenia-za-jakosc-od-2027-r-,9018.html ; tekstu zarządzenia nie czytano]. Materiał zachęca do badania, nie wspomina o rozliczeniach.
+- **Refundacja od 1.01.2027:** obwieszczenie MZ z 16.12.2026 [P https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-16-grudnia-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-stycznia-2027-r]; 23 nowe terapie. **RSV: zalecane po 50. r.ż. (PSO), refundacja apteczna od 60. r.ż. i w ciąży** (jeden z dwóch preparatów); nie łączyć progów, fraza Y06. Leki na otyłość: zob. 02.
+- **Pompy insulinowe (DU 2026/1722, od 1.01.2027):** założenie pompy gwarantowane także po 26. r.ż. w cukrzycy typu 1 lub 3 przy spełnieniu jednego z kryteriów [P https://api.sejm.gov.pl/eli/acts/DU/2026/1722/text.pdf]. Nie pisać „pompa dla każdego”.
+- **mojeIKP, od 15.12.2026:** dziennik pomiarów, podgląd e-DiLO, sytuacja na SOR, „Profilaktyka – Podaj dalej!” [P https://pacjent.gov.pl/aktualnosc/nowe-funkcje-mojeikp].
+- **e-DiLO, uzupełnienie:** od stycznia 2027 nowe karty tylko elektroniczne z wyjątkiem hematoonkologii; papierowe obsługiwane do zamknięcia [P https://www.gov.pl/web/zdrowie/cztery-nowe-funkcje-w-aplikacji-mojeikp].
+- **HPV:** projekt MZ 1820 w RCL nadal „otwarty”, ostatnie etapy to uzgodnienia i konsultacje z grudnia 2025 [P https://legislacja.rcl.gov.pl/projekt/12403354]. „Rocznik 2018” nadal tylko [W].
+- **NIZP PZH o suplementach (4.12.2026):** suplementy to żywność; ponad 40% badanych konsumentów błędnie uważa je za leki bez recepty [P https://www.pzh.gov.pl/suplementy-diety-to-nie-produkty-lecznicze-wiedza-w-pigulce-dla-pracownikow-ochrony-zdrowia/].
+- **Kalendarz (potwierdzenia, zdejmują „?” lub [W]):** 11.02.2027 Światowy Dzień Chorego [P https://www.humandevelopment.va/en/news/2026/world-day-of-sick-2027.html]; 20.03 Dzień Zdrowia Jamy Ustnej, „Join Generation Smile” [P https://www.worldoralhealthday.org/campaign-theme-2026]; 21.03 Dzień Zespołu Downa, „Access All Areas” [P https://www.worlddownsyndromeday.org/about-the-2027-theme]; 24.03 Dzień Gruźlicy [P https://www.who.int/campaigns/world-tb-day/2027]. Europejski Tydzień Profilaktyki Raka Szyjki Macicy 18–24.01.2027 tylko [W].
+- **Nie ustalono:** aktualnych oficjalnych danych o grypie, RSV, COVID-19 i krztuścu za grudzień 2026; nie podawać liczb ani „fali zachorowań”. Zalecenia PTD 2027 jeszcze nieopublikowane.
