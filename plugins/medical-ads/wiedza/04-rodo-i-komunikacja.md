@@ -1,6 +1,6 @@
 # Ochrona danych i komunikacja elektroniczna w marketingu placówek medycznych
 
-Stan na: 2026-12-21
+Stan na: 2026-12-28
 
 Statusy: **[PIERWOTNE]** = odczytane w źródle oficjalnym (06.12.2026), **[WTÓRNE]** = opracowanie, omówienie lub streszczenie z wyszukiwarki, **[DO POTWIERDZENIA]** = niesprawdzone. Dopisek „(ocena)” = wniosek praktyczny autora, nie treść przepisu. Numery źródeł [Zn] rozwija ostatnia sekcja.
 
@@ -273,4 +273,15 @@ Odczyty 21.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = w
 - **Wyciek u dostawcy AI do obsługi telefonów (Healthicate), wykryty 24.11.2026:** dostęp do **tekstowych zapisów** rozmów (telefon, u części PESEL, cel wizyty, objawy) [P komunikat placówki https://uni-med.pl/informacje-o-naruszeniu-danych-healthicare/]. Doprecyzowuje dopisek 14.12 o CenterMed („nagrania rozmów”); że chodzi o tego samego dostawcę: [W]. Wniosek: „rejestratorka AI” wymaga umowy powierzenia, krótkiej retencji i zakazu zbierania objawów.
 - **NIZP PZH:** incydent wykryty 30.11.2026, komunikat 4.12.2026, zakres danych nieustalony [P https://www.pzh.gov.pl/komunikat-w-sprawie-incydentu-cyberbezpieczenstwa/]. Nie pisać o „wycieku danych pacjentów”.
 - **Kary zagraniczne (EROD):** Grecja, 20 tys. EUR za kampanię bezpłatnych testów STI m.in. bez informacji z art. 13 [P https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en]; Włochy, wyniki badań dostępne po zmianie numeru w adresie, łącznie 28 tys. EUR [P https://www.edpb.europa.eu/news/italian-dpa-fines-radiology-centre-and-it-provider-a-combined-eur-28-000-for-exposing-patient_en]. Akcje profilaktyczne potrzebują klauzuli i podstawy.
-- **Bez zmian:** plan kontroli UODO 2027 nieopublikowany, wyniki MyDr i Qbusoft brak, Digital Omnibus w komisji PE [P OEIL], PKE bez nowych zmian [P API Sejmu]. Nie znaleziono: decyzji ALAB, wyroku C-317/25, odwołania od T-8/24.
+- **Bez zmian:** plan kontroli UODO 2027 nieopublikowany, wyniki MyDr i Qbusoft brak, Digital Omnibus w komisji PE [P OEIL], PKE bez nowych zmian [P API Sejmu]. Nie znaleziono: decyzji ALAB, wyroku C-317/25, odwołania od T-8/24. Zmiana 2026-12-28: decyzja ALAB opublikowana, zob. dopisek.
+
+### Dopisek 2026-12-28 (tygodniowa aktualizacja)
+
+Odczyty 28.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
+
+- **ALAB, pełna decyzja DKN.5112.46.2023 z 8.12.2026** (w portalu zanonimizowana, zgodna sygnatura i kwota; nieprawomocna) [P https://orzeczenia.uodo.gov.pl/document/urn:ndoc:gov:pl:uodo:2023:dkn_5112_46/content]: 29 994 426 zł za art. 5 ust. 1 lit. f, art. 5 ust. 2, art. 25 ust. 1 i art. 32 ust. 1 i 2 RODO. Naruszenie uznano za umyślne: audyty i badania podatności, także strony internetowej, pokazywały problemy, a spółka ich nie usunęła. Wniosek (ocena): raport o podatnościach strony lub formularza klienta trzeba zamknąć udokumentowaną naprawą.
+- **Inspektor ochrony danych, spółka prowadząca przychodnię, DKN.5131.25.2023, 24.11.2026, nieprawomocna** [P https://uodo.gov.pl/pl/138/4741 ; https://orzeczenia.uodo.gov.pl/document/urn:ndoc:gov:pl:uodo:2023:dkn_5131_25/content]: 10 292 zł za niezawiadomienie UODO o IOD w 14 dni i 46 315 zł za konflikt interesów (IOD był komplementariuszem spółki). Decyzja przypomina, że z funkcją IOD co do zasady koliduje m.in. **kierownik działu marketingu**. Wniosek (ocena): nie wpisywać jako IOD właściciela, osoby od marketingu ani agencji; na stronie i w klauzulach podać kontakt do IOD, jeśli jest wyznaczony.
+- **Lekarz, 20 332 zł, DKE.561.9.2026, nieprawomocna** [P https://uodo.gov.pl/pl/138/4737]: kara za brak odpowiedzi na wezwania UODO, nie za same recepty. Wniosek (ocena): aktualny adres i e-mail w CEIDG, RPWDL i wizytówkach; pismo z UODO od razu do IOD lub prawnika.
+- **Wizerunek w social mediach, DWKSN.523.7905.2025, 17.11.2026, nieprawomocna:** 9 662 zł i nakaz usunięcia materiałów z YouTube i Instagrama (wizerunek, nazwisko, karalność bez podstawy) [P https://orzeczenia.uodo.gov.pl/document/urn:ndoc:gov:pl:uodo:2025:dwksn_523_7905/content]. Sprawa niemedyczna, polski przykład kary.
+- **KSC/NIS2:** kary pieniężne możliwe dopiero od 3.04.2028; wdrożenie nadal do 3.04.2027 [P https://samorzad.gov.pl/web/gov/nowelizacja-ustawy-o-krajowym-systemie-cyberbezpieczenstwa-ksc---najwazniejsze-terminy].
+- **Bez zmian:** Digital Omnibus w komisji PE, PKE, plan kontroli UODO 2027 (nieopublikowany). Odwołania od T-8/24 nie znaleziono, ale rejestru TSUE nie sprawdzono: nie pisać, że go nie wniesiono.

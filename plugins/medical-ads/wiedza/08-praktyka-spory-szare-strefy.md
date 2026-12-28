@@ -1,6 +1,6 @@
 # Praktyka, spory i szare strefy reklamy medycznej (PL)
 
-Stan na: 2026-12-21
+Stan na: 2026-12-28
 
 Statusy: [PIERWOTNE] = odczytane w oficjalnym źródle; [WTÓRNE] = opracowanie, portal, blog (część znana tylko ze streszczenia wyszukiwarki, co zaznaczono „skrót”); [DO POTWIERDZENIA]. Oceny ryzyka (niskie / średnie / wysokie / bardzo wysokie) to ocena autora tego opracowania, nie źródeł. Numery źródeł [Sx] na końcu pliku. Data dostępu do wszystkich: 2026-12-06.
 
@@ -138,7 +138,7 @@ Czy lekarz może się teraz reklamować; czy klinika też; czy można płacić z
 | Co | Stan | Monitorować |
 |---|---|---|
 | Art. 14 u.d.l. | nie znaleziono projektu zmiany; nowelizacja DU 2026 poz. 972 dotyczy art. 27a, nie art. 14 [PIERWOTNE S2a] | legislacja.rcl.gov.pl, api.sejm.gov.pl |
-| „Lex szarlatan” (nowelizacja ustawy o prawach pacjenta i RPP) | uchwalona 2026, według portalu skierowana przez Prezydenta do TK, nie obowiązuje; jest też projekt prezydencki [WTÓRNE S36, skrót]. Zmiana 2026-12-12: potwierdzone pierwotnie — skierowanie do TK 20.08.2026, sygnatura Kp 3/26, brak rozprawy; projektu prezydenckiego brak w drukach Sejmu [PIERWOTNE trybunal.gov.pl/sprawy-w-trybunale/katalog/kp-3-26 ; api.sejm.gov.pl, odczyt 2026-12-12] | sejm.gov.pl, trybunal.gov.pl |
+| „Lex szarlatan” (nowelizacja ustawy o prawach pacjenta i RPP) | uchwalona 2026, według portalu skierowana przez Prezydenta do TK, nie obowiązuje; jest też projekt prezydencki [WTÓRNE S36, skrót]. Zmiana 2026-12-12: potwierdzone pierwotnie — skierowanie do TK 20.08.2026, sygnatura Kp 3/26, brak rozprawy; projektu prezydenckiego brak w drukach Sejmu [PIERWOTNE trybunal.gov.pl/sprawy-w-trybunale/katalog/kp-3-26 ; api.sejm.gov.pl, odczyt 2026-12-12] | sejm.gov.pl, trybunal.gov.pl | Zmiana 2026-12-28: bez zmian w TK; projekt prezydencki według mediów złożony, druku brak.
 | Reklama aptek (Prawo farmaceutyczne) | projekt przyjęty przez rząd 4.08.2026; ma wykluczać wizerunek osób z wykształceniem medycznym [WTÓRNE S37, skrót]. Korekta 2026-12-12: wiersz nieaktualny — ustawa z 22.10.2026 (Dz.U. 2026 poz. 1518) weszła w życie 3.12.2026 (zob. plik 01, pkt 8) [PIERWOTNE ELI WDU20260001518, odczyt 2026-12-12]; treści o wizerunku w tym przebiegu nie weryfikowano | sejm.gov.pl |
 | Orzecznictwo na tle art. 71 KEL | brak znanych spraw | nil.org.pl, biuletyny OIL, sn.pl |
 | Stanowisko KEL NRL przywoływane z datą 22.10.2026 | data niespójna ze źródłem (tekst z maja 2026) [DO POTWIERDZENIA, S34] | nil.org.pl |
@@ -197,7 +197,7 @@ Nie jest luką: „prywatne” konto lekarza prowadzącego praktykę, brak oznac
 
 - Wyroków za art. 147a § 2 KW z ostatnich lat (SAOS i wyszukiwarka bez wyników; SAOS słabo obejmuje wykroczenia).
 - Orzeczeń sądów lekarskich na tle art. 71 KEL (2025–2026) i statystyk rzeczników dotyczących reklamy.
-- Treści i sygnatur: SN w sprawie banera o plebiscycie, I KK 31/19 (sn.pl przekierowuje).
+- Treści i sygnatur: SN w sprawie banera o plebiscycie, I KK 31/19 (sn.pl przekierowuje). Zmiana 2026-12-28: zob. też II ZK 88/22 (powiązanie [?]).
 - Treści komunikatów URPL i decyzji z karami (kto i za co); decyzji GIF o toksynie.
 - Decyzji UOKiK wobec konkretnej kliniki lub gabinetu.
 - Oficjalnego stanowiska izb o voucherach, płatnych kampaniach i konkursach po 2025 r.
@@ -273,3 +273,13 @@ Odczyty 21.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = w
 - **Pakiety i „drugi zabieg taniej”:** zarzuty UOKiK z 14.12.2026 (analogia, nie decyzja): cena pojedynczej usługi i najniższa z 30 dni [P, zob. 01 i 10]. W podmiocie leczniczym sama zachęta rabatowa nadal narusza art. 14 UDL. Fraza Y04.
 - **Hasła „eko”:** ryzyko już dziś, nie dopiero od 27.09.2027 (zob. 10).
 - **Orzecznictwo o art. 14 UDL i art. 71 KEL:** nic nowego w SAOS i wyszukiwarce; CBOSA nieprzeszukana.
+
+### Dopisek 2026-12-28 (tygodniowa aktualizacja)
+
+Odczyty 28.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
+
+- **„Tak zdecydował lekarz” nie chroni placówki:** NSA, II GSK 2276/23, prawomocny [P komunikat RPP, zob. 01]. Wzmacnia regułę z 21.12 („tylko wspomagająco” nie chroni).
+- **Ukryte dodatki do rat:** UOKiK, 22.12.2026, Infostom (Supergrosz.pl), 9 555 000 zł, nieprawomocna; do pożyczek dodawano m.in. pakiety medyczne [P https://uokik.gov.pl/pozyczka-z-kosztowna-niespodzianka-blisko-10-mln-zl-kary-dla-posrednika-kredytowego]. Analogia (ocena): przy ratach i abonamentach nie pisać „gratis” ani „w cenie raty”, jeśli usługa podnosi koszt.
+- **Dopłaty do wypełnień przy wizycie NFZ:** ryzykowny przekaz od 2.01.2027 (DU 2026/1736), zob. 02.
+- **Suplementy:** NPZ 2027–2036 zapowiada doskonalenie regulacji ich reklamy i prezentacji (DU 2026/1749); kierunek, nie zakaz.
+- **Sygnatura SN:** II ZK 88/22 („reklama praktyki lekarskiej w Internecie”) jako osobna pozycja, zob. 01.

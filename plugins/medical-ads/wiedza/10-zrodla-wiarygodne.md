@@ -1,4 +1,4 @@
-# Wiarygodne źródła i jak z nich korzystać (stan 2026-12-19)
+# Wiarygodne źródła i jak z nich korzystać (stan 2026-12-28)
 
 Plik generowany z `monitoring/zrodla-rejestr.json` skryptem `scripts/rejestr_do_md.py`: nie edytuj ręcznie, zmieniaj rejestr.
 
@@ -36,10 +36,12 @@ Plik generowany z `monitoring/zrodla-rejestr.json` skryptem `scripts/rejestr_do_
 | [NFZ: aktualności](https://www.nfz.gov.pl/aktualnosci/aktualnosci-centrali/) | automat: lista nowych pozycji | zarządzenia Prezesa NFZ, programy, świadczenia | tydzień | Warunki programów finansowanych publicznie. | — |
 | [UOKiK: aktualności](https://uokik.gov.pl/aktualnosci) | ręcznie (agent) | decyzje, opinie fałszywe, ceny i promocje, reklama wprowadzająca w błąd | tydzień | Praktyka organu wobec reklam i opinii; kary. | Strona UOKiK nie ma stałego bloku wiadomości dającego się odczytać skryptem: agent sprawdza przez wyszukiwanie ograniczone do domeny. |
 | [UODO: aktualności](https://uodo.gov.pl/pl/138) | automat: lista nowych pozycji | decyzje, poradniki, zdrowie, piksele, wycieki | tydzień | Praktyka organu w sektorze zdrowia. | — |
+| [UODO: portal orzeczeń](https://orzeczenia.uodo.gov.pl/search) | ręcznie (agent) | pełne teksty decyzji ze statusem prawomocności | tydzień | Pełna treść decyzji, a nie tylko komunikat. | Teksty zanonimizowane. |
 | [AOTM: aktualności](https://www.aotm.gov.pl/aktualnosci/) | ręcznie (agent) | rekomendacje, ocena technologii, wyceny | miesiąc | Źródło rekomendacji klinicznych finansowanych publicznie. | Strona nie ma czytelnej listy: agent szuka na aotm.gov.pl ręcznie. |
 | [Komisja Europejska: aktualności cyfrowe i AI](https://digital-strategy.ec.europa.eu/en/news) | automat: lista nowych pozycji | AI Act, kodeksy praktyk, wytyczne, DSA | 2 tygodnie | Źródło pierwotne dla przepisów i wytycznych UE o AI. | Serwis anglojęzyczny. |
 | [EDPB: aktualności](https://www.edpb.europa.eu/news/news_en) | ręcznie (agent) | wytyczne o cookies, pikselach i danych o zdrowiu | miesiąc | Wykładnia RODO i ePrivacy na poziomie UE. | Serwis anglojęzyczny. Lista dynamiczna: agent sprawdza ręcznie. |
 | [Dziennik Ustaw przez API Sejmu](https://api.sejm.gov.pl/eli/acts/search) | automat: API (monitor.py) | wszystkie nowe akty prawne | tydzień | Pierwotne teksty aktów; używa go scripts/monitor.py. | — |
+| [Dziennik Ustaw: lista aktów](https://dziennikustaw.gov.pl/DU/rok/2026) | ręcznie (agent) | najnowsze akty, zanim pokaże je API Sejmu | tydzień | 28.12.2026 pokazywał poz. 1770–1779, których w API jeszcze nie było. | W styczniu zmień rok w adresie. |
 | [Rządowe Centrum Legislacji (projekty)](https://legislacja.gov.pl) | ręcznie (agent) | projekty aktów, konsultacje | 2 tygodnie | Wczesne ostrzeżenie o zmianach; status projektów. | Serwis dynamiczny: sprawdza agent ręcznie według słów kluczowych. |
 
 ### Poziom B

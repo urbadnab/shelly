@@ -1,6 +1,6 @@
 # Oficjalne źródła merytoryczne do sprawdzania treści medycznych
 
-Stan na: 2026-12-21
+Stan na: 2026-12-28
 
 Legenda: [PIERWOTNE] = odczytane w oficjalnym źródle; [WTÓRNE] = opracowanie lub portal; [DO POTWIERDZENIA] = niezweryfikowane, nie publikować bez sprawdzenia. Data dostępu do wszystkich URL: 2026-12-06.
 
@@ -56,7 +56,7 @@ Dni stałe powtarzają się co roku; hasła na 2027 w większości nieogłoszone
 | Miesiąc | Dni i tygodnie | Miesiąc tematyczny (zwyczajowy, [?]) |
 |---|---|---|
 | I | 30.01 Zaniedbane Choroby Tropikalne [P] | profilaktyka raka szyjki macicy |
-| II | 4.02 Walki z Rakiem [W]; 11.02 Chorego [?]; ostatni dzień lutego (28.02) Chorób Rzadkich [?]; 23.02 Walki z Depresją (PL) [?] | |
+| II | 4.02 Walki z Rakiem [W]; 11.02 Chorego [?]; ostatni dzień lutego (28.02) Chorób Rzadkich [?]; 23.02 Walki z Depresją (PL) [P, 2026-12-28] | |
 | III | 3.03 Słuchu [?]; 4.03 Otyłości [W]; 2. czwartek (11.03) Nerek [?]; 20.03 Zdrowia Jamy Ustnej [W]; 21.03 Zespołu Downa [?]; 24.03 Gruźlicy [P] | rak jelita grubego; endometrioza |
 | IV | 2.04 Świadomości Autyzmu [?]; 7.04 Zdrowia [P]; 11.04 Choroby Parkinsona [?]; 14.04 Choroby Chagasa [P]; 24-30.04 Tydzień Szczepień [P]; 25.04 Malarii [P] | |
 | V | 1. wtorek (4.05) Astmy [?]; 5.05 Higieny Rąk [?]; 12.05 Pielęgniarek [?]; 17.05 Nadciśnienia [?]; maj Europejski Dzień Czerniaka (data organizatora) [?]; 31.05 Bez Tytoniu [P] | czerniak i skóra |
@@ -209,7 +209,7 @@ Odczyty 14.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = w
 Odczyty 21.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
 
 - **PRP/PRF na NFZ od 2.01.2027:** tylko 9 grup wskazań leczniczych, bez estetyki; szczegóły w 02, dopisek 2026-12-21 [P DU 2026/960 i 962].
-- **Narodowy Program Zdrowia 2027–2036:** rozporządzenie przyjęte przez RM, komunikat 15.12.2026 [P https://www.gov.pl/web/zdrowie/rada-ministrow-przyjela-narodowy-program-zdrowia-na-lata-20272036]; nieogłoszone (Dz.U. do poz. 1728). Według MZ to nie program leczenia [P https://www.gov.pl/web/zdrowie/narodowy-program-zdrowia-20272036-profilaktyka-przede-wszystkim]. Zapisów o reklamie nie ustalono (załącznik za CAPTCHA). Nie pisać „badanie w ramach NPZ”; fraza Y07.
+- **Narodowy Program Zdrowia 2027–2036:** rozporządzenie przyjęte przez RM, komunikat 15.12.2026 [P https://www.gov.pl/web/zdrowie/rada-ministrow-przyjela-narodowy-program-zdrowia-na-lata-20272036]; nieogłoszone (Dz.U. do poz. 1728). Według MZ to nie program leczenia [P https://www.gov.pl/web/zdrowie/narodowy-program-zdrowia-20272036-profilaktyka-przede-wszystkim]. Zapisów o reklamie nie ustalono (załącznik za CAPTCHA). Nie pisać „badanie w ramach NPZ”; fraza Y07. Zmiana 2026-12-28: ogłoszone jako Dz.U. 2026 poz. 1749, treść w dopisku.
 - **POZ a profilaktyka:** od maja 2027 stawka niższa o 5%, gdy zgłaszalność nie przekroczy 4,55% (rak piersi) lub 0,044% (rak szyjki macicy), dla wybranych grup wiekowych [P https://www.nfz.gov.pl/aktualnosci/aktualnosci-centrali/nfz-zmiany-w-chirurgii-i-rozszerzenie-modelu-placenia-za-jakosc-od-2027-r-,9018.html ; tekstu zarządzenia nie czytano]. Materiał zachęca do badania, nie wspomina o rozliczeniach.
 - **Refundacja od 1.01.2027:** obwieszczenie MZ z 16.12.2026 [P https://www.gov.pl/web/zdrowie/obwieszczenie-ministra-zdrowia-z-dnia-16-grudnia-2026-r-w-sprawie-wykazu-refundowanych-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-oraz-wyrobow-medycznych-na-1-stycznia-2027-r]; 23 nowe terapie. **RSV: zalecane po 50. r.ż. (PSO), refundacja apteczna od 60. r.ż. i w ciąży** (jeden z dwóch preparatów); nie łączyć progów, fraza Y06. Leki na otyłość: zob. 02.
 - **Pompy insulinowe (DU 2026/1722, od 1.01.2027):** założenie pompy gwarantowane także po 26. r.ż. w cukrzycy typu 1 lub 3 przy spełnieniu jednego z kryteriów [P https://api.sejm.gov.pl/eli/acts/DU/2026/1722/text.pdf]. Nie pisać „pompa dla każdego”.
@@ -218,4 +218,27 @@ Odczyty 21.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = w
 - **HPV:** projekt MZ 1820 w RCL nadal „otwarty”, ostatnie etapy to uzgodnienia i konsultacje z grudnia 2025 [P https://legislacja.rcl.gov.pl/projekt/12403354]. „Rocznik 2018” nadal tylko [W].
 - **NIZP PZH o suplementach (4.12.2026):** suplementy to żywność; ponad 40% badanych konsumentów błędnie uważa je za leki bez recepty [P https://www.pzh.gov.pl/suplementy-diety-to-nie-produkty-lecznicze-wiedza-w-pigulce-dla-pracownikow-ochrony-zdrowia/].
 - **Kalendarz (potwierdzenia, zdejmują „?” lub [W]):** 11.02.2027 Światowy Dzień Chorego [P https://www.humandevelopment.va/en/news/2026/world-day-of-sick-2027.html]; 20.03 Dzień Zdrowia Jamy Ustnej, „Join Generation Smile” [P https://www.worldoralhealthday.org/campaign-theme-2026]; 21.03 Dzień Zespołu Downa, „Access All Areas” [P https://www.worlddownsyndromeday.org/about-the-2027-theme]; 24.03 Dzień Gruźlicy [P https://www.who.int/campaigns/world-tb-day/2027]. Europejski Tydzień Profilaktyki Raka Szyjki Macicy 18–24.01.2027 tylko [W].
-- **Nie ustalono:** aktualnych oficjalnych danych o grypie, RSV, COVID-19 i krztuścu za grudzień 2026; nie podawać liczb ani „fali zachorowań”. Zalecenia PTD 2027 jeszcze nieopublikowane.
+- **Nie ustalono:** aktualnych oficjalnych danych o grypie, RSV, COVID-19 i krztuścu za grudzień 2026; nie podawać liczb ani „fali zachorowań”. Zalecenia PTD 2027 jeszcze nieopublikowane. Zmiana 2026-12-28: dane o grypie i COVID-19 podał GIS 21.12.2026, zob. dopisek; RSV i krztusiec nadal bez liczb.
+
+### Dopisek 2026-12-28 (tygodniowa aktualizacja)
+
+Odczyty 28.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
+
+- **Narodowy Program Zdrowia 2027–2036: Dz.U. 2026 poz. 1749, w życie 1.01.2027** [P https://api.sejm.gov.pl/eli/acts/DU/2026/1749/text.pdf]. Cele do 2036 r., **nie stan obecny**: zgłaszalność co najmniej 50% (rak piersi), 40% (szyjka macicy), 35% (jelito grube), 35% (płuco); kompetencje zdrowotne co najmniej 65% dorosłych. Zadania organów obejmują regulacje reklamy, prezentacji i znakowania suplementów oraz odpowiedzialność platform za dezinformację zdrowotną; nowych obowiązków placówek nie znaleziono. NPZ nie zmienia wieku ani częstotliwości badań. Fraza Y07 zostaje.
+- **WOBASZ3 (Narodowy Instytut Kardiologii, 2024–2026; komunikat MZ 23.12.2026)** [P https://www.gov.pl/web/zdrowie/zdrowie-polakow-pod-lupa-co-sprawdzono-w-badaniu-wobasz3 ; raport https://www.gov.pl/attachment/48a62f26-9642-4505-9474-51498fe4cd27]:
+
+  | Problem | Odsetek dorosłych | Liczba |
+  |---|---|---|
+  | nadciśnienie tętnicze | 38,5% | ok. 11,5 mln (ok. 4 mln bez leków) |
+  | podwyższony LDL lub leki obniżające | 58,4% | 13,2 mln |
+  | otyłość | 21,3% | 6,4 mln |
+  | cukrzyca | 13,4% | 3 mln (blisko 900 tys. nierozpoznanych) |
+  | stan przedcukrzycowy | 26,5% | blisko 6 mln |
+
+  Odsetki i liczby nie mają jednej wspólnej podstawy: cytować dokładnie, nie przeliczać. Używać jako faktu z rokiem i źródłem, bez straszenia i bez zwracania się do odbiorcy jak do chorego.
+- **GIS, 21.12.2026:** rośnie liczba infekcji; na 100 tys. w poradniach COVID-19 64,9 i grypa 27,6 [P https://www.gov.pl/web/gis/glowny-inspektor-sanitarny-o-aktualnej-sytuacji-epidemiologicznej-w-kraju]. Podawać z datą. Liczb dla RSV i krztuśca brak.
+- **NFZ, onkologia i robot: PROJEKT** (uwagi do 23.12.2026) [P https://www.nfz.gov.pl/aktualnosci/aktualnosci-centrali/zmiany-w-onkologii-i-nowe-wyceny-swiadczen-wykonywanych-robotem,9082.html]: premia 25% od 1,5-krotności progu, poniżej progu -10%. Dotyczy wyceny, nie prawa do operowania; nie robić z tego hasła o jakości ośrodka.
+- **Cukrzyca typu 2, wykaz od 1.01.2027:** nagłówki o flozynach i GLP-1 „bez ograniczeń” są mylące; szersze wskazania mają tylko niektóre pozycje, semaglutyd i dulaglutyd zachowują kryteria [P https://www.gov.pl/attachment/a3ea51ca-6fe8-49ec-a8e3-4fdebc758200]. Fraza V04.
+- **„63 bezpłatne leki”** to projekt dla osób z chorobami wywołanymi azbestem, nie obowiązuje [W rynekzdrowia.pl].
+- **Stomatologia NFZ od 2.01.2027:** zob. 02. **Dz.U. 2026 poz. 1776** (pilotaż wczesnego zapalenia stawów, ogł. 23.12.2026): sprawdzony tylko tytuł [?].
+- **Kalendarz:** 4.02 Walki z Rakiem, 8.02 Epilepsji, 15.02 Nowotworów Dziecięcych, 23.02 Walki z Depresją (https://www.gov.pl/web/psse-legionowo/ogolnopolski-dzien-walki-z-depresja---23-lutego), 28.02 Chorób Rzadkich, 3.03 Słuchu, 4.03 Otyłości, 7–13.03 Tydzień Jaskry, 11.03 Nerek, **19.03 Snu (nowe, https://worldsleepday.org/)**, 20.03 Jamy Ustnej, 21.03 Zespołu Downa, 24.03 Gruźlicy [P strony organizatorów]. 18–24.01 Tydzień Profilaktyki Raka Szyjki Macicy [W].

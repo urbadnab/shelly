@@ -1,6 +1,6 @@
 # Prawo reklamy i informacji w ochronie zdrowia (PL): przychodnie i lekarze
 
-Stan na: 2026-12-21
+Stan na: 2026-12-28
 
 Statusy: **[PIERWOTNE]** tekst odczytany w oficjalnym źródle (API Sejmu, nil.org.pl, nipip.pl, kif.info.pl, kidl.org.pl, uokik.gov.pl, saos.org.pl) 6.12.2026. **[WTÓRNE]** opracowanie, media lub streszczenie z wyszukiwarki. **[DO POTWIERDZENIA]** niezweryfikowane. Oceny oznaczone „Wniosek” to interpretacja robocza, nie przepis.
 
@@ -56,7 +56,7 @@ Tekst: https://nil.org.pl/uploaded_files/documents/doc_1716532187_kel-2024.pdf ;
 ### 6. Rzecznik Praw Pacjenta i ustawa o prawach pacjenta (t.j. Dz.U. 2024 poz. 581)
 - Art. 6 ust. 1: prawo do świadczeń zgodnych z aktualną wiedzą medyczną. Art. 59: zakaz praktyk naruszających zbiorowe prawa pacjentów („bezprawne zorganizowane działania lub zaniechania” mające pozbawić lub ograniczyć prawa). [PIERWOTNE]
 - Art. 64: nakaz zaniechania z rygorem natychmiastowej wykonalności; art. 66: skarga do sądu administracyjnego; art. 68: do 500 000 zł za niewykonanie; art. 69: do 50 000 zł za brak informacji. [PIERWOTNE]
-- Wlewy witaminowe i inne metody niezgodne z wiedzą: RPP informował o 36 decyzjach w latach 2020 do 2023; WSA w Warszawie 7.02.2023 oddalił skargę podmiotu (pseudoterapie onkologiczne; sygnatury nie ustalono). [WTÓRNE] https://newsmed.pl/aktualnosci/12165328/wsa-pseudoterapie-onkologiczne-naruszaja-prawa-pacjentow.html
+- Wlewy witaminowe i inne metody niezgodne z wiedzą: RPP informował o 36 decyzjach w latach 2020 do 2023; WSA w Warszawie 7.02.2023 oddalił skargę podmiotu (pseudoterapie onkologiczne; sygnatury nie ustalono). [WTÓRNE] https://newsmed.pl/aktualnosci/12165328/wsa-pseudoterapie-onkologiczne-naruszaja-prawa-pacjentow.html Korekta 2026-12-28: data 7.02.2023 to wyrok w sprawie amantadyny (V SA/Wa 686/22) [P RPP, zob. dopisek]; cytowany artykuł opisuje inną sprawę (pseudoterapie onkologiczne) i tej daty nie podaje [W]. Nie łączyć obu spraw.
 - „Receptomat”: kara 126 000 zł, utrzymana przez WSA (czerwiec 2026). Dotyczy sposobu udzielania świadczeń, nie reklamy. [WTÓRNE] https://www.gov.pl/web/rpp/kara-dla-receptomatu-sad-potwierdzil-decyzje-rzecznika-praw-pacjenta
 - Decyzji RPP ukierunkowanej wyłącznie na treść reklamy placówki nie znaleziono.
 
@@ -104,7 +104,7 @@ https://api.sejm.gov.pl/eli/acts/DU/2026/110/text.pdf [PIERWOTNE]
 | Ustawa o zawodzie psychologa | 19.05.2028 | Dz.U. |
 | Art. 94a PF | obowiązuje od 3.12.2026 | praktyka WIF |
 | Uchwała NRL w sprawie informacji o usługach | brak nowej (potwierdzone 2026-12-12: Prezydium NRL 4.12.2026 przyjęło stanowiska 39/26/P-X i 40/26/P-X, nie o reklamie [PIERWOTNE https://nil.org.pl/aktualnosci/9498-stanowiska-podjete-przez-prezydium-nrl-w-dniu-4-grudnia-2026-r]) |
-| Ustawa z 19.11.2026 o zmianie ustawy o świadczeniach (m.in. art. 8a ustawy o prawach pacjenta: zakaz dyskryminacji w dostępie do świadczeń; art. 26–27 UDL) | podpisana 11.12.2026; w Dz.U. jeszcze brak [WTÓRNE https://nil.org.pl/aktualnosci/9500-prezydent-podpisal-ustawe ; DO POTWIERDZENIA pozycja i data wejścia w życie]; nie dotyczy reklamy | api.sejm.gov.pl/eli |
+| Ustawa z 19.11.2026 o zmianie ustawy o świadczeniach (m.in. art. 8a ustawy o prawach pacjenta: zakaz dyskryminacji w dostępie do świadczeń; art. 26–27 UDL) | podpisana 11.12.2026; w Dz.U. jeszcze brak [WTÓRNE https://nil.org.pl/aktualnosci/9500-prezydent-podpisal-ustawe ; DO POTWIERDZENIA pozycja i data wejścia w życie]; stan 2026-12-28: nadal nieogłoszona, do poz. 1779; nie dotyczy reklamy | api.sejm.gov.pl/eli |
 | Postanowienie SN II ZK 91/25 z 24.02.2026 (dyscyplinarka lekarza za wpis w mediach społecznościowych) | treści nie odczytano [WTÓRNE, DO POTWIERDZENIA] | https://www.sn.pl | https://nil.org.pl |
 | UOKiK: abonamenty medyczne | wyjaśnianie. Zmiana 2026-12-12: brak nowej decyzji (aktualności 25.11–11.12.2026). Analogia: 3.12.2026 UOKiK nałożył 1,8 mln zł kar na The Juice Plus+ Company Europe m.in. za domyślną subskrypcję z auto-odnowieniem podaną drobnym drukiem [PIERWOTNE https://uokik.gov.pl/blisko-2-mln-zl-kary-za-praktyki-przy-sprzedazy-suplementow , odczyt 2026-12-12] | https://uokik.gov.pl |
 
@@ -155,7 +155,7 @@ Poziomy: K (krytyczne), W (ważne), D (do rozważenia). Regex bez rozróżniania
 
 ## Czego nie udało się ustalić
 
-- Sygnatury i dat orzeczenia SN o reklamie dentysty (serwis zwrócił 403).
+- Sygnatury i dat orzeczenia SN o reklamie dentysty (serwis zwrócił 403). Zmiana 2026-12-28: możliwy trop II ZK 88/22, zob. dopisek.
 - Orzeczeń NSA/WSA o art. 14 UDL i wyroków z art. 147a § 2 KW.
 - Orzeczeń sądów lekarskich z 2025 i 2026 r. stosujących art. 71 KEL.
 - Sygnatury sprawy lex szarlatan w TK i tekstu ustawy po poprawkach.
@@ -211,3 +211,14 @@ Odczyty 21.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = w
 - **Proces 2621 (zwierzęta w hospicjach):** Sejm przyjął poprawki Senatu 18.12.2026 [P https://api.sejm.gov.pl/sejm/term10/processes/2621]; bez związku z reklamą.
 - **NRL, 18.12.2026:** propozycje szybszego zawieszania PWZ i utraty PWZ po skazaniu za przestępstwo umyślne; nic o reklamie [P https://nil.org.pl/aktualnosci/9504-samorzad-lekarski-chce-miec-mozliwosc-szybciej-odsuwac-od-pacjentow-tych-lekarzy-ktorzy-dopuscili-sie-powaznych-przewinien]. Stanowiska z 4.12 i o e-Konsylium też bez reklamy [P nil.org.pl 9498, 9502]. Projekt rozporządzenia MZ 1961 (rejestr ukaranych lekarzy) w planie na II półrocze 2026 [P https://www.gov.pl/web/zdrowie/wykaz-prac-legislacyjnych].
 - **Uprawnienia pielęgniarek (DU 2026/1714, od 1.01.2027 wg ELI):** dodatkowe leki i skierowania (m.in. oseltamiwir, CRP, ferrytyna, lipoproteina(a)); lidokaina do wstrzykiwań tylko w leczeniu ran [P https://api.sejm.gov.pl/eli/acts/DU/2026/1714/text.pdf]. Nie daje podstaw do reklamy zabiegów estetycznych i nie uzasadnia haseł „bez lekarza”.
+
+### Dopisek 2026-12-28 (tygodniowa aktualizacja)
+
+Odczyty 28.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
+
+- **Art. 14 UDL i art. 71 KEL: bez zmian.** Komentarz NIL do art. 71 KEL: PDF identyczny z zapisanym w `pdf-urzedowe/` (ta sama suma kontrolna), tekst strony zgodny [P https://nil.org.pl/aktualnosci/8736-informacja-o-oferowanych-uslugach-komentarz-do-znowelizowanego-kel-art-71]. Alert skryptu był fałszywy (najpewniej zmieniła się ramka z najnowszymi wpisami). W wykazie prac RM brak projektu o reklamie świadczeń [P https://www.gov.pl/web/premier/wplip-rm]; RCL nadal blokuje zapytania.
+- **NSA, 5.11.2026, II GSK 2276/23, prawomocny (amantadyna w COVID-19):** oddalone skargi kasacyjne, decyzja RPP utrzymana. Placówka nie może uchylać się od odpowiedzialności, powołując się wyłącznie na samodzielność lekarzy [P komunikat RPP z 21.12.2026 https://www.gov.pl/web/rpp/nsa-potwierdzil-zasadnosc-decyzji-rzecznika-praw-pacjenta-w-sprawie-amantadyny-w-leczeniu-covid-19 ; wyroku nie czytano]. Sprawa dotyczy świadczeń, nie reklamy; wniosek (ocena): „tak zdecydował lekarz” nie usprawiedliwia promowania metody niezgodnej z aktualną wiedzą.
+- **Projekty NRL o odpowiedzialności zawodowej (uchwała 48/26/X z 18.12.2026):** natychmiastowe zawieszenie PWZ już w postępowaniu wyjaśniającym (do roku) i utrata PWZ po prawomocnym skazaniu za określone przestępstwa umyślne [P https://nil.org.pl/uploaded_files/art_1797607285_nrl0011222026ik-nrlkw-004462026.pdf, skan czytany OCR]. Propozycje bez druku sejmowego, nic o reklamie; szerszy projekt zapowiedziany do końca I kw. 2027.
+- **Ustawa z procesu 3157 (art. 8a u.p.p.):** nadal nieogłoszona (Dz.U. do poz. 1779 z 23.12.2026) [P https://dziennikustaw.gov.pl/DU/rok/2026]. Zapowiadana publikacja najpóźniej 30.12.2026, wejście w życie po miesiącu [W https://www.rynekzdrowia.pl/Finanse-i-zarzadzanie/Limity-plac-lekarzy-juz-z-data-startu-Rzecznik-rzadu-podal-termin-publikacji-ustawy,292831,1.html].
+- **Lex szarlatan, TK Kp 3/26:** nadal bez rozprawy i orzeczenia [P https://trybunal.gov.pl/sprawy-w-trybunale/katalog/kp-3-26]. Projekt prezydencki: według mediów złożony, w drukach Sejmu brak.
+- **SN, postanowienie z 28.11.2023, II ZK 88/22, temat „reklama praktyki lekarskiej w Internecie”** [P tylko data, sygnatura i temat: https://nil.org.pl/izba/naczelny-rzecznik-odpowiedzialnosci-zawodowej/dokumenty/orzeczenia-sadu-najwyzszego]. Treści nie odczytano (sn.pl przekierowuje). Czy to sprawa banera i plebiscytu: [?]; nie łączyć tych opisów.

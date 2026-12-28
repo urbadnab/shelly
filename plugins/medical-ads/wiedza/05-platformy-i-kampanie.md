@@ -1,6 +1,6 @@
 # Platformy i kampanie: zasady reklam i profili medycznych (PL)
 
-Stan na: 2026-12-21
+Stan na: 2026-12-28
 
 Statusy: [PIERWOTNE] = odczytane w oficjalnym źródle platformy; [WTÓRNE] = opracowanie albo streszczenie z wyszukiwarki (także gdy dotyczy strony oficjalnej, której treści nie dało się otworzyć); [DO POTWIERDZENIA] = wniosek własny lub brak źródła. Numery w nawiasach, np. (Z1), odsyłają do listy źródeł.
 
@@ -29,7 +29,7 @@ Zasada nadrzędna: zgoda platformy nie oznacza zgodności z prawem polskim (rekl
 - Wiek: reklamy produktów i usług dietetycznych, zdrowotnych, odchudzających oraz kosmetycznych produktów, zabiegów i operacji: minimum 18 lat. [WTÓRNE] (M2, M3). Wyjątki wg opracowania: m.in. ogólny wellbeing, wybielanie zębów. [WTÓRNE] (M3)
 - Zakazane: komunikaty o niższości wyglądu, wywoływanie negatywnego obrazu siebie, zbliżenia na ściskany tłuszcz. [WTÓRNE] (M2, M3)
 - „Przed i po": strona Health and Wellness nosi datę 22.07.2026; źródła są sprzeczne co do wyniku. Większość mówi o dopuszczeniu zabiegów kosmetycznych dla 18+ (odchudzanie: z podanym czasem uzyskania efektu), część o dalszym zakazie dla odchudzania i przeciwzmarszczkowych. Osobna polityka o zaburzeniach odżywiania zakazuje zestawień przed/po wagi niezwiązanych z produktem lub usługą. [WTÓRNE] (M2, M3)
-- Prośba o informacje zdrowotne w reklamie (np. formularz błyskawiczny) wymaga uprzedniej zgody Mety. [WTÓRNE] (M4)
+- Prośba o informacje zdrowotne w reklamie (np. formularz błyskawiczny) wymaga uprzedniej zgody Mety. [WTÓRNE] (M4) Zmiana 2026-12-28: potwierdzone [PIERWOTNE, kopia archiwalna], zob. dopisek.
 - Targetowanie szczegółowe: od 19.01.2022 usunięto opcje związane ze zdrowiem (np. świadomość raka płuca, chemioterapia). Wiek, płeć i lokalizacja pozostały. [WTÓRNE] (M7)
 - UE od 2026 r.: użytkownik może wybrać mniej spersonalizowane reklamy, więc część zasięgu dobierana jest kontekstowo. [WTÓRNE] (M8)
 
@@ -44,7 +44,7 @@ Zasada nadrzędna: zgoda platformy nie oznacza zgodności z prawem polskim (rekl
 
 ### 3. Meta: etykiety AI i treści organiczne
 
-- Etykieta „AI info" w zwykłych reklamach nadawana automatycznie przy użyciu narzędzi generatywnych Mety lub wykryciu narzędzi zewnętrznych; obowiązkowa samodeklaracja dotyczy reklam społecznych, wyborczych i politycznych. [WTÓRNE] (M9)
+- Etykieta „AI info" w zwykłych reklamach nadawana automatycznie przy użyciu narzędzi generatywnych Mety lub wykryciu narzędzi zewnętrznych; obowiązkowa samodeklaracja dotyczy reklam społecznych, wyborczych i politycznych. [WTÓRNE] (M9) Zmiana 2026-12-28: reklam społecznych, wyborczych i politycznych Meta w UE nie emituje, zob. dopisek.
 - Niezależnie od platformy: art. 50 AI Act stosuje się od 2.08.2026; deepfake trzeba wyraźnie oznaczyć. [WTÓRNE] (streszczenie stron KE, E1)
 - Instagram: treści promujące lub pokazujące zabiegi kosmetyczne należą do wrażliwych (ograniczane w rekomendacjach, zwłaszcza dla nastolatków). Standardy Społeczności obejmują też organiczną promocję zabiegów. [WTÓRNE] (M10)
 
@@ -316,10 +316,21 @@ Odczyty 14.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = w
 Odczyty 21.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
 
 - **Google Ads, Healthcare and medicines:** ogłoszenie z 14.12.2026, zmiana „w styczniu 2027” bez dnia [P https://support.google.com/adspolicy/answer/18876139]. Leki OTC można promować zgodnie z prawem lokalnym; doprecyzowane będą treści wymagające certyfikacji i zasady krajowe. Zakazu nazw leków Rx dla Polski ogłoszenie nie znosi. Po publikacji odczytać ponownie https://support.google.com/adspolicy/answer/176031. Uzupełnia zapis z 14.12 „ostatni wpis o zdrowiu: November 2026”.
-- **Reklamy w ChatGPT:** dla Polski samoobsługa ma status „Available” [P https://help.openai.com/en/articles/20001245-chatgpt-ads-availability], ale zasady OpenAI (9.12.2026) mówią, że reklamy opieki zdrowotnej i leków poza USA są co do zasady zakazane („generally prohibited”) [P https://openai.com/policies/ad-policies/]. Nie oferować placówkom w Polsce. Reklama samej agencji B2B: [?].
+- **Reklamy w ChatGPT:** dla Polski samoobsługa ma status „Available” [P https://help.openai.com/en/articles/20001245-chatgpt-ads-availability], ale zasady OpenAI (9.12.2026) mówią, że reklamy opieki zdrowotnej i leków poza USA są co do zasady zakazane („generally prohibited”) [P https://openai.com/policies/ad-policies/]. Nie oferować placówkom w Polsce. Reklama samej agencji B2B: [?]. Zmiana 2026-12-28: wersja v1.8 z 21.12.2026, wniosek bez zmian.
 - **Meta:** porównanie kopii strony zbiorczej z 5.12 i 20.12.2026 nie wykazało zmian w streszczeniach zasad zdrowotnych [P kopia http://web.archive.org/web/20261220045418/https://transparency.meta.com/policies/ad-standards/]. Pełnych podstron Health and Wellness i Drugs po 5.12 nie potwierdzono [?]. Discriminatory practices: ostatnia zmiana 20.12.2024 (kopia z 14.12.2026).
 - **KE wobec Meta:** 30.11.2026 wiążące zobowiązania, m.in. pole na wyjaśnienie i do 3 plików w odwołaniu, wdrożenie w 4 miesiące [P https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2616]; czy obejmie odrzucone reklamy [?]. 3.12.2026 ustalenia wstępne o reklamach oszukańczych [P https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670].
 - **Mniej spersonalizowane reklamy (M8):** wybór dla użytkowników w UE od stycznia 2026, status z [WTÓRNE] na [P https://digital-markets-act.ec.europa.eu/meta-commits-give-eu-users-choice-personalised-ads-under-digital-markets-act-2025-12-08_en]; zdanie o doborze kontekstowym zostaje [WTÓRNE].
 - **TikTok:** kara KE 1,91 mld EUR (DSA, 17.12.2026) za uzależniający projekt; bez nowych obowiązków dla reklamodawców [P https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854]. Zasady reklam bez wpisów z grudnia; Healthcare nadal bez Polski.
 - **ZnanyLekarz:** profil usuwany na żądanie „w rozsądnym terminie”, chyba że serwis uzna nadrzędny interes; dotyczy też niezarejestrowanych [P https://www.znanylekarz.pl/public/doc/pl/2024_02_regulamin_serwisu_znanylekarz.pdf]. Częściowo domyka lukę o usuwaniu profilu.
 - **Bez zmian:** YouTube, Google Business Profile, Google personalized advertising. Commerce Audiences (18.01.2027) nie dotyczy EOG.
+
+### Dopisek 2026-12-28 (tygodniowa aktualizacja)
+
+Odczyty 28.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
+
+- **Meta, formularze (Lead Ads):** bez uprzedniej pisemnej zgody Mety nie wolno pytać o zdrowie, leczenie, choroby i niepełnosprawność ani o ubezpieczenie (także o sam fakt posiadania) [P kopia archiwalna: Meta, Advertising Standards, sekcja Lead Ads, kopia z 24.12.2026 http://web.archive.org/web/20261224050043/https://transparency.meta.com/policies/ad-standards/]. Pełna lista w 09. Fraza V05.
+- **Meta, reklamy społeczne i polityczne:** od 6.10.2025 nie są w UE emitowane [P https://about.fb.com/news/2025/07/ending-political-electoral-and-social-issue-advertising-in-the-eu/]. Kampania profilaktyczna uznana za „social issue” nie wyświetli się w Polsce, a autoryzacja nie pomoże; czy konkretna kampania zostanie tak uznana: [?].
+- **OpenAI, zasady v1.8 (21.12.2026)** [P https://openai.com/policies/ad-policies/]: brak reklam przy treściach o wrażliwych sprawach zdrowotnych, także omawianych ogólnie; adres reklamy i strona docelowa nie mogą linkować do Instagrama ani wprost do czatu. Zakaz reklam zdrowotnych poza USA bez zmian: nie oferować placówkom.
+- **Google Healthcare and medicines:** nadal „In January 2027”, bez dnia [P https://support.google.com/adspolicy/answer/18876139]. **TikTok:** nowe wpisy tylko o hazardzie [P https://ads.tiktok.com/help/article/tiktok-ad-policy-change-log-2026].
+- **Google Search, core update:** zapowiedziany na styczeń 2027 (bez dnia); poprzednie 10–24.11 i 2–18.12.2026 [P https://status.search.google.com/incidents.json].
+- **Bez widocznych zmian:** YouTube, Google Business Profile, LinkedIn, zasady opinii ZnanyLekarz. Pełnych podstron Meta po 5.12.2026 nie odczytano.

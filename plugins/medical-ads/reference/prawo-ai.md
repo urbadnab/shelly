@@ -164,3 +164,7 @@ Przy każdej luce Shelly dopisuje: „Luka nie zmienia: UPNPR (wprowadzanie w b�
 - MDCG 2025-6: art. 5 i 50 AI Act stosuje się niezależnie od klasy wyrobu według MDR [PIERWOTNE https://health.ec.europa.eu/document/download/b78a17d7-e3cd-4943-851d-e02a2f22bbb4_en?filename=mdcg_2025-6_en.pdf].
 - TSUE C-250/25: opinia RG z 3.11.2026 niewiążąca, wyroku nie znaleziono [PIERWOTNE http://publications.europa.eu/resource/celex/62025CC0250]. BGH I ZR 281/25 (17.12.2026): pytania do TSUE o TDM [PIERWOTNE https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026255.html].
 - Druk 3268 (karalność intymnych deepfake'ów) w toku [PIERWOTNE https://api.sejm.gov.pl/sejm/term10/processes/3268].
+
+## Dopisek 2026-12-28 (tygodniowa aktualizacja)
+- Bez zmian w regułach: na sprawdzonych listach KE, KRiBSI, UODO i UOKiK brak nowych wytycznych i decyzji o AI w treściach [PIERWOTNE https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai ; https://www.gov.pl/web/kribsi/aktualnosci]. Konsultacje art. 5 lit. ba i bb do 8.01.2027. Wyroku C-250/25 brak.
+- Wspólne wytyczne KE i EROD o AI Act i RODO: planowane na początek 2027 r. [WTÓRNE https://www.mlex.com/mlex/data-privacy-security/articles/2552175].

@@ -1,6 +1,6 @@
 # Medycyna estetyczna i stomatologia w Polsce: co wolno w marketingu
 
-Stan na: 2026-12-21
+Stan na: 2026-12-28
 
 Statusy: [PIERWOTNE] odczytane w oficjalnym źródle (numery S w sekcji źródeł; data odczytu 2026-12-06), [WTÓRNE] opracowanie lub streszczenie, [DO POTWIERDZENIA]. Oceny ryzyka oznaczone „ocena” to wnioski autora, nie przepisy.
 
@@ -237,6 +237,21 @@ Odczyty 21.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = w
   Wniosek: „PRP na NFZ” lub „refundowane” przy zabiegu estetycznym wprowadza w błąd. O finansowaniu może informować tylko placówka z umową i dla tych wskazań. Google nadal nie pozwala promować PRP (zob. 05). Fraza Y01. Projekt zarządzenia NFZ dla AOS: uwagi do 28.12.2026 [P https://www.nfz.gov.pl/zarzadzenia-prezesa/projekty-zarzadzen/projekt-zarzadzenia-ambulatoryjna-opieka-specjalistyczna,7017.html].
 - **Zmiana MDR/IVDR, 2025/0404(COD), projekt:** PE przyjął stanowisko 16.12.2026 [P https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0404(COD)]. W tekstach KE i Rady zakaz wprowadzania w błąd z art. 7 obejmuje też wyroby używane przy usługach z art. 6 ust. 2 [P https://data.consilium.europa.eu/doc/document/ST-16416-2026-ADD-1/en/pdf]. Start trilogu 13.01.2027 [W https://www.pharmazeutische-zeitung.de/eu-parlament-stimmt-mit-grosser-mehrheit-fuer-mdr-reform-172781/]. Czy PE zachował zmianę art. 7: [?]. Dziś reguły bez zmian.
 - **Leki a otyłość:** w wykazie refundacyjnym na 1.01.2027 (załącznik do obwieszczenia MZ z 16.12.2026, poz. 89) nie ma Wegovy, Mounjaro, Saxendy, Mysimby ani kodu E66; semaglutyd (Ozempic) tylko w cukrzycy typu 2, a otyłość jest tam jednym z kryteriów [P https://www.gov.pl/attachment/a3ea51ca-6fe8-49ec-a8e3-4fdebc758200]. „Refundowane leki na odchudzanie” nie ma oparcia. Zakaz reklamy leków Rx bez zmian. Fraza Y02.
-- **Plan prac MZ (15.12.2026)** [P https://www.gov.pl/web/zdrowie/wykaz-prac-legislacyjnych]: MZ 1936 (umiejętności zawodowe lekarzy i dentystów, nowe umiejętności); MZ 1754 (stomatologia NFZ, „materiał do wypełnień ostatecznych”). Projekty.
+- **Plan prac MZ (15.12.2026)** [P https://www.gov.pl/web/zdrowie/wykaz-prac-legislacyjnych]: MZ 1936 (umiejętności zawodowe lekarzy i dentystów, nowe umiejętności); MZ 1754 (stomatologia NFZ, „materiał do wypełnień ostatecznych”). Projekty. Zmiana 2026-12-28: stomatologia ogłoszona jako Dz.U. 2026 poz. 1736, w życie 2.01.2027 (powiązanie z numerem 1754 po temacie), zob. dopisek.
 - **Suplementy, projekt UD247:** kary mają objąć prezentację, reklamę i promocję; limit z 30- do 100-krotności przeciętnego wynagrodzenia [P odpowiedź MZ z 22.05.2026 https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTDUHJK3/i16957-o1.pdf]; obecny etap [?].
 - **Bez zmian:** GIF (brak wytycznych i decyzji do art. 94a), URPL (reklama, toksyna, wypełniacze), GIS, katalog kosmetologów MRiT. UD384 i UD387 nieodczytane (RCL zwróciło stronę blokady); EUDAMED nie sprawdzano.
+
+### Dopisek 2026-12-28 (tygodniowa aktualizacja)
+
+Odczyty 28.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
+
+- **Stomatologia NFZ, Dz.U. 2026 poz. 1736 (ogł. 18.12.2026), w życie 2.01.2027** [P https://api.sejm.gov.pl/eli/acts/DU/2026/1736/text.pdf ; porównanie z https://api.sejm.gov.pl/eli/acts/DU/2025/615/text.pdf]:
+  - **Wypełnienia (zał. 11):** światłoutwardzalny kompozyt wchodzi do wykazu dla wszystkich świadczeniobiorców, bez ograniczenia do grup zębów. Dotąd dorośli mieli szkłojonomery, a kompozyt tylko chemoutwardzalny w zębach przednich; dzieci do 18 lat kompozyt światłoutwardzalny w siekaczach i kłach. Wcześniejsze uprawnienia osób z niepełnosprawnością (§ 4) istniały już przedtem.
+  - **Pantomogram:** dorośli 1 raz na 5 lat, do leczenia endodontycznego lub planowania protetyki na NFZ; dzieci od 5 do 18 lat 1 raz na 3 lata, w uzasadnionych przypadkach. Zawsze ze skierowaniem i w połączeniu z innymi świadczeniami gwarantowanymi.
+  - **Bez zmian:** leczenie kanałowe zębów przedtrzonowych i trzonowych u dorosłych co do zasady poza koszykiem (wyjątek m.in. ciąża i połóg); implantów, wybielania i ortodoncji dorosłych akt nie dodaje.
+  - **Wzór (tylko placówka z umową, od 2.01.2027; ocena):** „Świadczenia stomatologiczne w ramach umowy z NFZ. Od 2.01.2027 wykaz materiałów do wypełnień obejmuje także kompozyt światłoutwardzalny. O doborze materiału decyduje lekarz po badaniu.”
+  - **Unikać:** „darmowa panorama” bez warunków, „kanałowe na NFZ” bez zastrzeżeń, marek kompozytów, „dopłata do plomby światłoutwardzalnej” przy wizycie NFZ. § 9 ust. 1 rozporządzenia zapewnia konieczne wyroby nieodpłatnie; brak podstawy do dopłaty to wniosek, stanowiska NFZ nie znaleziono [?]. Frazy V01, V02.
+- **Nowelizacja ustawy refundacyjnej (ustawa z 3.12.2026, proces 3281), podpisana 22.12.2026** [P https://api.sejm.gov.pl/sejm/term10/processes/3281], nieogłoszona do poz. 1779. W tekście uchwalonym i poprawkach Senatu nie znaleziono merytorycznych zmian zasad reklamy leków ani aptek; tekst ogłoszony trzeba sprawdzić [?]. Zmiany MZ uwzględni w wykazie refundacyjnym po raz pierwszy od **1.04.2027** [P https://www.gov.pl/web/zdrowie/komunikat-ministra-zdrowia-w-sprawie-terminu-uwzglednienia-zmian-wynikajacych-z-przepisow-ustawy-z-dnia-3-grudnia-2026-r-w-obwieszczeniach-refundacyjnych]. Hasło „od stycznia polskie leki tańsze o 30%” nie ma oparcia. Fraza V03.
+- **Lenzetto, pismo do fachowych pracowników (GIF, 23.12.2026):** niedobór z powodu popytu [P https://www.gov.pl/web/gif/komunikat-do-fachowych-pracownikow-ochrony-zdrowia-dot-lenzetto]. Nie robić z tego posta z nazwą leku (ocena, art. 57 PF).
+- **MDR/IVDR 2025/0404(COD):** 16.12.2026 odesłanie do komisji do negocjacji [P OEIL]; daty trilogu 13.01.2027 nie potwierdzono [W]. **EUDAMED:** nowy dokument MDCG 2026-8 o rejestracji, treści nie czytano; wpływu na reklamę nie stwierdzono.
+- **Bez zmian:** URPL, GIF (brak wytycznych do art. 94a PF), GIS, kosmetolodzy. UD384 i UD387 nieodczytane (blokada RCL).

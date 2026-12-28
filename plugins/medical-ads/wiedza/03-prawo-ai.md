@@ -1,6 +1,6 @@
 # Prawo AI dla agencji marketingu medycznego
 
-Stan na: 2026-12-21
+Stan na: 2026-12-28
 
 ## Najważniejsze w 10 punktach
 
@@ -188,7 +188,7 @@ Wyrób z AI wymagający oceny jednostki notyfikowanej będzie systemem wysokiego
 | bieżąco | decyzje, wyjaśnienia i opinie KRiBSI; komunikaty UODO i UOKiK | https://uodo.gov.pl/pl/p/aktualnosci, https://uokik.gov.pl, strony MC (adres BIP KRiBSI do ustalenia; zmiana 2026-12-12: BIP w serwisie https://www.gov.pl/web/kribsi (widok stron BIP: https://www.gov.pl/web/kribsi/mapa-strony?show-bip=true); opinii indywidualnych jeszcze nie opublikowano; podstrona https://www.gov.pl/web/kribsi/artykul-50 z polskimi omówieniami wytycznych i kodeksu; powołano Społeczną Radę ds. SI [PIERWOTNE, odczyt 2026-12-12]) |
 | 8.01.2027, 22:00 CET | koniec konsultacji projektu wytycznych KE do art. 5 lit. ba i bb (NCIM, CSAM) [PIERWOTNE] | https://digital-strategy.ec.europa.eu |
 | 15.01.2027 | koniec konsultacji szablonu oceny wpływu na prawa podstawowe (FRIA, art. 27; dotyczy stosujących systemy wysokiego ryzyka) [PIERWOTNE https://www.gov.pl/web/kribsi/komisja-europejska-zaprasza-do-konsultacji-projektu-szablonu-oceny-wplywu-systemow-ai-na-prawa-podstawowe] | gov.pl/web/kribsi |
-| w przygotowaniu | wspólne wytyczne KE i EROD o AI Act i RODO (WYT przypis 37) | https://edpb.europa.eu |
+| początek 2027 [WTÓRNE, 2026-12-28] | wspólne wytyczne KE i EROD o AI Act i RODO (WYT przypis 37) | https://edpb.europa.eu |
 
 ## Reguły dla kontroli i tworzenia treści
 
@@ -257,10 +257,10 @@ K = krytyczne, W = ważne, D = do sprawdzenia. Poziomy to propozycja redakcyjna.
 
 - Stanowiska UODO o AI w marketingu medycznym i o danych pacjentów w narzędziach AI.
 - Działań UOKiK dotyczących reklam tworzonych przez AI.
-- Decyzji i wyjaśnień KRiBSI, obsady zastępców i adresu BIP.
+- Decyzji i wyjaśnień KRiBSI, obsady zastępców i adresu BIP. Zmiana 2026-12-28: skład i BIP ustalone, zob. dopisek; decyzji nadal brak.
 - Polskiego orzecznictwa o prawie autorskim do treści AI.
 - Czy polskie przepisy językowe wymagają polskiego skrótu lub podpisu w etykiecie.
-- Dokładnej daty przyjęcia wytycznych (20.07.2026 tylko ze źródeł wtórnych: https://www.twobirds.com/en/insights/2026/european-commission-adopts-final-guidelines-on-ai-act-article-50-transparency-obligations-first-impr).
+- Dokładnej daty przyjęcia wytycznych (20.07.2026 tylko ze źródeł wtórnych: https://www.twobirds.com/en/insights/2026/european-commission-adopts-final-guidelines-on-ai-act-article-50-transparency-obligations-first-impr). Uwaga 2026-12-28: dopisek z 12.12 w `prawo-ai.md` podaje tę datę za stroną KE; w tym przebiegu nie sprawdzano.
 - Aktualnych zasad TikTok i YouTube, wytycznych MHRA.
 - Wytycznych Komisji do art. 5 (C(2025) 5052) i przykładów art. 4 nie czytano.
 
@@ -304,3 +304,13 @@ Odczyty 21.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = w
 - **BGH, 17.12.2026, I ZR 281/25 (LAION):** pytania do TSUE o eksplorację tekstów i danych oraz ważność zastrzeżeń [P https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026255.html]. Bez wpływu na reklamę.
 - **Druk 3268 (KK, intymne deepfake'i), w toku:** karalne rozpowszechnianie bez zgody intymnego wizerunku wytworzonego cyfrowo; I czytanie 19.11.2026 [P https://api.sejm.gov.pl/sejm/term10/processes/3268]; wynik komisji z 17.12.2026 nieustalony.
 - **OLG Düsseldorf, I-20 W 2/26 (2.04.2026):** brak ochrony obrazu AI bez twórczego wkładu człowieka [W heise.de, tylko z wyszukiwarki]. KRiBSI: brak decyzji i opinii indywidualnych [P gov.pl/web/kribsi].
+
+### Dopisek 2026-12-28 (tygodniowa aktualizacja)
+
+Odczyty 28.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
+
+- **Bez zmian w regułach.** Na sprawdzonych listach KE, KRiBSI, UODO i UOKiK nie ma nowych wytycznych, decyzji ani kar dotyczących AI w treściach [P https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai ; https://www.gov.pl/web/kribsi/aktualnosci]. Konsultacje art. 5 lit. ba i bb nadal do 8.01.2027. Wyroku w C-250/25 brak.
+- **Wspólne wytyczne KE i EROD o AI Act i RODO:** planowane na początek 2027 r. [W https://www.mlex.com/mlex/data-privacy-security/articles/2552175].
+- **Projekt rozporządzenia o zgodności produktów i nadzorze rynku (10.12.2026):** według tytułu zmienia m.in. AI Act; zakres [?], bez skutków dziś [P tylko tytuł http://publications.europa.eu/resource/celex/52026PC1184].
+- **Skład KRiBSI** jest na stronie Komisji [P https://www.gov.pl/web/kribsi]; zamyka część luki „obsada i BIP”.
+- **Druk 3268:** 17.12.2026 komisja miała w porządku wniosek o skierowanie do podkomisji; wynik nieznany [P https://api.sejm.gov.pl/sejm/term10/committees/NKK/sittings].

@@ -1,6 +1,6 @@
 {
  "wersja": "1",
- "data": "2026-12-19",
+ "data": "2026-12-28",
  "poziomy": {
   "A": "pierwotne: prawo, decyzje i komunikaty organów państwa i UE; można cytować jako dowód z URL i datą odczytu",
   "B": "samorządy zawodowe i towarzystwa: wykładnia, etyka, stanowiska; wiążące dla członków, dowód stanowiska, nie prawa",
@@ -133,6 +133,18 @@
    "maks": 40
   },
   {
+   "id": "uodo-orzeczenia",
+   "nazwa": "UODO: portal orzeczeń",
+   "organizacja": "Urząd Ochrony Danych Osobowych",
+   "url": "https://orzeczenia.uodo.gov.pl/search",
+   "typ": "reczne",
+   "poziom": "A",
+   "zakres": "pełne teksty decyzji ze statusem prawomocności",
+   "czestotliwosc": "tydzień",
+   "wartosc": "Pełna treść decyzji, a nie tylko komunikat.",
+   "ograniczenia": "Teksty zanonimizowane."
+  },
+  {
    "id": "aotmit",
    "nazwa": "AOTM: aktualności",
    "organizacja": "Agencja Oceny Technologii Medycznych i Taryfikacji (AOTM)",
@@ -181,6 +193,18 @@
    "czestotliwosc": "tydzień",
    "wartosc": "Pierwotne teksty aktów; używa go scripts/monitor.py.",
    "ograniczenia": ""
+  },
+  {
+   "id": "dziennik-ustaw",
+   "nazwa": "Dziennik Ustaw: lista aktów",
+   "organizacja": "Rządowe Centrum Legislacji",
+   "url": "https://dziennikustaw.gov.pl/DU/rok/2026",
+   "typ": "reczne",
+   "poziom": "A",
+   "zakres": "najnowsze akty, zanim pokaże je API Sejmu",
+   "czestotliwosc": "tydzień",
+   "wartosc": "28.12.2026 pokazywał poz. 1770–1779, których w API jeszcze nie było.",
+   "ograniczenia": "W styczniu zmień rok w adresie."
   },
   {
    "id": "rcl",
@@ -266,7 +290,9 @@
    "zakres": "oficjalny komentarz do art. 71 KEL (informacja o usługach)",
    "czestotliwosc": "miesiąc",
    "wartosc": "Najważniejsza wykładnia samorządu do reklamy lekarza po 2025 r.",
-   "ograniczenia": ""
+   "ograniczenia": "",
+   "odcisk_od": "Komisja Etyki Lekarskiej Naczelnej Rady Lekarskiej przygotowała",
+   "odcisk_do": "Załączniki"
   },
   {
    "id": "nil-stomatolodzy",

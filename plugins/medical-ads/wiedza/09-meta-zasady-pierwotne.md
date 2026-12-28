@@ -1,6 +1,6 @@
 # Meta (Facebook, Instagram): zasady reklam dla zdrowia i medycyny
 
-Stan na: 2026-12-14.
+Stan na: 2026-12-14. Uzupełnienie 2026-12-28: Lead ads i reklamy społeczne (sekcja 8).
 Źródło: pełny tekst Advertising Standards Meta wklejony przez właściciela projektu 12.12.2026 (strony Transparency Center: Health and Wellness, Privacy violations and personal attributes, Drugs and pharmaceuticals, Introduction, Community Standards, Product- and format-specific policies, Advertising policies affecting business assets, Data use restrictions, Things you should know, DSA). Status wpisów: [META] = z wklejonego tekstu, [WTÓRNE] = dopisek spoza tekstu Meta (np. komentarz blogowy zawarty we wklejce), [DO POTWIERDZENIA]. Wcześniejszy odczyt stron w przeglądarce z 26.11.2026 (aktualizacja Health and Wellness z 23.07.2026; korekta 2026-12-14: według dziennika zmian strony data to 22.07.2026, po niej brak nowszego wpisu do 5.12.2026 [PIERWOTNE – kopia archiwalna http://web.archive.org/web/20261205083304/https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness]; Health and Wellness obejmuje też „weight gain” (18+)) jest zgodny z poniższym.
 Meta zastrzega, że zasady „mogą się zmienić w każdej chwili bez powiadomienia”. Przed kampanią sprawdź https://transparency.meta.com/policies/ad-standards/.
 
@@ -111,7 +111,7 @@ Leki i terapie na receptę w tej kategorii podlegają polityce leków (pkt 4).
 - **Suicide, self-injury and eating disorders:** zakaz zachęcania; **zaburzenia odżywiania** (relevant dla dietetyki i psychologii: nie promować restrykcyjnych diet, głodówek jako metod, nie mówić w sposób gloryfikujący).
 - **Bullying i degradowanie wyglądu**, **szokujące i drastyczne treści** (np. zdjęcia ran, operacji): ryzyko odrzucenia; sensacyjność zakazana.
 - **Własność intelektualna osób trzecich:** cudze zdjęcia, znaki, logo; wizerunki bez zgody.
-- **Lead ads:** formularze nie mogą prosić o wybrane rodzaje danych bez zgody Meta (lista w tekście była pusta; sprawdź aktualną). W medycynie nie pytaj w formularzu o objawy i choroby (RODO art. 9; wiedza/04).
+- **Lead ads:** formularze nie mogą prosić o wybrane rodzaje danych bez zgody Meta (lista w tekście była pusta; sprawdź aktualną). W medycynie nie pytaj w formularzu o objawy i choroby (RODO art. 9; wiedza/04). Zmiana 2026-12-28: lista odczytana, zob. sekcja 8.
 - **Spam, cybersecurity, inauthentic behavior:** konta reklamowe muszą należeć do prawdziwej firmy.
 
 ### 5.5 Konta i dane [META]
@@ -121,7 +121,7 @@ Leki i terapie na receptę w tej kategorii podlegają polityce leków (pkt 4).
 - Reklamy są publiczne; mogą być udostępniane poza grupą docelową.
 
 ### 5.6 Inne ograniczenia z listy kategorii [META], rzadko dla placówek
-Alkohol, hazard, krypto, usługi finansowe, randki, tytoń, broń: bez znaczenia dla medycyny, z wyjątkiem: sprzedaż części i płynów ludzkich zakazana, handel zwierzętami, treści wyborcze i społeczne (kampanie profilaktyczne mogą być uznane za „sprawy społeczne” i wymagać autoryzacji [DO POTWIERDZENIA dla PL]).
+Alkohol, hazard, krypto, usługi finansowe, randki, tytoń, broń: bez znaczenia dla medycyny, z wyjątkiem: sprzedaż części i płynów ludzkich zakazana, handel zwierzętami, treści wyborcze i społeczne (kampanie profilaktyczne mogą być uznane za „sprawy społeczne” i wymagać autoryzacji [DO POTWIERDZENIA dla PL]). Zmiana 2026-12-28: nieaktualne, w UE Meta takich reklam nie emituje od 6.10.2025, zob. sekcja 8.
 
 ---
 
@@ -145,6 +145,15 @@ Alkohol, hazard, krypto, usługi finansowe, randki, tytoń, broń: bez znaczenia
 
 ## 7. Czego tu nie ma (i nie wymyślaj)
 - Dokładnych wyjątków dla Polski i UE w obrębie polityk zdrowotnych poza tym, co powyżej.
-- Treści zakładki „Lead ads” (lista pytań była pusta we wklejce).
+- Treści zakładki „Lead ads” (lista pytań była pusta we wklejce). Zmiana 2026-12-28: uzupełnione w sekcji 8.
 - Opisów obrazów przykładowych (we wklejce brak plików).
 - Mechanizmu, jak Meta traktuje „przed i po” dla leków i wyrobów w PL: nie ustalono; nie zakładaj dozwolenia.
+
+## 8. Zmiana 2026-12-28: formularze Lead ads i reklamy społeczne
+- **Lead ads** [META, kopia z 24.12.2026: http://web.archive.org/web/20261224050043/https://transparency.meta.com/policies/ad-standards/, odczyt 28.12.2026]. Bez uprzedniej pisemnej zgody Mety pytania formularza nie mogą dotyczyć m.in.:
+  - zdrowia fizycznego i psychicznego, leczenia, chorób, niepełnosprawności;
+  - ubezpieczenia: nazwy ubezpieczyciela, szczegółów polisy, samego faktu jej posiadania;
+  - numerów dokumentów tożsamości, danych finansowych, karalności, poglądów politycznych, przynależności związkowej, życia seksualnego;
+  - danych dostępnych jako gotowe pole Mety (np. data urodzenia): użyj gotowego pola.
+- **Dla placówki:** formularz tylko z danymi kontaktowymi i preferowaną porą kontaktu. Pytania o dolegliwość i o prywatne ubezpieczenie odpadają. „NFZ czy prywatnie?” jest ryzykowne przez analogię (ocena, [DO POTWIERDZENIA]).
+- **Reklamy polityczne, wyborcze i społeczne nie są emitowane w UE od 6.10.2025** [META https://about.fb.com/news/2025/07/ending-political-electoral-and-social-issue-advertising-in-the-eu/, odczyt 28.12.2026]. Autoryzacja nie jest drogą. W kampanii profilaktycznej opisuj konkretną usługę lub program, nie postulat społeczny (ocena).

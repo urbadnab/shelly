@@ -113,6 +113,12 @@ def pobierz(zr):
         return {"blad": f"HTTP {kod}"}
     if zr["typ"] == "hash":
         t = tekst(glowny(oczysc(tresc)))
+        if zr.get("odcisk_od"):  # licz odcisk tylko z właściwej treści, bez ramek z nowościami
+            i = t.find(zr["odcisk_od"])
+            j = t.find(zr.get("odcisk_do", "\0"), i + 1)
+            if i < 0:
+                return {"blad": "nie znaleziono początku treści (odcisk_od)"}
+            t = t[i:j] if j > 0 else t[i:]
         return {"hash": hashlib.sha256(t.encode()).hexdigest()[:16], "dlugosc": len(t)}
     poz = pozycje(zr, tresc)
     return {"pozycje": poz[: zr.get("maks", 40)]}

@@ -1,4 +1,4 @@
-# Indeks bazy wiedzy Medical Ads (stan 21.12.2026)
+# Indeks bazy wiedzy Medical Ads (stan 28.12.2026)
 
 | Plik | Czytaj, gdy | Główne ograniczenia |
 |---|---|---|
@@ -26,3 +26,4 @@ Dodatkowo: `reference/medycyna/prawo-medyczne.md` (cytaty przepisów z identyfik
 - (2026-12-12) Centralna e-rejestracja NFZ: od 1.02.2027 neurologia, genetyka, geriatria, mukowiscydoza; w zakresach CeR nie ma list oczekujących. Reklama aptek: zakazy z art. 94a ust. 1b PF obejmują też agencję (ust. 1c) i wizerunek wygenerowany przez AI (ust. 1d). Dane KRN cytuj za 2024 r.
 - (2026-12-14) Meta Health and Wellness: ostatnia zmiana 22.07.2026, „przed i po” zabiegów kosmetycznych dozwolone dla 18+ (w PL nadal art. 14 UDL). HPV: brak terminu obowiązku (odp. MZ 9.12.2026), test HPV HR bez skierowania. e-DiLO od 1.01.2027. Ceny abonamentów: cena bazowa + warunki zniżki (UOKiK, Netia 10.12.2026). Remarketing tylko na zgodę (Sąd UE T-8/24). Kary KSeF od 1.01.2028 (ustawa czeka na podpis), faktury dla pacjentów poza KSeF.
 - (2026-12-21) PRP/PRF na NFZ od 2.01.2027 tylko w 9 wskazaniach leczniczych, nigdy przy estetyce. Kary KSeF od 1.01.2028 (ustawa podpisana 16.12.2026). „Eko” to ryzyko już dziś (UOKiK 16.12.2026). Reklamy zdrowotne w ChatGPT poza USA co do zasady zakazane. Brak refundacji leków na otyłość jako samodzielnego wskazania. DU 2026/1713 to nie ustawa z art. 8a (ta czeka na ogłoszenie). Google zmieni zasady Healthcare w styczniu 2027.
+- (2026-12-28) Stomatologia NFZ od 2.01.2027: kompozyt światłoutwardzalny w wykazie także dla dorosłych (DU 2026/1736); bez „dopłat do plomby” przy NFZ. Formularze Meta: bez pytań o zdrowie i ubezpieczenie; reklamy społeczne w UE nieemitowane. CeR: od 1.02.2027 obowiązek dla ośmiu zakresów etapu II, neurologia i pozostałe trzy od 1.08.2027 (korekta wpisu z 12.12). KSeF: DU 2026/1745, kary od 1.01.2028. IOD: nie właściciel ani osoba od marketingu (UODO). „Tak zdecydował lekarz” nie chroni placówki (NSA II GSK 2276/23). Dane o chorobach serca i cukrzycy: WOBASZ3.

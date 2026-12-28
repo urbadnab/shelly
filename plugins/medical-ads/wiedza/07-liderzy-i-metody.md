@@ -1,6 +1,6 @@
 # Liderzy marketingu medycznego i ich metody
 
-Stan na: 2026-12-21
+Stan na: 2026-12-28
 
 Oznaczenia statusu: [PIERWOTNE], [WTÓRNE], [DO POTWIERDZENIA]. „Wtórne (wynik wyszukiwarki)” = znam tylko streszczenie z wyszukiwarki, strony nie otwierałem.
 
@@ -192,7 +192,7 @@ Start branżowy: 1 specjalizacja (np. stomatologia) i 3–5 klientów; estetyka 
 - Tryb AI Google działa w PL od 8.10.2025; reklam w trybie AI w PL brak terminu. [WTÓRNE; oficjalny wpis https://blog.google/intl/pl-pl/nowosci-produktowe/wyszukiwarka-google-wprowadzamy-tryb-ai-w-polsce/ nieodczytany; reklamy DO POTWIERDZENIA]
 - Zdrowie wskazywane jako branża najbardziej narażona na utratę kliknięć przez AI Overviews [WTÓRNE https://pressgazette.co.uk/media-audience-and-business-data/ai-overviews-publisher-traffic/]. W raportach dla klienta spadek ruchu z wyszukiwarki nie musi oznaczać spadku pacjentów: priorytet to wizyty, połączenia i wzmianki w odpowiedziach AI.
 - Raport „State of Healthcare Marketing 2026” (Invoca i Freshpaint, 11.05.2026, USA, 200 liderów; autor sprzedaje call tracking): 1% potrafi powiązać ponad połowę wydatków z wynikami pacjentów, 9% ma zintegrowane dane z połączeń. Potwierdza metodę: mierzyć telefony i wizyty. [WTÓRNE https://www.invoca.com/blog/state-of-healthcare-marketing-report]
-- Propozycja do oferty (ocena, nie fakt): element „widoczność w wyszukiwaniu AI” w istniejących pakietach — kwartalny ręczny test 10–20 pytań pacjentów (tryb AI Google, Gemini, ChatGPT), FAQ na długie pytania, autor i recenzent na stronie, data przeglądu, spójne dane w wizytówce i katalogach; wynik jako obserwacja, nie KPI z obietnicą. Art. 14: ta sama neutralna informacja co w SEO.
+- Propozycja do oferty (ocena, nie fakt): element „widoczność w wyszukiwaniu AI” w istniejących pakietach — kwartalny ręczny test 10–20 pytań pacjentów (tryb AI Google, Gemini, ChatGPT), FAQ na długie pytania, autor i recenzent na stronie, data przeglądu, spójne dane w wizytówce i katalogach; wynik jako obserwacja, nie KPI z obietnicą. Art. 14: ta sama neutralna informacja co w SEO. Zmiana 2026-12-28: dla Google jest też raport generatywnej AI w Search Console, zob. dopisek.
 
 ## Zmiany w toku i terminy
 
@@ -280,8 +280,18 @@ Odczyty 14.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = w
 
 Odczyty 21.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
 
-- **Reklamy w ChatGPT:** samoobsługa dostępna w Polsce (plany Free i Go; bez reklam przy rozmowach o zdrowiu osobistym) [P https://help.openai.com/en/articles/20001047-ads-in-chatgpt], ale reklamy zdrowotne poza USA co do zasady zakazane [P https://openai.com/policies/ad-policies/]. Nie sprzedawać placówkom; oferować audyt obecności w odpowiedziach AI. Nie mylić z ChatGPT Health (nadal tylko USA). Fraza Y05.
+- **Reklamy w ChatGPT:** samoobsługa dostępna w Polsce (plany Free i Go; bez reklam przy rozmowach o zdrowiu osobistym) [P https://help.openai.com/en/articles/20001047-ads-in-chatgpt], ale reklamy zdrowotne poza USA co do zasady zakazane [P https://openai.com/policies/ad-policies/]. Nie sprzedawać placówkom; oferować audyt obecności w odpowiedziach AI. Nie mylić z ChatGPT Health (nadal tylko USA). Fraza Y05. Zmiana 2026-12-28: także przy wrażliwych tematach zdrowotnych omawianych ogólnie (zasady v1.8).
 - **Reklamy w trybie AI Google:** Polski nadal nie ma na liście (status [P]) [https://support.google.com/google-ads/answer/18826097?hl=en-GB ; https://blog.google/products/ads-commerce/ads-in-ai-mode-global/].
 - **Wizytówka Google:** właściciel może sam wyłączyć zewnętrznego dostawcę rezerwacji [P https://support.google.com/business/answer/7475773?hl=en]. Nowy punkt audytu: dokąd prowadzi przycisk rezerwacji. Dostępność dla placówek w Polsce [?].
 - **Badanie CeZ (2523 osoby, CAWI, VIII 2025–I 2026):** 39% dowiedziało się o rejestracji online od lekarza, w rejestracji POZ lub na stronie placówki [P https://cez.gov.pl/sites/default/files/paragraph.attachments.field_attachments/2026-03/CeR_Raport%20z%20badania_pacjenci_online.pdf]. Próba z samodoboru, tylko pilotaż NFZ.
 - **Rynek (tło):** LUX MED przejął OLMED, Medicover Klinikę Alfa [W xyz.pl]. Brak nowych benchmarków zdrowotnych dla Polski.
+
+### Dopisek 2026-12-28 (tygodniowa aktualizacja)
+
+Odczyty 28.12.2026. [P] = źródło pierwotne odczytane w tym przebiegu, [W] = wtórne, [?] = do potwierdzenia. Niczego nie usunięto.
+
+- **Search Console mierzy kliknięcia z AI w Google:** od 1.12.2026 raport generatywnej AI rozszerzono o nowe dane, od 9.12.2026 także w API [P https://developers.google.com/search/blog/2026/12/search-generative-ai-insights ; https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms ; https://support.google.com/webmasters/answer/16984139?hl=en]. Wniosek (ocena): „widoczność w AI” dostaje twardy miernik do raportu miesięcznego; w onboardingu poprosić o dostęp do Search Console klienta. Mała placówka może nie mieć danych, więc nie obiecywać. ChatGPT i Gemini nadal sprawdzać ręcznie.
+- **Aktualizacje algorytmu:** 10–24.11 i 2–18.12.2026, kolejna zapowiedziana na styczeń 2027 [P https://status.search.google.com/incidents.json]. Zaznaczać daty w raportach i nie przypisywać wahań tylko działaniom agencji.
+- **„Zdrowie z AI” (OBTK / SW Research, IX 2026, N=1000):** 58% dorosłych pytało AI o zdrowie w ciągu 12 miesięcy [W, badanie komercyjne https://obtk.pl/zdrowieai/]. Nie dowodzi, że pacjenci wybierają placówkę przez AI.
+- **Konkurencja:** „widoczność w AI” jest już w ofertach innych firm [W https://web-vitals.pl/seo-dla-medycyny-i-klinik/ ; https://medycznymarketing.pl/oferta/]. Wyróżnikiem zostaje kontrola zgodności i recenzja lekarska (ocena).
+- **OpenAI v1.8 (21.12.2026):** zob. 05. Nowych benchmarków marketingu zdrowia dla Polski nie znaleziono.
