@@ -27,6 +27,11 @@ Gdy przebieg odbywa się w chmurze (świeży klon repozytorium w izolowanym śro
 ## Krok 2. Nowe akty prawne
 `python3 plugins/medical-ads/scripts/monitor.py --od <OD>`. Dla każdego aktu, który dotyczy zdrowia, leków, wyrobów, reklamy, danych, AI, konsumentów, zawodów medycznych: odczytaj pełny tekst (`https://api.sejm.gov.pl/eli/acts/DU/<rok>/<poz>/text.pdf` + `pdftotext -layout`) i sprawdź, czy zmienia reklamę, informację, dane, kary, zawody lub programy.
 
+**Kontrola na stronie Dziennika Ustaw (obowiązkowa).** API Sejmu bywa opóźnione (28.12.2026 kończyło się na poz. 1769, strona pokazywała poz. 1779). Po `monitor.py`:
+1. Otwórz `https://dziennikustaw.gov.pl/DU/rok/<bieżący rok>` i odczytaj tytuły wszystkich pozycji od ostatniej sprawdzonej (numer jest w poprzednim raporcie tygodniowym). W pierwszych przebiegach stycznia sprawdź też końcówkę poprzedniego roku.
+2. Akty z zakresu kroku 2, których nie ma jeszcze w API, czytaj z PDF podlinkowanego na tej stronie.
+3. W raporcie podaj ostatnią sprawdzoną pozycję i jej datę. Jeśli strona nie odpowiada, wpisz to do „czego nie udało się ustalić”.
+
 ## Krok 2b. Źródła z rejestru (OIL, NIL, urzędy i inne)
 `python3 plugins/medical-ads/scripts/pobierz_zrodla.py --zapisz` (pobiera nowe pozycje ze źródeł z `monitoring/zrodla-rejestr.json`: NIL, OIL Warszawa, MZ, GIF, GIS, NFZ, UODO, KE i inne; sprawdza robots.txt, nie loguje się). Zapisz wynik do zmiennej roboczej i przekaż każdemu agentowi z kroku 3 te pozycje, które dotyczą jego obszaru, jako **punkt wyjścia do czytania źródła pierwotnego** (nowe stanowisko NRL, komunikat MZ, decyzja UODO itd.). Pozycje z poziomów A i B czytaj w całości; F tylko jako wskazówkę tematu. Źródła oznaczone `reczne` w rejestrze agent sprawdza wyszukiwaniem ograniczonym do domeny (np. `site:gov.pl/web/urpl reklama`). Błędy pobierania (HTTP, robots) wpisz do raportu jako „czego nie udało się ustalić”; nigdy nie obchodź blokad. Jeśli adres źródła przestał działać, popraw rejestr i `python3 plugins/medical-ads/scripts/rejestr_do_md.py`.
 Zasady oceny źródeł i rekomendacji: `wiedza/10-zrodla-wiarygodne.md`.
